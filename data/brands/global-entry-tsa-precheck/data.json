@@ -7,7 +7,7 @@
   "nativePkpass": "none",
   "iosLiveActivity": false,
   "watchSync": false,
-  "lastChecked": "2026-11-01",
+  "lastChecked": "2026-12-01",
   "articleSlug": "global-entry-tsa-precheck-apple-wallet",
   "sources": [
     {
@@ -30,9 +30,9 @@
     },
     {
       "url": "https://neatpass.app/learn/global-entry-tsa-precheck-apple-wallet",
-      "accessedAt": "2026-09-01",
+      "accessedAt": "2026-12-01",
       "type": "community",
-      "note": "2026: neither Global Entry card nor TSA PreCheck lives in Apple Wallet as standalone; TSA PreCheck indicator prints on boarding pass via KTN; nativePkpass=none confirmed"
+      "note": "Dec 2026: neither Global Entry nor TSA PreCheck exists as standalone Apple Wallet pass; PreCheck may embed in state mDL; no dedicated pass; nativePkpass=none confirmed"
     }
   ]
 }

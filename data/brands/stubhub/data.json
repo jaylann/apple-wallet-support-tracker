@@ -7,7 +7,7 @@
   "nativePkpass": "partial",
   "iosLiveActivity": false,
   "watchSync": false,
-  "lastChecked": "2026-11-01",
+  "lastChecked": "2026-12-01",
   "articleSlug": "stubhub-ticket-apple-wallet",
   "sources": [
     {
@@ -35,10 +35,10 @@
       "note": "StubHub support (Sep 2026): Add to Wallet for eligible mobile tickets; SafeTix rotating barcodes require app; static barcode tickets support Wallet; partial confirmed."
     },
     {
-      "url": "https://newsroom.stubhub.com/2026/09/15/mobile-ticketing-101-everything-you-need-to-know/",
+      "url": "https://support.stubhub.com/articles/61000276805-access-mobile-tickets",
       "type": "official",
-      "accessedAt": "2026-11-01",
-      "note": "StubHub Newsroom Sep 2026: Mobile Ticketing 101 confirms Add to Wallet for eligible tickets; rotating barcode tickets require app; nativePkpass=partial unchanged"
+      "accessedAt": "2026-12-01",
+      "note": "StubHub support (December 2026): Add to Apple Wallet available for eligible mobile tickets; not all ticket types supported; nativePkpass=partial confirmed unchanged."
     }
   ]
 }

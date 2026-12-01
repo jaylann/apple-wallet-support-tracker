@@ -7,7 +7,7 @@
   "nativePkpass": "partial",
   "iosLiveActivity": false,
   "watchSync": false,
-  "lastChecked": "2026-11-01",
+  "lastChecked": "2026-12-01",
   "articleSlug": "wizz-air-boarding-pass-apple-wallet",
   "sources": [
     {
@@ -25,8 +25,8 @@
     {
       "url": "https://www.wizzair.com/en-gb/mobile-app",
       "type": "official",
-      "accessedAt": "2026-11-01",
-      "note": "Wizz Air mobile app page re-verified Nov 2026: boarding pass save to Wallet at check-in confirmed; some airports still unsupported — partial coverage unchanged."
+      "accessedAt": "2026-12-01",
+      "note": "Wizz Air mobile app page re-verified Dec 2026: boarding pass save to Wallet at check-in confirmed; some airports in WIZZ network still unsupported — partial coverage unchanged."
     }
   ]
 }

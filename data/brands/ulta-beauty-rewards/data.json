@@ -7,7 +7,7 @@
   "nativePkpass": "none",
   "iosLiveActivity": false,
   "watchSync": false,
-  "lastChecked": "2026-11-01",
+  "lastChecked": "2026-12-01",
   "articleSlug": "ulta-beauty-rewards-apple-wallet",
   "sources": [
     {
@@ -33,6 +33,12 @@
       "accessedAt": "2026-11-01",
       "type": "official",
       "note": "Ulta Beauty Rewards T&Cs re-verified Nov 2026: no native Apple Wallet loyalty pass; members continue to use in-app barcode."
+    },
+    {
+      "url": "https://neatpass.app/learn/ulta-beauty-rewards-apple-wallet",
+      "accessedAt": "2026-12-01",
+      "type": "press",
+      "note": "NeatPass Dec 2026: Ulta offers no native Apple Wallet button for the rewards loyalty barcode; members use the in-app barcode at checkout."
     }
   ]
 }

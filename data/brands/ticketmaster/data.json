@@ -11,7 +11,7 @@
     "Add to Wallet button intermittently missing on transferred tickets",
     "Pass disabled on second device due to anti-screenshot lock"
   ],
-  "lastChecked": "2026-11-01",
+  "lastChecked": "2026-12-01",
   "articleSlug": "ticketmaster-add-to-wallet-button-missing",
   "sources": [
     {
@@ -37,6 +37,12 @@
       "type": "official",
       "accessedAt": "2026-06-01",
       "note": "March 2026: Apple and Ticketmaster expand partnership with Concert Discovery in Apple Music (iOS 26.4); Live Activity Wallet integration continues"
+    },
+    {
+      "url": "https://help.ticketmaster.com/hc/en-us/articles/9612381551761-How-do-I-use-Apple-or-Google-Wallet",
+      "type": "official",
+      "accessedAt": "2026-12-01",
+      "note": "Official help article re-verified Dec 2026: partial pkpass coverage confirmed; transferred tickets and certain VIP/premium ticket types may not show Add to Wallet."
     }
   ]
 }

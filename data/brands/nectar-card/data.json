@@ -7,7 +7,7 @@
   "nativePkpass": "full",
   "iosLiveActivity": false,
   "watchSync": true,
-  "lastChecked": "2026-11-01",
+  "lastChecked": "2026-12-01",
   "articleSlug": "nectar-card-apple-wallet",
   "sources": [
     {
@@ -27,6 +27,12 @@
       "accessedAt": "2026-11-01",
       "type": "official",
       "note": "Nov 2026 re-check: Nectar help FAQ still confirms Add to Wallet flow via QR code in app; full and watchSync status unchanged"
+    },
+    {
+      "url": "https://help.nectar.com/help/faqs/qr-code/how-do-i-add-my-nectar-card-to-google-wallet-or-apple-wallet",
+      "accessedAt": "2026-12-01",
+      "type": "official",
+      "note": "Dec 2026 re-check: Nectar help FAQ still live and confirms Add to Wallet flow via QR code in app; full and watchSync status unchanged"
     }
   ]
 }
