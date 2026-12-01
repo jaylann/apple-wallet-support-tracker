@@ -7,7 +7,7 @@
   "nativePkpass": "none",
   "iosLiveActivity": false,
   "watchSync": false,
-  "lastChecked": "2026-11-01",
+  "lastChecked": "2026-12-01",
   "articleSlug": "stocard-shutting-down",
   "notes": "Stocard is winding down. Cards must be migrated to Klarna or rebuilt as pkpass.",
   "sources": [
@@ -38,8 +38,8 @@
     {
       "url": "https://neatpass.app/learn/stocard-alternative",
       "type": "press",
-      "accessedAt": "2026-11-01",
-      "note": "NeatPass Nov 2026: Stocard shutdown confirmed; Klarna migration documented without Apple Wallet pass export or Watch support; nativePkpass=none unchanged"
+      "accessedAt": "2026-12-01",
+      "note": "NeatPass Dec 2026: Stocard shutdown confirmed; Klarna migration documented without Apple Wallet pass export or Watch support; nativePkpass=none unchanged"
     }
   ]
 }

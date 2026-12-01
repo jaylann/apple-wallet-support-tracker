@@ -7,7 +7,7 @@
   "nativePkpass": "none",
   "iosLiveActivity": false,
   "watchSync": false,
-  "lastChecked": "2026-11-01",
+  "lastChecked": "2026-12-01",
   "articleSlug": "greggs-rewards-apple-wallet",
   "sources": [
     {
@@ -24,9 +24,9 @@
     },
     {
       "url": "https://www.thefinancialwilderness.com/is-greggs-rewards-worth-it-our-review/",
-      "accessedAt": "2026-11-01",
+      "accessedAt": "2026-12-01",
       "type": "press",
-      "note": "Greggs App Review 2026 confirmed still live; loyalty stamp scheme and QR code accessed in-app only; no native Apple Wallet integration; nativePkpass=none unchanged"
+      "note": "Greggs App Review 2026 confirmed still live Dec 2026; loyalty QR code in-app only under Scan screen; no native Apple Wallet pass; nativePkpass=none unchanged"
     }
   ]
 }

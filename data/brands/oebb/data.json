@@ -7,7 +7,7 @@
   "nativePkpass": "none",
   "iosLiveActivity": false,
   "watchSync": false,
-  "lastChecked": "2026-11-01",
+  "lastChecked": "2026-12-01",
   "articleSlug": "oebb-ticket-apple-wallet",
   "notes": "ÖBB app supports Apple Pay for payments but does not offer native pkpass/Apple Wallet ticket storage. Users can place tickets as home-screen widgets only.",
   "sources": [
@@ -28,6 +28,12 @@
       "accessedAt": "2026-11-01",
       "type": "official",
       "note": "Nov 2026 re-check: ÖBB official app page still shows no Apple Wallet pkpass support; none status confirmed"
+    },
+    {
+      "url": "https://apps.apple.com/us/app/%C3%B6bb-tickets/id1041401604",
+      "accessedAt": "2026-12-01",
+      "type": "official",
+      "note": "Dec 2026 re-check: ÖBB Tickets App Store listing confirms no Apple Wallet Wallet support badge; KlimaTicket Ö explicitly excluded from Wallet for security reasons; none status unchanged"
     }
   ]
 }

@@ -7,7 +7,7 @@
   "nativePkpass": "none",
   "iosLiveActivity": false,
   "watchSync": false,
-  "lastChecked": "2026-11-01",
+  "lastChecked": "2026-12-01",
   "articleSlug": "flixbus-ticket-apple-wallet",
   "sources": [
     {
@@ -27,6 +27,12 @@
       "type": "official",
       "accessedAt": "2026-11-01",
       "note": "FlixBus App Store listing confirmed live; no Apple Wallet integration mentioned; six consecutive sweeps found no native pkpass support — downgraded to none"
+    },
+    {
+      "url": "https://neatpass.app/learn/flixbus-ticket-apple-wallet",
+      "type": "community",
+      "accessedAt": "2026-12-01",
+      "note": "Dec 2026 search re-confirms FlixBus has no native Apple Wallet support; ticket flow remains app, PDF, or Manage My Booking only; nativePkpass=none unchanged"
     }
   ]
 }

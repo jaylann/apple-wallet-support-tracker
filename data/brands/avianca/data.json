@@ -7,12 +7,12 @@
   "nativePkpass": "full",
   "iosLiveActivity": false,
   "watchSync": true,
-  "lastChecked": "2026-11-01",
+  "lastChecked": "2026-12-01",
   "articleSlug": "avianca-boarding-pass-apple-wallet",
   "sources": [
     {
       "url": "https://apps.apple.com/us/app/avianca/id590816148",
-      "accessedAt": "2026-11-01",
+      "accessedAt": "2026-12-01",
       "type": "official",
       "note": "Avianca App Store listing shows the Apple Wallet support badge; the app issues the boarding pass after check-in; not among iOS 26 enhanced-pass carriers as of November 2026."
     },

@@ -7,7 +7,7 @@
   "nativePkpass": "partial",
   "iosLiveActivity": false,
   "watchSync": false,
-  "lastChecked": "2026-11-01",
+  "lastChecked": "2026-12-01",
   "articleSlug": "oyster-tfl-apple-wallet",
   "notes": "Apple Pay Express Transit covers contactless payments. Oyster cards themselves are not pkpass.",
   "sources": [
@@ -34,6 +34,12 @@
       "accessedAt": "2026-11-01",
       "type": "official",
       "note": "Nov 2026: Apple UK transport page confirms TfL Express Mode via Apple Pay; Oyster pkpass still not available; TfL digital Oyster via Indra contract years out; partial unchanged"
+    },
+    {
+      "url": "https://tfl.gov.uk/corporate/transparency/freedom-of-information/foi-request-detail?referenceId=FOI-4623-2526",
+      "accessedAt": "2026-12-01",
+      "type": "official",
+      "note": "Dec 2026: TfL FOI confirms digital Oyster in wallets not mandatory in new Revenue Collection Contract (Aug 2026); no committed delivery date; partial status unchanged."
     }
   ]
 }

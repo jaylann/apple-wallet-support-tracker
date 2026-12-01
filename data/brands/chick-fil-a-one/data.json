@@ -7,26 +7,14 @@
   "nativePkpass": "none",
   "iosLiveActivity": false,
   "watchSync": false,
-  "lastChecked": "2026-11-01",
+  "lastChecked": "2026-12-01",
   "articleSlug": "chick-fil-a-one-apple-wallet",
   "sources": [
-    {
-      "url": "https://www.chick-fil-a.com/customer-support/chick-fil-a-one-membership-program/points-and-rewards/can-i-receive-points-without-using-mobile-pay",
-      "accessedAt": "2026-07-11",
-      "type": "official",
-      "note": "Chick-fil-A support: scan the One QR code available through the app or online; no Apple Wallet option offered."
-    },
     {
       "url": "https://discussions.apple.com/thread/254933962",
       "accessedAt": "2026-07-11",
       "type": "community",
       "note": "Apple Community: users report Chick-fil-A stopped supporting the Wallet card; the QR is now only in the app."
-    },
-    {
-      "url": "https://www.chick-fil-a.com/customer-support/chick-fil-a-one-membership-program/points-and-rewards/can-i-receive-points-without-using-mobile-pay",
-      "accessedAt": "2026-08-01",
-      "type": "official",
-      "note": "Re-verified Aug 2026 sweep: official support page still shows no Apple Wallet option; QR code remains in-app only."
     },
     {
       "url": "https://www.chick-fil-a.com/customer-support/chick-fil-a-one-membership-program/points-and-rewards/can-i-receive-points-without-using-mobile-pay",
@@ -39,6 +27,12 @@
       "accessedAt": "2026-11-01",
       "type": "press",
       "note": "Nov 2026 sweep: NeatPass guide confirms Chick-fil-A dropped native Apple Wallet support; One QR code remains in-app only."
+    },
+    {
+      "url": "https://neatpass.app/learn/chick-fil-a-one-apple-wallet",
+      "accessedAt": "2026-12-01",
+      "type": "press",
+      "note": "Dec 2026 sweep: NeatPass guide continues to confirm Chick-fil-A One QR code is in-app only; no native Apple Wallet option."
     }
   ]
 }
