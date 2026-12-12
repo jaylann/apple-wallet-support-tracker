@@ -1,0 +1,30 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "myer-one",
+  "brand": "MYER one",
+  "category": "loyalty",
+  "region": "asia-pacific",
+  "nativePkpass": "partial",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "Myer publishes no Apple-specific steps; its FAQ only says the digital card can be added to 'your phone's wallet'.",
+    "A 2021 App Store review asked Myer to 'bring back Apple Wallet support', suggesting the option has been unreliable."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "myer-one-card-apple-wallet",
+  "sources": [
+    {
+      "url": "https://www.myer.com.au/content/faq",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Myer FAQ: digital MYER one Card is in the MYER one App and can be added to 'your phone's wallet'. Apple Wallet not named."
+    },
+    {
+      "url": "https://apps.apple.com/au/app/myer-one/id568766800",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "MYER one App Store (AU) by Myer: Wallet listed under Supports; a 2021 review asks to bring back Apple Wallet support."
+    }
+  ]
+}

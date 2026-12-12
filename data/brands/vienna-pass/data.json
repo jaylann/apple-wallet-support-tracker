@@ -1,0 +1,31 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "vienna-pass",
+  "brand": "Vienna Pass",
+  "category": "event",
+  "region": "dach",
+  "nativePkpass": "partial",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "Mobile delivery is not available for orders that include Wiener Linien season tickets.",
+    "The pass is personal; staff may ask for photo ID."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "vienna-pass-apple-wallet",
+  "notes": "The Vienna PASS Mobile PASS can be saved to Apple or Google Wallet from the booking confirmation link or My Passes. Adding it does not activate it; activation is the first attraction scan. Orders with Wiener Linien season tickets ship by post or pickup instead.",
+  "sources": [
+    {
+      "url": "https://www.viennapass.de/en/general/mobile-pass",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Vienna PASS: mobile PASS QR can be saved to Apple or Google Wallet from the confirmation link or My Passes; activates at first use."
+    },
+    {
+      "url": "https://www.viennapass.de/en/terms-and-conditions",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Vienna PASS T&Cs s.4: mobile delivery only for orders without Wiener Linien season tickets."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "air-canada",
+  "brand": "Air Canada",
+  "category": "airline",
+  "region": "north-america",
+  "nativePkpass": "full",
+  "iosLiveActivity": true,
+  "watchSync": true,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "air-canada-boarding-pass-apple-wallet",
+  "notes": "Air Canada + Aeroplan app adds boarding passes to Apple Wallet for offline use and advertises real-time updates with Live Activities. Air Canada was among the first airlines to ship the iOS 26 enhanced Wallet boarding pass (Oct 2025); the flight-status Live Activity is opt-in from the Wallet pass. Aeroplan card is a separate Wallet pass.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/ca/app/air-canada-aeroplan/id326459697",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Air Canada + Aeroplan App Store listing: add the boarding pass to Apple Wallet for offline use; 'Real-time updates with Live Activities'."
+    },
+    {
+      "url": "https://thepointsguy.com/news/air-canada-united-debut-apple-boarding-pass",
+      "accessedAt": "2026-12-12",
+      "type": "press",
+      "note": "The Points Guy (Oct 9, 2025): Air Canada officially integrated Apple's iOS 26 redesigned boarding pass; flight-details Live Activity once the pass is in Wallet."
+    },
+    {
+      "url": "https://bgr.com/2158115/us-airlines-that-support-boarding-passes-revamped-apple-wallet/",
+      "accessedAt": "2026-12-12",
+      "type": "press",
+      "note": "BGR (May 2, 2026): lists Air Canada as a live North American airline for Apple Wallet's revamped iOS 26 boarding passes."
+    }
+  ]
+}

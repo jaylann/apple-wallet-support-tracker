@@ -1,0 +1,30 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "aerolineas-argentinas",
+  "brand": "Aerolíneas Argentinas",
+  "category": "airline",
+  "region": "global",
+  "nativePkpass": "partial",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "Add to Apple Wallet is not documented officially and has come and gone in the app (App Store review, Jan 2024)."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "copa-aerolineas-argentinas-jetsmart-boarding-pass-apple-wallet",
+  "notes": "No official Aerolíneas Argentinas page documents Apple Wallet, and the App Store listing (id959589510) only describes a QR boarding pass in Mis Viajes that can be downloaded or emailed. App Store reviews show the Add to Wallet option was removed (Jan 2024) and praised again later (Aug 2024); a Dec 2026 travel guide says passes can be added to a phone wallet. Rated partial pending official confirmation.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/ar/app/aerol%C3%ADneas-argentinas/id959589510",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Aerolíneas Argentinas App Store listing: QR boarding pass in Mis Viajes, download or email; no Wallet claim. Reviews: Wallet option removed (Jan 2024), praised (Aug 2024)."
+    },
+    {
+      "url": "https://www.infoviajera.com/2026/12/como-hacer-el-check-in-online-para-un-vuelo-de-aerolineas-argentinas/",
+      "accessedAt": "2026-12-12",
+      "type": "press",
+      "note": "Info Viajera (Dec 2026) check-in guide: after check-in, boarding passes can be downloaded as PDF or added to the phone wallet on Android or iPhone."
+    }
+  ]
+}

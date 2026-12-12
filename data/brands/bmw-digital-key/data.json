@@ -1,0 +1,27 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "bmw-digital-key",
+  "brand": "BMW Digital Key",
+  "category": "credentials",
+  "region": "global",
+  "nativePkpass": "full",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "autoschluessel-bmw-mercedes-hyundai-kia-apple-wallet",
+  "notes": "Wallet car key (Apple Car Keys / CCC Digital Key), not a .pkpass. BMW was the first automaker with iPhone car keys (2020) and supports them across most of the lineup from model year 2021 (1 to 8 Series, X5/X6/X7, Z4, i4, iX, i5, i7). Digital Key Plus (UWB, hands-free) needs Comfort Access and a newer iPhone; availability varies by model and country.",
+  "sources": [
+    {
+      "url": "https://www.macrumors.com/2025/07/06/iphone-car-key-vehicles-list/",
+      "accessedAt": "2026-12-12",
+      "type": "press",
+      "note": "MacRumors vehicle list: BMW 2021+ 1-8 Series, X5/X6/X7, Z4, 2022+ i4/iX/iX1/iX3, 2023+ i7, 2024+ i5 support iPhone car keys."
+    },
+    {
+      "url": "https://support.apple.com/en-us/118271",
+      "accessedAt": "2026-12-12",
+      "type": "support",
+      "note": "Apple Support: add a car key to Wallet on iPhone or Apple Watch; Watch Series 5+ supported, passive entry needs iPhone 11+/Watch Series 6+."
+    }
+  ]
+}

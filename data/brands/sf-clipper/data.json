@@ -1,0 +1,31 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "sf-clipper",
+  "brand": "Clipper (San Francisco Bay Area)",
+  "category": "transit",
+  "region": "north-america",
+  "nativePkpass": "full",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "Blocked cards and cards with a Gator Pass or VTA SmartPass cannot be transferred to Apple Wallet.",
+    "Requires iPhone 8 or newer on iOS 16.4+ or Apple Watch Series 4+; a card can be on only one device at a time."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "sf-clipper-apple-wallet",
+  "notes": "Not a pkpass: a provisioned Clipper transit card in Apple Wallet with Express Transit. New cards can be bought in Wallet; plastic cards convert via the Clipper app. Adult, Youth, Senior, Clipper Access and START cards are eligible, so the primary flow is classified full.",
+  "sources": [
+    {
+      "url": "https://www.clippercard.com/clipper-on-your-phone",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Clipper: add a new card in Wallet or convert a plastic card in the app; Adult, Youth, Senior, Access and START eligible; Gator Pass/VTA SmartPass excluded; Apple Watch supported."
+    },
+    {
+      "url": "https://www.clippercard.com/apple-pay",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Clipper Apple Pay page: Clipper card in Apple Wallet requires an iPhone 8 or newer running at least iOS 16.4."
+    }
+  ]
+}

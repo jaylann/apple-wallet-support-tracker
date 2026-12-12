@@ -1,0 +1,20 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "sas",
+  "brand": "SAS",
+  "category": "airline",
+  "region": "europe",
+  "nativePkpass": "full",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "sas-norwegian-finnair-boarding-pass-apple-wallet",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/us/app/id605727126",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "SAS App Store listing (v7.9.4): get your digital boarding pass instantly and add it to Apple Wallet; available offline."
+    }
+  ]
+}

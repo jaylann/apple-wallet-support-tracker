@@ -1,0 +1,21 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "batik-air",
+  "brand": "Batik Air",
+  "category": "airline",
+  "region": "asia-pacific",
+  "nativePkpass": "none",
+  "iosLiveActivity": false,
+  "watchSync": false,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "batik-air-boarding-pass-apple-wallet",
+  "notes": "The official Batik Air app (seller PT. Kabin Kita Top) does not mention boarding passes or Wallet and declares no Wallet support. No official Batik Air source documenting an Add to Apple Wallet option was found; the sporadic Wallet buttons described in the NeatPass article could not be verified.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/id/app/batik-air/id1038430077",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Batik Air App Store listing: booking, My Flights and profile features; no boarding pass or Wallet mention and no Wallet capability listed."
+    }
+  ]
+}

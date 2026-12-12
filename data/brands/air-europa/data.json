@@ -1,0 +1,24 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "air-europa",
+  "brand": "Air Europa",
+  "category": "airline",
+  "region": "europe",
+  "nativePkpass": "partial",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "App Store review (Oct): saving to Apple Wallet fails randomly; users fall back to web check-in."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "air-europa-volotea-binter-boarding-pass-apple-wallet",
+  "notes": "The AirEuropa app lets you save boarding passes to Wallet or share them by email/WhatsApp. Rated partial because users report the Wallet save failing intermittently.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/se/app/aireuropa/id813720883",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "AirEuropa App Store listing (v5.29.0): save boarding passes to Wallet or share by email/WhatsApp; a review reports Wallet saving fails randomly."
+    }
+  ]
+}

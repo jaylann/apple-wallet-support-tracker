@@ -1,0 +1,31 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "tui-fly",
+  "brand": "TUI fly",
+  "category": "airline",
+  "region": "dach",
+  "nativePkpass": "partial",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "Package-holiday bookings often arrive as a tour-operator PDF; the Wallet pass only exists after web check-in for the flight.",
+    "myTUI offers the digital boarding pass for 'most' flights, not all."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "tui-fly-bordkarte-apple-wallet",
+  "notes": "TUI Germany's March 2026 travel checklist tells passengers to carry the boarding pass on the smartphone as a PDF, in the Wallet, or (for TUI fly) in the myTUI app. The myTUI app lists Wallet support. No TUI page explicitly documents an Add to Apple Wallet button for TUI fly, so rated partial.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/de/app/id727512443",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "myTUI App Store listing (TUI Deutschland, v18.34.0): digital boarding pass after check-in for most flights; Wallet listed as supported."
+    },
+    {
+      "url": "https://www.tui.com/fileadmin/tuicom/PDF/Reiseablaufplaene/TUI_D_Ablaufplan_Flug_barrierefrei_Stand_31.03.26.pdf",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "TUI flight checklist (Mar 2026): carry the boarding pass on your smartphone as PDF, in the Wallet, or for TUI fly in the myTUI app."
+    }
+  ]
+}

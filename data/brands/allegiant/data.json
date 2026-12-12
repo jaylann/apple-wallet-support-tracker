@@ -1,0 +1,27 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "allegiant",
+  "brand": "Allegiant Air",
+  "category": "airline",
+  "region": "north-america",
+  "nativePkpass": "full",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "allegiant-airlines-boarding-pass-apple-wallet",
+  "notes": "Allegiant's official mobile app page says travellers can get boarding passes on their phone and add them to their wallet after mobile check-in. The Allegiant app (id528413490) displays the boarding pass and sends flight status notifications; no Live Activity is advertised.",
+  "sources": [
+    {
+      "url": "https://www.allegiantair.com/mobile-app",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Allegiant mobile app page: get your boarding pass(es) on your phone and add them to your wallet."
+    },
+    {
+      "url": "https://apps.apple.com/us/app/allegiant/id528413490",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Allegiant App Store listing (Allegiant Travel Company): display the boarding pass and receive flight status notifications; no Live Activity mentioned."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "leclerc",
+  "brand": "E.Leclerc",
+  "category": "loyalty",
+  "region": "europe",
+  "nativePkpass": "none",
+  "iosLiveActivity": false,
+  "watchSync": false,
+  "knownIssues": [
+    "The Mon E.Leclerc App Store listing shows a Wallet badge, but no E.Leclerc page documents adding the Carte E.Leclerc to Apple Wallet."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "leclerc-card-apple-wallet",
+  "notes": "The Carte E.Leclerc is shown in the Mon E.Leclerc app or on plastic. No official Add to Apple Wallet route for the loyalty card is documented, and an Apple Community user reported in 2021 that Leclerc cards could not be added to Wallet. The listing's generic Wallet badge may cover other passes; re-check if E.Leclerc documents a card export.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/fr/app/id756693888",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Mon E.Leclerc App Store listing (FR): show the Carte E.Leclerc in the app at the till; generic Wallet badge, no Wallet card described."
+    },
+    {
+      "url": "https://communities.apple.com/fr/thread/252642425",
+      "accessedAt": "2026-12-12",
+      "type": "community",
+      "note": "Apple Community (Apr 2021): user reports it is impossible to add retailer loyalty cards such as Leclerc to Wallet."
+    }
+  ]
+}

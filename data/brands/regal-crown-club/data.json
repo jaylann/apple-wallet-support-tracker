@@ -1,0 +1,37 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "regal-crown-club",
+  "brand": "Regal Crown Club",
+  "category": "cinema",
+  "region": "north-america",
+  "nativePkpass": "partial",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "No Regal source documents an Apple Wallet pass for the Crown Club / Regal Rewards card itself; the virtual card lives in the Regal app.",
+    "Community report (iPhone 14 Pro / iOS 16 era) of Regal tickets failing to add to Wallet with an 'unknown error'."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "regal-crown-club-apple-wallet",
+  "notes": "The Regal app declares Wallet support and is used to add movie tickets to Apple Wallet; the loyalty card (Crown Club, now Regal Rewards) is a virtual card on the app home screen, and new physical cards are no longer issued. Rated partial because the native Wallet path covers tickets, not the loyalty card.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/us/app/regal-cinemas/id502912815",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Regal App Store listing: Regal Rewards points in the app; Supports lists Wallet; no loyalty card pass described."
+    },
+    {
+      "url": "https://stgregalpoc.cineworld.ie/help/regal-crown-club",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Regal Crown Club help (staging copy): virtual card on the app home screen; new physical cards no longer issued; no Wallet mention."
+    },
+    {
+      "url": "https://discussions.apple.com/thread/254263026",
+      "accessedAt": "2026-12-12",
+      "type": "community",
+      "note": "Apple Community (seen in search): 'Can't add Regal ticket to Apple wallet on iPhone 14 Pro', i.e. Regal tickets normally add to Wallet."
+    }
+  ]
+}

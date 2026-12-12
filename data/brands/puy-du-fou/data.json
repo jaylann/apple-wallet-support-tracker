@@ -1,0 +1,21 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "puy-du-fou",
+  "brand": "Puy du Fou",
+  "category": "event",
+  "region": "europe",
+  "nativePkpass": "none",
+  "iosLiveActivity": false,
+  "watchSync": false,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "parc-asterix-puy-du-fou-ticket-apple-wallet",
+  "notes": "Puy du Fou recommends printing tickets but accepts the QR code from the confirmation email on a phone. Its ticket FAQ mentions no Apple Wallet option; the app is for visit planning.",
+  "sources": [
+    {
+      "url": "https://www.puydufou.com/france/fr/faq/mes-billets/dois-je-imprimer-mes-billets",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Puy du Fou FAQ: printing recommended; tickets can also be shown on a phone via the QR code received by email; no Wallet mention."
+    }
+  ]
+}

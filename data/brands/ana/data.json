@@ -1,0 +1,21 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "ana",
+  "brand": "ANA (All Nippon Airways)",
+  "category": "airline",
+  "region": "asia-pacific",
+  "nativePkpass": "full",
+  "iosLiveActivity": true,
+  "watchSync": true,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "ana-jal-boarding-pass-apple-wallet",
+  "notes": "The ANA app saves boarding passes to Apple Wallet for domestic and international flights and supports Apple Watch boarding. App version 7.7.0 added Live Activities with real-time flight updates on the Lock Screen and Dynamic Island (iOS 16.2+). ANA is not part of Apple's iOS 26 enhanced Wallet boarding pass launch list.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/jp/app/ana/id382028327?l=en",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "ANA App Store listing: save the boarding pass to Wallet, board via Apple Watch; v7.7.0 'Now supports Live Activities' on Lock Screen and Dynamic Island."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "aeroplan",
+  "brand": "Aeroplan",
+  "category": "loyalty",
+  "region": "north-america",
+  "nativePkpass": "full",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "One App Store reviewer reported the Aeroplan card could only be added to Wallet with the iPhone region set to Canada (unconfirmed)."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "aeroplan-card-apple-wallet",
+  "notes": "Air Canada lets members add the Aeroplan card from the Air Canada app to Apple or Google Wallet. It is a separate pass from Air Canada boarding passes; iOS 26 boarding-pass live updates do not apply to the Aeroplan card.",
+  "sources": [
+    {
+      "url": "https://www.aircanada.com/en/travelinfo/traveller/mobile",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Air Canada mobile page: 'Access your Aeroplan card anytime in the Air Canada App' and add it to your Apple or Google Wallet."
+    },
+    {
+      "url": "https://apps.apple.com/ca/app/id326459697",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Air Canada + Aeroplan App Store (CA): app lists Apple Wallet for boarding passes; Aeroplan card not mentioned in description."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "ita-airways",
+  "brand": "ITA Airways",
+  "category": "airline",
+  "region": "europe",
+  "nativePkpass": "full",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "App Store review: ITA passes in Wallet do not surface on the Lock Screen and stay in Wallet for months after the flight."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "eurowings-condor-ita-boarding-pass-apple-wallet",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/it/app/id1589844779",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "ITA Airways App Store listing (v5.650.0): Wallet supported; review notes passes added to Wallet don't show on the Lock Screen."
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "mywaitrose",
+  "brand": "myWaitrose",
+  "category": "loyalty",
+  "region": "uk-ireland",
+  "nativePkpass": "full",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "Personalised offers, vouchers and ScanPayGo require the Waitrose app and account; the Wallet pass only presents the card."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "mywaitrose-card-apple-wallet",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/gb/app/id1346064128",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Waitrose & Partners App Store (GB) by Waitrose Limited: 'You can also now add your myWaitrose card to your Apple Wallet.'"
+    }
+  ]
+}

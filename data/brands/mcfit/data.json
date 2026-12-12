@@ -1,0 +1,27 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "mcfit",
+  "brand": "McFit",
+  "category": "sports",
+  "region": "dach",
+  "nativePkpass": "none",
+  "iosLiveActivity": false,
+  "watchSync": false,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "mcfit-mitgliedskarte-apple-wallet",
+  "notes": "The McFIT Mitglieder App (RSG Group) handles membership management; its App Store listing shows no Wallet support and no digital card. A September 2026 guide says check-in uses the physical membership card picked up at the studio, separate from the app login.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/de/app/mcfit-app/id6479526965",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "McFIT Mitglieder App (RSG Group) App Store listing: membership management; no Wallet badge, digital card or check-in described."
+    },
+    {
+      "url": "https://www.monsterdealz.de/magazin/mcfit-login",
+      "accessedAt": "2026-12-12",
+      "type": "press",
+      "note": "MonsterDealz (Sep 2026): McFIT app is the central login; the physical membership card, picked up at the studio, is used for check-in."
+    }
+  ]
+}

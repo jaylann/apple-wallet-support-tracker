@@ -1,0 +1,32 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "sunexpress",
+  "brand": "SunExpress",
+  "category": "airline",
+  "region": "europe",
+  "nativePkpass": "full",
+  "iosLiveActivity": true,
+  "watchSync": true,
+  "knownIssues": [
+    "Digital boarding passes are not accepted at some SunExpress airports; a printed pass is needed there.",
+    "App Store review (new app): online check-in failed with 'InvalidPaxInformationException'.",
+    "Reviews of the previous SunExpress app (id1524475114, gone from the UK App Store) called its Wallet save buggy."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "sunexpress-boarding-pass-apple-wallet",
+  "notes": "SunExpress replaced its app with 'SunExpress Airlines' (id6630384355), which saves boarding passes to Apple Wallet and added Live Activities with real-time flight updates on the Lock Screen (v1.1.2). The old app's Wallet bugs may no longer apply.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/us/app/id6630384355",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "SunExpress Airlines App Store listing (v1.1.4): save boarding pass to Apple Wallet; v1.1.2 added Live Activities with real-time flight updates."
+    },
+    {
+      "url": "https://www.sunexpress.com/en-gb/mobile-app",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "SunExpress mobile app page: save your boarding pass to your Apple Wallet or share it with your loved ones."
+    }
+  ]
+}

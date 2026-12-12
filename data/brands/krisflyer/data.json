@@ -1,0 +1,36 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "krisflyer",
+  "brand": "KrisFlyer",
+  "category": "loyalty",
+  "region": "asia-pacific",
+  "nativePkpass": "full",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "The card's QR code holds tier and expiry data; the app copy refreshes on open, so re-add the Wallet card after a tier change or renewal."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "krisflyer-card-apple-wallet",
+  "notes": "KrisFlyer and PPS Club members can add the digital membership card from the SingaporeAir app to Apple Wallet. The app has Live Activities for flight status, but not for the membership card, so iosLiveActivity is false.",
+  "sources": [
+    {
+      "url": "https://www.singaporeair.com/de_DE/at/ppsclub-krisflyer/digital-membership-card/",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Singapore Airlines digital card page (DE, seen in search results): log in to the app, tap 'Mitgliedskarte' and add it to Apple Wallet."
+    },
+    {
+      "url": "https://www.singaporeair.com/en_UK/au/faq/krisflyer-rewards-programme/digital-krisflyer-membership-card/",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "SQ FAQ (seen in search results): digital card for all tiers in the app, QR code with tier/expiry, refreshed on open; physical and digital both valid."
+    },
+    {
+      "url": "https://apps.apple.com/sg/app/sq-mobile/id515287841",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Singapore Airlines App Store (SG): Wallet listed under Supports; Live Activity notes cover flight status, not the membership card."
+    }
+  ]
+}

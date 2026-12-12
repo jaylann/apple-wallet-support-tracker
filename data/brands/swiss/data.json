@@ -1,0 +1,30 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "swiss",
+  "brand": "SWISS",
+  "category": "airline",
+  "region": "dach",
+  "nativePkpass": "full",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "Older App Store review: boarding pass not added to Wallet despite being selected."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "swiss-bordkarte-apple-wallet",
+  "notes": "Lufthansa Group (incl. SWISS) was named for Apple's iOS 26 enhanced boarding passes, but no live SWISS rollout is confirmed as of Dec 2026. The app sends real-time push notifications, not a Live Activity.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/ch/app/swiss/id343038584?l=en",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "SWISS App Store listing (v6.650.0): digital boarding passes in the app, Wallet supported; status via push notifications, no Live Activity."
+    },
+    {
+      "url": "https://heise.de/-11256668",
+      "accessedAt": "2026-12-12",
+      "type": "press",
+      "note": "heise (2026): Lufthansa Group named among airlines that support or want to support the improved Wallet boarding pass; SWISS not confirmed live."
+    }
+  ]
+}

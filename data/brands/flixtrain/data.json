@@ -1,0 +1,21 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "flixtrain",
+  "brand": "FlixTrain",
+  "category": "transit",
+  "region": "dach",
+  "nativePkpass": "none",
+  "iosLiveActivity": false,
+  "watchSync": false,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "flixtrain-ticket-apple-wallet",
+  "notes": "FlixTrain's booking confirmation (email/PDF with QR code, also in the Flix app) is the ticket and can be shown digitally; no documented Add to Apple Wallet path. Consistent with the existing flixbus row (none).",
+  "sources": [
+    {
+      "url": "https://www.flixtrain.com/service/train-tickets",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "FlixTrain: the booking confirmation serves as your ticket; show it to train staff digitally, no printing needed; no Apple Wallet option mentioned."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "eva-air",
+  "brand": "EVA Air",
+  "category": "airline",
+  "region": "asia-pacific",
+  "nativePkpass": "partial",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "App Store review (Feb 2020) reported no boarding pass in Wallet despite the app listing Wallet support."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "eva-air-boarding-pass-apple-wallet",
+  "notes": "The EVA AIR app shows mobile boarding passes on its dynamic trip cards and declares Wallet support in the App Store, but no current official text documenting Add to Apple Wallet could be fetched, and a 2020 App Store review reported the boarding pass only in the app, not in Wallet. Rated partial pending official confirmation. No Live Activity found.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/us/app/eva-air/id443099960",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "EVA AIR App Store: real-time flight updates and mobile boarding passes on trip cards; Wallet under Supports; 2020 review says boarding pass only in app; no Live Activity."
+    }
+  ]
+}

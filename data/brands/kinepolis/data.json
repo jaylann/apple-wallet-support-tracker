@@ -1,0 +1,27 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "kinepolis",
+  "brand": "Kinepolis",
+  "category": "cinema",
+  "region": "europe",
+  "nativePkpass": "partial",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "cinesa-yelmo-kinepolis-ticket-apple-wallet",
+  "notes": "Kinepolis was an early Passbook adopter (2012): a link in the kinepolis.be/.fr/.es confirmation email opens the ticket barcode in Wallet. The current app's Feb 2025 notes say 'Wallet and tickets are back available in account', but no current official page confirms the email link per country, so the row is partial.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/es/app/kinepolis/id368204284?l=en",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Kinepolis App Store listing (Kinepolis Group): version 888.8.89 (24/02/2025) notes 'Wallet and tickets are back available in account'."
+    },
+    {
+      "url": "https://mobilemarketingmagazine.com/kinepolis-group-takes-the-lead-with-passbook/",
+      "accessedAt": "2026-12-12",
+      "type": "press",
+      "note": "Mobile Marketing (Sept 2012): Kinepolis Belgium, France and Spain issue tickets to Passbook via a link in the confirmation email."
+    }
+  ]
+}

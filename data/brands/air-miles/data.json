@@ -1,0 +1,31 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "air-miles",
+  "brand": "AIR MILES",
+  "category": "loyalty",
+  "region": "north-america",
+  "nativePkpass": "partial",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "AIR MILES became BMO Blue Rewards in 2026; the app is now 'Blue Rewards' and old AIR MILES branding may linger on saved passes.",
+    "Blue Rewards help pages describing the Wallet step could not be fetched (bmo.com timed out); only the App Store Wallet entry was verified."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "air-miles-card-apple-wallet",
+  "notes": "The Blue Rewards (formerly AIR MILES) app offers a digital member card and lists Wallet under its App Store Supports section. The NeatPass article cites BMO transition support for an 'Add to Wallet' button; that page could not be loaded, so the row stays partial until rechecked.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/ca/app/id388705262",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Blue Rewards (former AIR MILES) App Store (CA) by BMO Blue Rewards, Inc.: 'Access your digital card to scan in-store'; Wallet listed under Supports."
+    },
+    {
+      "url": "https://awardwallet.com/news/air-miles-becoming-blue-rewards/",
+      "accessedAt": "2026-12-12",
+      "type": "press",
+      "note": "AwardWallet: AIR MILES to be rebranded as Blue Rewards in summer 2026; AIR MILES convert to Blue Points."
+    }
+  ]
+}

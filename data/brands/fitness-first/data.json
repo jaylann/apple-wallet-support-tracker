@@ -1,0 +1,30 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "fitness-first",
+  "brand": "Fitness First",
+  "category": "sports",
+  "region": "dach",
+  "nativePkpass": "none",
+  "iosLiveActivity": false,
+  "watchSync": false,
+  "knownIssues": [
+    "The App Store listing shows a Wallet badge, but neither the listing nor Fitness First's FAQ documents a membership card in Apple Wallet."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "fitness-first-membership-card-apple-wallet",
+  "notes": "Fitness First Germany uses a membership card for club access (replacements at reception); the app handles membership, bookings and check-in history. No Apple Wallet membership pass is documented.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/de/app/id1499842546",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Fitness First Germany App Store (DE): app access tied to membership, check-in overview; Wallet badge but no Wallet card described."
+    },
+    {
+      "url": "https://www.fitnessfirst.de/service/faqs",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Fitness First FAQs: lost or damaged membership card is replaced at reception; app login linked to membership; no Wallet mention."
+    }
+  ]
+}

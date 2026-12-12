@@ -1,0 +1,42 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "southwest-airlines",
+  "brand": "Southwest Airlines",
+  "category": "airline",
+  "region": "north-america",
+  "nativePkpass": "full",
+  "iosLiveActivity": true,
+  "watchSync": true,
+  "knownIssues": [
+    "Community reports of the Add to Apple Wallet button missing or doing nothing after Southwest app updates."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "southwest-boarding-pass-apple-wallet",
+  "notes": "Southwest's help center encourages saving the mobile boarding pass from the app or mobile site to Apple Wallet. Southwest began issuing iOS 26 enhanced Wallet boarding passes with a flight-tracking Live Activity in December 2025, first spotted by 9to5Mac before any official announcement.",
+  "sources": [
+    {
+      "url": "https://support.southwest.com/helpcenter/article/what-is-a-mobile-boarding-pass",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Southwest help center: check in via app or mobile site, then save the mobile boarding pass to Apple Wallet or Google Wallet where available."
+    },
+    {
+      "url": "https://9to5mac.com/2025/12/22/apple-wallets-ios-26-boarding-passes-now-offered-by-three-major-airlines/",
+      "accessedAt": "2026-12-12",
+      "type": "press",
+      "note": "9to5Mac (Dec 22, 2025): Southwest now supports iOS 26 Wallet boarding passes with flight-status Live Activity, joining United and Delta."
+    },
+    {
+      "url": "https://bgr.com/2158115/us-airlines-that-support-boarding-passes-revamped-apple-wallet/",
+      "accessedAt": "2026-12-12",
+      "type": "press",
+      "note": "BGR (May 2, 2026): Southwest listed among US airlines live with Apple Wallet's revamped iOS 26 boarding passes."
+    },
+    {
+      "url": "https://community.southwest.com/t5/Check-In-Boarding/Mobile-boarding-pass-apple-wallet/m-p/96926",
+      "accessedAt": "2026-12-12",
+      "type": "community",
+      "note": "Southwest Community thread on adding the mobile boarding pass to Apple Wallet (button under the barcode) and cases where it fails."
+    }
+  ]
+}

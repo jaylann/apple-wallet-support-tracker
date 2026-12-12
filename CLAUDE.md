@@ -73,7 +73,7 @@ Available labels: see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Working with the agent workflows
 
-- `prompts/sweep.md` is the prompt for the monthly sweep. Edit with care — drift in this file changes data quality across all 53 rows.
+- `prompts/sweep.md` is the prompt for the monthly sweep. Edit with care — drift in this file changes data quality across every row in the dataset.
 - `prompts/issue-fix.md` is the narrow per-issue prompt. Should always close the loop with a comment on the issue.
 - Prompt edits are `area:prompts` and require CODEOWNERS review.
 

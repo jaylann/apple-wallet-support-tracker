@@ -1,0 +1,31 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "fnac",
+  "brand": "Fnac",
+  "category": "loyalty",
+  "region": "europe",
+  "nativePkpass": "partial",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "The Wallet card is added through a dedicated link in a Fnac email or SMS, not a documented in-app button; members without the link have no obvious route.",
+    "Users report an old Fnac+ card that cannot be deleted from Wallet after switching cards (Apple Community, 2023)."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "fnac-card-apple-wallet",
+  "notes": "Fnac's own guide (L'Éclaireur Fnac, Nov 2019) describes adding the Fnac+ / Fnac One adherent card to the phone wallet through a link in a Fnac email or SMS ('J'ajoute ma carte'). The Fnac app also shows a digital card. Rated partial because the Wallet route is hidden behind that link and the official guide is dated.",
+  "sources": [
+    {
+      "url": "https://leclaireur.fnac.com/article/cp45313-ajouter-sa-carte-adherent-a-son-smartphone-le-guide/",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Fnac guide (Nov 2019): tap the link in a Fnac email/SMS, 'J'ajoute ma carte', authorise, then 'Ajouter' to put the card in the mobile wallet."
+    },
+    {
+      "url": "https://communities.apple.com/fr/thread/254818105",
+      "accessedAt": "2026-12-12",
+      "type": "community",
+      "note": "Apple Community (Apr 2023): user cannot delete an old Fnac+ loyalty card from Apple Wallet, showing Fnac cards do reach Wallet."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "msc-cruises",
+  "brand": "MSC Cruises",
+  "category": "transit",
+  "region": "global",
+  "nativePkpass": "partial",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "Wallet step is documented only in some markets (e.g. South Africa); other regional MSC pages describe a downloadable boarding pass without a Wallet step"
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "msc-cruise-boarding-pass-apple-wallet",
+  "notes": "MSC's South Africa FAQ says the digital boarding pass is added to Apple or Google Wallet once web check-in is done (via mobile site or MSC for Me app). The global MSC for Me app lists Wallet support and boarding pass download, but MSC's regional pages do not all describe the same Wallet step, so support varies by market.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/pt/app/msc-for-me/id1221939391?l=en",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "MSC for Me App Store listing (MSC Cruises SA): online check-in and boarding pass download; Wallet badge under Supports."
+    },
+    {
+      "url": "https://msccruises.co.za/-/media/zaf/faqs/msc-cruises-faqs-301224F.pdf",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "MSC Cruises South Africa FAQ (Dec 2024): after web check-in the digital boarding pass is added to your Apple or Google wallet (seen via search; PDF returns 401 to bots)."
+    }
+  ]
+}

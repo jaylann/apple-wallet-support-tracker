@@ -1,0 +1,30 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "eurowings",
+  "brand": "Eurowings",
+  "category": "airline",
+  "region": "dach",
+  "nativePkpass": "full",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "Older App Store reviews reported 'Add to wallet' errors in some app versions."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "eurowings-bordkarte-apple-wallet",
+  "notes": "Eurowings is part of the Lufthansa Group, which Apple named for iOS 26 enhanced boarding passes; no live Eurowings rollout is confirmed as of Dec 2026, and the app listing mentions no Live Activity.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/de/app/eurowings/id1063273316?l=en-GB",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Eurowings App Store listing (v26.8.0): mobile boarding pass can be added to Apple or Google Wallet; v26.5.0 localised Wallet airport names."
+    },
+    {
+      "url": "https://heise.de/-11256668",
+      "accessedAt": "2026-12-12",
+      "type": "press",
+      "note": "heise (2026): Lufthansa Group named for the improved Wallet boarding pass, without naming Eurowings or confirming it live."
+    }
+  ]
+}

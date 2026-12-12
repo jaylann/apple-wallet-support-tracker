@@ -1,0 +1,33 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "mercedes-benz-digital-key",
+  "brand": "Mercedes-Benz Digital Key",
+  "category": "credentials",
+  "region": "global",
+  "nativePkpass": "partial",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "autoschluessel-bmw-mercedes-hyundai-kia-apple-wallet",
+  "notes": "Wallet car key (Apple Car Keys), not a .pkpass. Launched on the 2024 E-Class, then 2025 EQE/EQS; from September 2026 an MB.OS 2.1.1 over-the-air update adds it to further lines such as the new CLA and S-Class W223 (needs pre-equipment code 896 and iOS 26). Limited to specific models and equipment, so partial.",
+  "sources": [
+    {
+      "url": "https://www.macrumors.com/2025/07/06/iphone-car-key-vehicles-list/",
+      "accessedAt": "2026-12-12",
+      "type": "press",
+      "note": "MacRumors vehicle list: Mercedes-Benz 2024+ E-Class, 2025+ EQE and EQS support iPhone car keys; availability varies by country."
+    },
+    {
+      "url": "https://mbpassion.de/2026/09/apple-wallet-key-nun-auch-fuer-mercedes/",
+      "accessedAt": "2026-12-12",
+      "type": "community",
+      "note": "MBpassion (14 Sep 2026): Apple Wallet key via MB.OS 2.1.1 OTA for more lines incl. CLA and S-Class W223; needs code 896 and iOS 26."
+    },
+    {
+      "url": "https://support.apple.com/en-us/118271",
+      "accessedAt": "2026-12-12",
+      "type": "support",
+      "note": "Apple Support: car keys in Wallet work on iPhone XS+ and Apple Watch Series 5+; compatibility is confirmed by the automaker."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "alhambra",
+  "brand": "Alhambra (Granada)",
+  "category": "event",
+  "region": "europe",
+  "nativePkpass": "none",
+  "iosLiveActivity": false,
+  "watchSync": false,
+  "knownIssues": [
+    "Tickets are personal; original ID or passport must be shown with the QR code."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "alhambra-sagrada-familia-tickets-apple-wallet",
+  "notes": "The Alhambra's official ticket site sells timed tickets delivered as a QR code by email, accepted in physical or digital format. No Apple Wallet pass or official ticket app found; in-app/PDF QR only.",
+  "sources": [
+    {
+      "url": "https://tickets.alhambra-patronato.es/en/",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Official Alhambra ticket site: carry the ticket with QR code in physical or digital format, with original ID or passport."
+    }
+  ]
+}

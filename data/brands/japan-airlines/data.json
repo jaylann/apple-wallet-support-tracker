@@ -1,0 +1,31 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "japan-airlines",
+  "brand": "Japan Airlines (JAL)",
+  "category": "airline",
+  "region": "asia-pacific",
+  "nativePkpass": "full",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "Wallet passes do not update after booking or seat changes; re-register from the JAL app and delete the old pass.",
+    "Mobile boarding passes in Apple Wallet or Google Wallet cannot be used for JAL's international quick service; some airports and India entry require paper passes."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "ana-jal-boarding-pass-apple-wallet",
+  "notes": "JAL documents Add to Apple Wallet from the JAL app flight details screen and from the web check-in boarding pass page, one pass per segment, with Apple Watch support. The JAL app pushes gate and delay notifications, but no Live Activity was found.",
+  "sources": [
+    {
+      "url": "https://www.jal.co.jp/jp/en/k-tai/appli/passbook/",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "JAL Wallet page (seen via search snippet; site blocks automated fetch): Add to Apple Wallet from the JAL app or web check-in, per segment; passes do not auto-update after changes."
+    },
+    {
+      "url": "https://apps.apple.com/jp/app/japan-airlines/id351785536?l=en",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Japan Airlines App Store listing: Wallet under Supports; real-time push notifications for gate changes or delays; no Live Activity mentioned."
+    }
+  ]
+}

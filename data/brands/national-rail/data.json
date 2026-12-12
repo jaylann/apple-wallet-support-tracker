@@ -1,0 +1,25 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "national-rail",
+  "brand": "National Rail (UK)",
+  "category": "transit",
+  "region": "uk-ireland",
+  "nativePkpass": "partial",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "Wallet support depends on the train company or retailer; some mTickets are locked to an operator/retailer app.",
+    "eTickets are emailed as PDFs; a Wallet button is not guaranteed."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "national-rail-tickets-apple-wallet",
+  "notes": "National Rail is a network brand, not a single issuer. National Rail states mTickets can be stored in an Apple or Google wallet or in an operator/retailer app; whether a ticket reaches Apple Wallet varies by operator and retailer. Classified partial.",
+  "sources": [
+    {
+      "url": "https://www.nationalrail.co.uk/tickets-railcards-and-offers/buying-a-ticket/smart-tickets/",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "National Rail: eTickets are emailed PDFs with a barcode; mTickets are stored on the phone via your Apple or Google wallet or a train company/retailer app."
+    }
+  ]
+}

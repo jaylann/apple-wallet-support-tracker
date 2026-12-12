@@ -1,0 +1,31 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "heathrow-express",
+  "brand": "Heathrow Express",
+  "category": "transit",
+  "region": "uk-ireland",
+  "nativePkpass": "partial",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "Wallet add is documented only in the Heathrow Express app; the website and help centre do not document a Wallet button for emailed tickets.",
+    "Combined Heathrow Express + London Underground bookings must be collected from a station ticket machine."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "heathrow-express-ticket-apple-wallet",
+  "notes": "The Heathrow Express iOS app lets riders add tickets to their mobile wallet (Wallet badge on the App Store). Only the app route is documented, so partial. Apple Pay/Google Pay contactless at barriers is separate pay-as-you-go, not a pkpass.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/gb/app/heathrow-express/id399209321",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Heathrow Express App Store listing: 'you can still add your Heathrow Express tickets to your mobile wallet'; Wallet badge; no Live Activities."
+    },
+    {
+      "url": "https://www.heathrowexpress.com/",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Heathrow Express home: book faster in the app; Apple Pay or Google Pay can be used for contactless pay-as-you-go; no Wallet ticket mention on web."
+    }
+  ]
+}

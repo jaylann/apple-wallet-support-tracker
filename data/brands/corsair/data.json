@@ -1,0 +1,27 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "corsair",
+  "brand": "Corsair",
+  "category": "airline",
+  "region": "europe",
+  "nativePkpass": "partial",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "transavia-corsair-boarding-pass-apple-wallet",
+  "notes": "No Corsair app: after web check-in the boarding pass is emailed 'to have it on your mobile'. A 2022 rollout with Captain Wallet lets passengers add the boarding pass to Apple Wallet from that email. Rated partial because Corsair's own check-in page does not mention Apple Wallet.",
+  "sources": [
+    {
+      "url": "https://www.flycorsair.com/en/information/online-check-in",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Corsair online check-in: boarding pass by email to have it on your mobile, download or print; no Wallet wording."
+    },
+    {
+      "url": "https://www.solutions-numeriques.com/corsair-digitalise-le-parcours-dembarquement-des-passagers-sur-smartphone/",
+      "accessedAt": "2026-12-12",
+      "type": "press",
+      "note": "Solutions Numériques (25 Jan 2022): Corsair boarding passes go into Apple Wallet or Google Pay without an app, built with Captain Wallet."
+    }
+  ]
+}

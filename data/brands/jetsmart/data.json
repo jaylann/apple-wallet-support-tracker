@@ -1,0 +1,21 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "jetsmart",
+  "brand": "JetSMART",
+  "category": "airline",
+  "region": "global",
+  "nativePkpass": "none",
+  "iosLiveActivity": false,
+  "watchSync": false,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "copa-aerolineas-argentinas-jetsmart-boarding-pass-apple-wallet",
+  "notes": "JetSMART handles online check-in on jetsmart.com; its own check-in guide says to download the boarding pass or keep a screenshot on the phone, and mentions neither an app nor Apple Wallet. Airport check-in or printing can cost extra.",
+  "sources": [
+    {
+      "url": "https://jetsmart.com/blog/como-hacer-el-check-in-online",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "JetSMART check-in guide: check in on the website, download the boarding pass or save a screenshot on the phone; no app or Apple Wallet mentioned."
+    }
+  ]
+}

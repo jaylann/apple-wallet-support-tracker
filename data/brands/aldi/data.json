@@ -1,0 +1,21 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "aldi",
+  "brand": "ALDI",
+  "category": "loyalty",
+  "region": "dach",
+  "nativePkpass": "none",
+  "iosLiveActivity": false,
+  "watchSync": false,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "rewe-bonus-edeka-aldi-apple-wallet",
+  "notes": "ALDI runs no loyalty card or bonus programme in Germany. In a 20 July 2026 press release ALDI SÜD rejected app-exclusive discounts and loyalty programmes. There is no ALDI loyalty pass to add to Wallet.",
+  "sources": [
+    {
+      "url": "https://www.aldi-sued.de/newsroom/alle-pressemitteilungen/unternehmen/2026/aldi-setzt-auf-den-besten-preis-fuer-alle-und-verzichtet-deshalb-auf-app-rabatte",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "ALDI SÜD press release (20 Jul 2026): one price for all, no app-exclusive discounts; criticises loyalty programmes."
+    }
+  ]
+}

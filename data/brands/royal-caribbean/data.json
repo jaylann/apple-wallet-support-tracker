@@ -1,0 +1,21 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "royal-caribbean",
+  "brand": "Royal Caribbean",
+  "category": "transit",
+  "region": "global",
+  "nativePkpass": "full",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "royal-caribbean-set-sail-pass-wallet",
+  "notes": "After online check-in, the SetSail Pass (boarding pass) can be added to Apple Wallet from the Royal Caribbean app; Royal Caribbean's FAQ says Samsung Pay and Google Wallet are not available yet. The NeatPass article reports the Wallet button often erroring out; not confirmed by an official or press source.",
+  "sources": [
+    {
+      "url": "https://www.royalcaribbean.com/faq/questions/will-my-boarding-pass-be-viewable-in-the-app-or-my-digital-wallet",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Royal Caribbean FAQ: 'You can add your boarding pass to Apple Wallet.' Samsung Pay and Google Wallet are not available yet."
+    }
+  ]
+}

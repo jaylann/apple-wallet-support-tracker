@@ -1,0 +1,38 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "air-new-zealand",
+  "brand": "Air New Zealand",
+  "category": "airline",
+  "region": "asia-pacific",
+  "nativePkpass": "partial",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "All airports on the trip must accept electronic boarding passes; otherwise a printed or airport-issued pass is required.",
+    "Air NZ states that screenshots and emailed passes are not accepted; its pages name only app-shown passes as accepted electronic passes.",
+    "Offline passes do not reflect upgrades or seat changes until the app is back online."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "air-new-zealand-boarding-pass-apple-wallet",
+  "notes": "The Air NZ app lets travellers keep the digital boarding pass in the app or add it to Apple Wallet, and the Airpoints card can be added to Wallet (v4.13.0, Aug 2025). Rated partial because electronic passes are only usable where every airport on the trip accepts them, and Air NZ's own pages name only passes shown in the Air NZ app as accepted electronic passes. No Live Activity found.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/nz/app/air-nz/id304851207",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Air NZ App Store listing: access the digital boarding pass in the app or add it to Apple Wallet; Wallet under Supports; Airpoints card to Wallet (v4.13.0)."
+    },
+    {
+      "url": "https://www.airnewzealand.com/en-nz/travel-info/travel-requirements/accepted-boarding-passes",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Air NZ accepted boarding passes: use the Air NZ app for mobile passes; screenshots/email not accepted; all airports on the trip must accept electronic passes."
+    },
+    {
+      "url": "https://www.airnewzealand.com/air-nz-app/",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Air NZ app page: digital boarding pass stored offline in the app, real-time gate and boarding info via push notifications; no Wallet or Live Activity mention."
+    }
+  ]
+}

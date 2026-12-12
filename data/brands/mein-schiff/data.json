@@ -1,0 +1,27 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "mein-schiff",
+  "brand": "Mein Schiff (TUI Cruises)",
+  "category": "transit",
+  "region": "dach",
+  "nativePkpass": "none",
+  "iosLiveActivity": false,
+  "watchSync": false,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "mein-schiff-bordkarte-apple-wallet",
+  "notes": "The Mein Schiff app listing (TUI Cruises GmbH) carries a Wallet badge, but its description, release notes, app FAQ and check-in pages never mention adding the Schiffspass (cruise ticket) to Wallet. The Bordkarte is a physical cabin card. Treated as none until a Wallet button is confirmed; re-check, since the badge suggests some PassKit use.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/DE/app/id354691241",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Mein Schiff App Store listing (TUI Cruises): Wallet badge under Supports, but no Wallet, Schiffspass or Bordkarte mention in description or release notes."
+    },
+    {
+      "url": "https://www.meinschiff.com/en/faq/mein-schiff-app",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Mein Schiff app FAQ: questions cover account, excursions, onboard WiFi and bill; none mention Wallet or the cruise ticket in Wallet."
+    }
+  ]
+}

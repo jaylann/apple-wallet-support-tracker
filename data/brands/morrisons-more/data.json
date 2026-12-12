@@ -1,0 +1,38 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "morrisons-more",
+  "brand": "Morrisons More",
+  "category": "loyalty",
+  "region": "uk-ireland",
+  "nativePkpass": "full",
+  "iosLiveActivity": false,
+  "watchSync": false,
+  "knownIssues": [
+    "Morrisons help (2023 wording, per search results) said the More Card cannot be used from Apple Watch.",
+    "After a card replacement, the saved Wallet card must be replaced via the + icon next to the barcode in the app.",
+    "Offers, Fivers and account actions stay in the Morrisons More app or website."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "morrisons-more-card-apple-wallet",
+  "notes": "Official route: open the Morrisons More app, tap the home-page barcode, then 'Add to Apple Wallet'. watchSync is false because Morrisons' help stated the More Card can't be used from the watch; recheck.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/gb/app/morrisons-more/id919226668",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Morrisons More App Store (GB): 'your digital card ready to scan straight from the app or mobile wallet'."
+    },
+    {
+      "url": "https://morrisons.com/help/morrisons-more/morrisons-more-technical-issues",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Morrisons More technical help (seen in search results): tap the barcode, then 'Add to Apple Wallet' and 'add'. Page returned 404 to direct fetch."
+    },
+    {
+      "url": "https://theinterface.uk/2022/10/20/uk-supermarket-morrisons-adds-support-for-my-morrisons-loyalty-card-in-apple-wallet",
+      "accessedAt": "2026-12-12",
+      "type": "community",
+      "note": "The Interface (Oct 2022): Morrisons added Apple Wallet support for its loyalty card."
+    }
+  ]
+}

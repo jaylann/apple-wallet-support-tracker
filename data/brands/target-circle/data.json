@@ -1,0 +1,27 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "target-circle",
+  "brand": "Target Circle",
+  "category": "loyalty",
+  "region": "north-america",
+  "nativePkpass": "none",
+  "iosLiveActivity": false,
+  "watchSync": false,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "target-circle-apple-wallet",
+  "notes": "Target Circle is applied through the barcode in the Target app's own Wallet tab. Target says the barcode is unique per session, expires after several minutes, is not reusable and cannot be saved to Apple Wallet. Mobile number lookup also works at checkout.",
+  "sources": [
+    {
+      "url": "https://www.target.com/help/articles/payment-options/wallet",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Target Wallet help: unique barcode per session, expires in minutes, 'isn't re-usable and cannot be saved to Apple Wallet'; includes Target Circle by default."
+    },
+    {
+      "url": "https://tgtfiles.target.com/redsky/how-wallet-works.html",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Target 'How Wallet Works': unique barcode each time Wallet is opened; expires after several minutes, so it can't be screenshotted or printed."
+    }
+  ]
+}

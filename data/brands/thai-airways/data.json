@@ -1,0 +1,27 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "thai-airways",
+  "brand": "Thai Airways",
+  "category": "airline",
+  "region": "asia-pacific",
+  "nativePkpass": "partial",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "thai-airways-boarding-pass-apple-wallet",
+  "notes": "The THAI app checks in from 24h before departure, lets travellers download the boarding pass, and declares Wallet support (Samsung Wallet added in v9.1, 2025; boarding pass redesigned in v9.6). An App Store review confirms sending the boarding pass to Apple Wallet, but no current official THAI page documenting the Apple Wallet button could be fetched, so rated partial. No Live Activity found.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/th/app/thai-airways/id1393912966",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Thai Airways App Store: check in 24h before and download your boarding pass; Wallet under Supports; v9.1 Samsung Wallet; v9.6 updated boarding pass; no Live Activity."
+    },
+    {
+      "url": "https://apps.apple.com/th/app/thai-airways/id1393912966?l=th",
+      "accessedAt": "2026-12-12",
+      "type": "community",
+      "note": "App Store review (3 Dec 2018, Thai): users can tap to send the boarding pass to Apple Wallet."
+    }
+  ]
+}

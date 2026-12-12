@@ -1,0 +1,27 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "helloasso",
+  "brand": "HelloAsso",
+  "category": "event",
+  "region": "europe",
+  "nativePkpass": "none",
+  "iosLiveActivity": false,
+  "watchSync": false,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "weezevent-helloasso-ticket-apple-wallet",
+  "notes": "HelloAsso tickets are a named PDF with a unique QR code (download link in the confirmation email) and also appear in the HelloAsso app, which keeps them offline. Neither HelloAsso's help center nor its App Store listing mentions Apple Wallet; no native pkpass path found.",
+  "sources": [
+    {
+      "url": "https://centredaide.helloasso.com/association?question=quels-documents-sont-envoyes-aux-payeurs-apres-leurs-paiements",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "HelloAsso help: when ticketing is on, participants get a link to download their ticket as a PDF in the confirmation email."
+    },
+    {
+      "url": "https://apps.apple.com/fr/app/helloasso/id6448798696",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "HelloAsso App Store listing: event tickets in the app with offline access; no Wallet support listed."
+    }
+  ]
+}

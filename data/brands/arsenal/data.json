@@ -1,0 +1,38 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "arsenal",
+  "brand": "Arsenal FC",
+  "category": "sports",
+  "region": "uk-ireland",
+  "nativePkpass": "full",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "Apple Wallet entry is NFC only; there is no QR code or barcode on Apple devices.",
+    "Automatic Updates must be on, or purchased fixtures may not appear on the pass.",
+    "The pass cannot be forwarded from Wallet; screenshots are not accepted."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "arsenal-digital-pass-apple-wallet",
+  "notes": "The Arsenal Digital Pass is the club's NFC membership pass in Apple Wallet, added from the Arsenal app Ticket Hub. Physical membership cards no longer open the turnstiles. Purchased tickets load onto the pass before each fixture.",
+  "sources": [
+    {
+      "url": "https://www.arsenal.com/digital-ticketing-iphone-guide-aez3I9U8UKXF",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Arsenal iPhone guide: download the pass from the app's Ticket Hub, tap Add; NFC pass works on iPhone and Apple Watch."
+    },
+    {
+      "url": "https://www.arsenal.com/digitalticketingfaqs",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Arsenal FAQ: entry on Apple devices is NFC only; stadium access via digital pass, physical membership cards no longer work."
+    },
+    {
+      "url": "https://assets.arsenal.com/prod/files/file/gm-0ba64aa5-15be-467f-8adb-a180308ea598-membership-tcs-26-27f29cxz0a.pdf",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Arsenal membership T&Cs 2026-27: tickets appear on the wallet pass about a week before the fixture; copies/screenshots not accepted."
+    }
+  ]
+}

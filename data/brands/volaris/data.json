@@ -1,0 +1,31 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "volaris",
+  "brand": "Volaris",
+  "category": "airline",
+  "region": "north-america",
+  "nativePkpass": "full",
+  "iosLiveActivity": true,
+  "watchSync": true,
+  "knownIssues": [
+    "App Store reviews of the legacy Volaris app (id945390888) reported the Add to Wallet option disappearing after an update; the replacement app is the supported route.",
+    "Boarding pass is withheld until the airport use fee (TUA) is paid and international document steps are complete."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "aeromexico-volaris-viva-boarding-pass-apple-wallet",
+  "notes": "Volaris runs check-in exclusively in its app (formerly Volaris 2.0, id6739004533) and tells passengers to save the boarding pass to Wallet. The app's release notes reference Live Activities for real-time flight tracking (v2.9.0, v2.11.1); this is an in-app Live Activity, not an iOS 26 enhanced Wallet pass.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/us/app/volaris-2-0/id6739004533",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Volaris App Store listing: add your boarding pass to your wallet app; version notes mention Live Activities to track your flight in real time."
+    },
+    {
+      "url": "https://cms.volaris.com/es/informacion-util/antes-de-tu-vuelo/haz-check-in/",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Volaris check-in page: check-in is available exclusively in the app; after check-in, save the boarding pass in your Wallet."
+    }
+  ]
+}

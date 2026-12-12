@@ -1,0 +1,25 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "iryo",
+  "brand": "iryo",
+  "category": "transit",
+  "region": "europe",
+  "nativePkpass": "partial",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "Wallet download only from the iryo app for tickets in your account; emailed PDF tickets have no Wallet button.",
+    "App Store reviews report login/captcha hangs on iOS."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "ouigo-iryo-train-ticket-apple-wallet",
+  "notes": "iryo added Wallet ticket downloads to its app in June 2023 (v1.2.3). The option needs the ticket to be in your iryo account; the PDF ticket from email has no native Wallet path. Classified partial.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/es/app/iryo/id6444018990",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "iryo App Store listing: Wallet (Cartera) badge; version 1.2.3 (09/06/2023) notes 'Ya puedes descargar tus billetes en wallet'; no Live Activities."
+    }
+  ]
+}

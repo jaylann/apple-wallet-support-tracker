@@ -1,0 +1,30 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "triangle-rewards",
+  "brand": "Triangle Rewards",
+  "category": "loyalty",
+  "region": "north-america",
+  "nativePkpass": "partial",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "Canadian Tire says the card can be added to a 'digital wallet' through the Triangle App but names no wallet and publishes no steps."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "triangle-rewards-apple-wallet",
+  "notes": "Canadian Tire's My Canadian Tire help says the Triangle Rewards card can be added to a digital wallet via the Triangle App, and the app lists Wallet under its App Store Supports section. Partial because Apple Wallet is not named and no flow is documented.",
+  "sources": [
+    {
+      "url": "https://www.canadiantire.ca/en/customer-service/my-canadian-tire.html",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Canadian Tire help: 'You can also add your card to your digital wallet through the Triangle App.'"
+    },
+    {
+      "url": "https://apps.apple.com/ca/app/triangle/id1343453471",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Triangle App Store (CA) by Canadian Tire Corporation: Wallet listed under Supports; description doesn't mention Wallet."
+    }
+  ]
+}

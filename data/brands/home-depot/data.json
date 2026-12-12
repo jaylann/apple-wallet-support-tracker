@@ -1,0 +1,31 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "home-depot",
+  "brand": "The Home Depot (gift card)",
+  "category": "loyalty",
+  "region": "north-america",
+  "nativePkpass": "partial",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "Wallet option applies to eGift Cards only; plastic gift cards have no native Wallet path.",
+    "Online use still needs the card number and PIN added to the HomeDepot.com account."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "home-depot-gift-card-apple-wallet",
+  "notes": "Home Depot's gift card FAQ says eGift Cards can be printed, added to Apple Wallet, or saved to Google Wallet; the option has existed since the Passbook era (2019 newsroom post). Rated partial because it is limited to the eGift product.",
+  "sources": [
+    {
+      "url": "https://www.homedepot.com/c/Gift_Card_FAQ",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Home Depot gift card FAQ (seen in search; HTTP 403 on fetch): eGift Cards can be printed, added to Apple Wallet or saved to Google Wallet."
+    },
+    {
+      "url": "https://corporate.homedepot.com/newsroom/eco-friendly-gift-guide-merrier-and-greener-holiday-season",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Home Depot newsroom (Dec 2019): eGift Card recipients can add it to Apple Passbook or save it to Google Wallet."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "renfe",
+  "brand": "Renfe",
+  "category": "transit",
+  "region": "europe",
+  "nativePkpass": "partial",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "Wallet add from the app fails for some users; the 'Enviar billetes a Passbook' email link from the website is reported as more reliable.",
+    "Recurring-traveller pass (abono) trips reported as not adding to Apple Wallet although shown in the Renfe app.",
+    "The Passbook email is not sent automatically; it must be requested at the end of the purchase."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "renfe-apple-wallet",
+  "notes": "Renfe long-distance tickets (AVE, Avlo etc.) can be added to Apple Wallet from the Renfe app (wallet icon in Mis viajes) or via the 'Enviar billetes a Passbook' email option after a web purchase. Inconsistent across products and users, so partial.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/es/app/renfe/id1544224672",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Renfe App Store listing shows the Wallet (Cartera) compatibility badge; description: save your ticket on your phone; no Live Activities mentioned."
+    },
+    {
+      "url": "https://www.applesfera.com/general/renfe-lanza-superprecios-billetes-a-9-euros-fechas-requisitos-como-comprarlos-validarlos-tu-iphone",
+      "accessedAt": "2026-12-12",
+      "type": "press",
+      "note": "Applesfera (May 2025): web checkout offers 'Enviar billetes a Passbook' by email; in the app, link the ticket in Mis viajes and tap the wallet icon to download it."
+    },
+    {
+      "url": "https://communities.apple.com/es/thread/256024719",
+      "accessedAt": "2026-12-12",
+      "type": "community",
+      "note": "Apple Community: Renfe abono tickets not adding to Wallet from the app; web 'send to Passbook' email link worked."
+    }
+  ]
+}

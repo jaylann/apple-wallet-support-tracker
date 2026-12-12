@@ -1,0 +1,31 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "sagrada-familia",
+  "brand": "Sagrada Família",
+  "category": "event",
+  "region": "europe",
+  "nativePkpass": "full",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "Tickets bought through resellers are not accepted, whatever their format.",
+    "Tickets are nominative; official photo ID is required at entry."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "alhambra-sagrada-familia-tickets-apple-wallet",
+  "notes": "The basilica's conditions of sale list Passbook/Wallet as one of four equally valid ticket formats (print, PDF, Wallet, official app). The official app also lists Wallet support.",
+  "sources": [
+    {
+      "url": "https://sagradafamilia.org/en/rules-and-conditions-of-sale",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Sagrada Família conditions 3.7.3: download tickets in Passbook or Wallet format; 3.8: all four formats equally valid."
+    },
+    {
+      "url": "https://apps.apple.com/app/id1570335095",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Sagrada Familia Official App Store listing: link tickets to the app for entry; Wallet support badge."
+    }
+  ]
+}

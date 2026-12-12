@@ -1,0 +1,31 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "deutschlandcard",
+  "brand": "DeutschlandCard",
+  "category": "loyalty",
+  "region": "dach",
+  "nativePkpass": "none",
+  "iosLiveActivity": false,
+  "watchSync": false,
+  "knownIssues": [
+    "Programme wound down: no new points since 30 Oct 2026; DeutschlandCard GmbH set to end operations by 30 Nov 2026.",
+    "The DeutschlandCard app listing on the German App Store returned 404 when checked on 2026-12-12."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "deutschlandcard-apple-wallet",
+  "notes": "No official Apple Wallet pass was ever found; the digital card lived in the DeutschlandCard app. Bertelsmann announced in April 2026 that the programme would close by 30 November 2026. Prize redemption and point donations stay open until 31 December 2026. Row kept for historical reference.",
+  "sources": [
+    {
+      "url": "https://www.deutschlandcard.de/aktuelles",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "DeutschlandCard: no new points from 30 Oct 2026; prizes and donations until 31 Dec 2026; points stay valid under the terms."
+    },
+    {
+      "url": "https://www.mobiflip.de/deutschlandcard-beendet-betrieb-bis-november-2026/amp/",
+      "accessedAt": "2026-12-12",
+      "type": "press",
+      "note": "mobiFlip (14 Apr 2026): DeutschlandCard ends operations by end of November 2026, per Bertelsmann."
+    }
+  ]
+}

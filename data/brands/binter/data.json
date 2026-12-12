@@ -1,0 +1,20 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "binter",
+  "brand": "Binter",
+  "category": "airline",
+  "region": "europe",
+  "nativePkpass": "full",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "air-europa-volotea-binter-boarding-pass-apple-wallet",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/us/app/-/id929074339",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Binter App Store listing (Binter Sistemas): online check-in stores boarding passes on the device, compatible with Wallet."
+    }
+  ]
+}

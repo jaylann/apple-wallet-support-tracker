@@ -1,0 +1,31 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "leroy-merlin",
+  "brand": "Leroy Merlin",
+  "category": "loyalty",
+  "region": "europe",
+  "nativePkpass": "partial",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "In Aug 2024 a French user reported that the app's link to add the Leroy Merlin card to Cartes (Wallet) did nothing; the developer said it would investigate.",
+    "No Leroy Merlin help page documents the Wallet step; the separate Spanish app was not verified."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "leroy-merlin-card-apple-wallet",
+  "notes": "The French Leroy Merlin app lists the dematerialised Leroy&Moi loyalty card and declares Wallet support on the App Store. A 2024 review confirms the app offers adding the card to Cartes/Wallet but reports the link failing. Rated partial: the route exists in France but is undocumented and reported as unreliable.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/fr/app/leroy-merlin/id370400343",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Leroy Merlin App Store (FR): Wallet badge; Leroy&Moi card in app; Aug 2024 review says add-to-Cartes link did nothing, developer replied."
+    },
+    {
+      "url": "https://apps.apple.com/gb/app/leroy-merlin/id370400343",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Leroy Merlin App Store (GB storefront): Wallet badge; loyalty card always with you in the app; no Wallet steps described."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "via-rail",
+  "brand": "VIA Rail Canada",
+  "category": "transit",
+  "region": "north-america",
+  "nativePkpass": "partial",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "Wallet support is shown only for the VIA Rail app (Wallet badge); VIA's web pages and FAQ do not document a Wallet button for emailed boarding passes."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "via-rail-apple-wallet",
+  "notes": "The VIA Rail iOS app declares Apple Wallet support and shows the boarding pass on the day of travel. Official web pages document no Wallet route for emailed boarding passes, and evidence is limited to the App Store listing, so partial.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/ca/app/via-rail/id1023455499",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "VIA Rail App Store listing: Wallet badge; developer reply (Nov 2024) says the home screen shows the boarding pass and train status on travel day; no Live Activities."
+    },
+    {
+      "url": "https://www.viarail.ca/en/mobile-app-train-booking",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "VIA Rail app page: boarding pass easily accessible in the app, real-time train notifications; no Apple Wallet or Live Activity mention."
+    }
+  ]
+}

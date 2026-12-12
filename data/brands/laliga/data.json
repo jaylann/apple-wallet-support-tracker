@@ -1,0 +1,37 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "laliga",
+  "brand": "LaLiga clubs",
+  "category": "sports",
+  "region": "europe",
+  "nativePkpass": "partial",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "Each club runs its own ticketing; FC Barcelona match tickets are only available in the club's Tickets app.",
+    "Atlético de Madrid Wallet entry is NFC and needs a Face ID or Touch ID iPhone (not 5s)."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "laliga-ticket-apple-wallet",
+  "notes": "No league-wide Wallet path. Atlético de Madrid offers NFC Apple Wallet season and match tickets (first LaLiga club, Feb 2025, with LaLiga and Sportian); FC Barcelona keeps match tickets in its app with a QR that activates about two hours before kick-off. Other clubs vary.",
+  "sources": [
+    {
+      "url": "https://www.atleticodemadrid.com/noticias/ya-puedes-acceder-al-estadio-desde-wallet-con-la-nueva-version-contactless-de-tu-abono",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Atlético (Apr 2024): add the abono to Apple Wallet from the club app (Añadir a Cartera) and tap NFC at the turnstile."
+    },
+    {
+      "url": "https://en.atleticodemadrid.com/noticias/we-are-the-first-laliga-club-to-use-nfc-technology-for-ticket-entry",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Atlético (Feb 2025): first LaLiga club with NFC ticket entry via iOS/Android Wallet, built with LaLiga and Sportian."
+    },
+    {
+      "url": "https://www.fcbarcelona.com/en/card/3079032/brfc-barcelona-tickets-app",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "FC Barcelona: tickets only available via the club app; QR activates about two hours before the match."
+    }
+  ]
+}

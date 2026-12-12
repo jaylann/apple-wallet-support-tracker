@@ -1,0 +1,36 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "everyday-rewards",
+  "brand": "Woolworths Everyday Rewards",
+  "category": "loyalty",
+  "region": "asia-pacific",
+  "nativePkpass": "full",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "An Apple Community user reported the Wallet card not registering when scanned at a supermarket checkout."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "everyday-rewards-card-apple-wallet",
+  "notes": "Everyday Rewards sends the card to Apple Wallet by email/SMS ('Add to Apple Wallet'). The pass supports tap-to-earn when set to 'Automatically Select', a button to show the barcode, and automatic updates of points/details.",
+  "sources": [
+    {
+      "url": "https://www.everyday.com.au/rewards/digital-wallet-iphone.html",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Everyday Rewards (seen in search results): open the email/SMS on iPhone, press 'Add to Apple Wallet'; 'Automatically Select' enables tap and earn."
+    },
+    {
+      "url": "https://apps.apple.com/au/app/id1489403660",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Everyday Rewards App Store (AU) by Woolworths Group: digital Everyday Rewards Card in app; Wallet listed under Supports."
+    },
+    {
+      "url": "https://discussions-cn-prz.apple.com/thread/255988089",
+      "accessedAt": "2026-12-12",
+      "type": "community",
+      "note": "Apple Community thread: rewards card in Apple Wallet not scanning at supermarket checkout. Supporting evidence only."
+    }
+  ]
+}

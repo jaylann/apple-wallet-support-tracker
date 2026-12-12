@@ -1,0 +1,27 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "iberia",
+  "brand": "Iberia",
+  "category": "airline",
+  "region": "europe",
+  "nativePkpass": "full",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "iberia-vueling-tap-boarding-pass-apple-wallet",
+  "notes": "Since 2 July 2025 Iberia's Wallet boarding pass (from the app or downloaded from the website) updates itself when the gate, seat or cabin changes, with a push notification and email. That is a pass update, not a Live Activity; Iberia is not in Apple's iOS 26 enhanced boarding pass list.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/gb/app/iberia/id434825954",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Iberia App Store listing (v15.29): check in and carry the boarding pass on mobile, offline; Wallet supported; no Live Activity mentioned."
+    },
+    {
+      "url": "https://www.futuretravelexperience.com/2025/07/iberia-launches-real-time-updating-boarding-pass-to-enhance-cx-and-optimise-operations/",
+      "accessedAt": "2026-12-12",
+      "type": "press",
+      "note": "FTE (Jul 2025): Iberia boarding pass updates automatically in the app and in Apple/Google Wallet passes downloaded from the website."
+    }
+  ]
+}

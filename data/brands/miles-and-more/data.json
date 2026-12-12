@@ -1,0 +1,30 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "miles-and-more",
+  "brand": "Miles & More",
+  "category": "loyalty",
+  "region": "dach",
+  "nativePkpass": "full",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "Wallet sorts passes by date, so the card can drop down a long pass list; Miles & More suggests dragging it back up."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "miles-and-more-karte-apple-wallet",
+  "notes": "The Miles & More app's digital service card (Card tab) has an Add to Apple Wallet button; once added it reads Open in Apple Wallet. The card is used with partners, for Lufthansa check-in and for lounge access.",
+  "sources": [
+    {
+      "url": "https://www.miles-and-more.com/de/en/general-information/help-and-contact/help/adding-card-to-apple-wallet.html",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Miles & More help: open the digital service card under 'Card', tap 'Add to Apple Wallet' at the bottom (content seen in search; direct fetch blocked)."
+    },
+    {
+      "url": "https://apps.apple.com/de/app/miles-more/id512571708?l=en",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Miles & More App Store listing: Wallet badge; digital service card for partners, Lufthansa check-in and lounge access."
+    }
+  ]
+}

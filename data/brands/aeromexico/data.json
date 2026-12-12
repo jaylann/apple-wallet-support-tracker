@@ -1,0 +1,30 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "aeromexico",
+  "brand": "Aeroméxico",
+  "category": "airline",
+  "region": "north-america",
+  "nativePkpass": "full",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "The previous Aeroméxico app (id1180513011) was replaced by a new App Store listing; the old app may stop loading bookings."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "aeromexico-volaris-viva-boarding-pass-apple-wallet",
+  "notes": "The current iOS app (listed as Aeroméxico, formerly AMX 2.0, id6453332631) adds the mobile boarding pass to Apple Wallet after check-in. The app has a real-time flight tracker and push alerts, but no Live Activity or iOS 26 enhanced Wallet boarding pass was confirmed.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/mx/app/amx-2-0/id6453332631?l=en-GB",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Aeroméxico App Store listing (seller Aerovías de México): digital boarding pass available offline and can be added to Wallet; real-time flight tracker, no Live Activity named."
+    },
+    {
+      "url": "https://www.elimparcial.com/mexico/2026/04/23/la-app-de-aeromexico-que-ya-bajaron-35-millones-de-personas-y-tiene-funciones-que-no-sabias-que-necesitabas/",
+      "accessedAt": "2026-12-12",
+      "type": "press",
+      "note": "El Imparcial (Apr 2026): Aeroméxico app boarding pass can be saved to the wallet or smartwatch offline; app sends gate/time status notifications."
+    }
+  ]
+}

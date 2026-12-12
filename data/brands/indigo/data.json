@@ -1,0 +1,27 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "indigo",
+  "brand": "IndiGo",
+  "category": "airline",
+  "region": "asia-pacific",
+  "nativePkpass": "full",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "indigo-air-india-boarding-pass-apple-wallet",
+  "notes": "The IndiGo app declares Wallet support and its release notes since v7.2.0 (Nov 2024) state passengers can add their boarding pass to Apple Wallet; the IndiGo Access app makes the same claim. A Flight Status Tracker exists in-app, but no Live Activity was found.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/in/app/indigo-flight-booking-app/id726070762",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "IndiGo App Store listing: Wallet under Supports; v7.2.0 (Nov 2024) 'Passengers can add their boarding pass to Apple Wallet', repeated through v7.3.1."
+    },
+    {
+      "url": "https://apps.apple.com/in/app/indigo-access/id1493900946",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "IndiGo Access App Store listing (InterGlobe Aviation): 'Add your boarding pass to Apple Wallet easily'."
+    }
+  ]
+}

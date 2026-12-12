@@ -1,0 +1,26 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "finnair",
+  "brand": "Finnair",
+  "category": "airline",
+  "region": "europe",
+  "nativePkpass": "full",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "sas-norwegian-finnair-boarding-pass-apple-wallet",
+  "sources": [
+    {
+      "url": "https://www.finnair.com/en/frequently-asked-questions/check-in-and-boarding/what-is-a-mobile-boarding-pass-and-how-does-it-work--1875478",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Finnair FAQ: the mobile boarding pass can be opened from the email, Apple Wallet or the Finnair app."
+    },
+    {
+      "url": "https://apps.apple.com/us/app/id933867978",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Finnair App Store listing (v4.0.82): after check-in, open the boarding pass in the app or add it to the Wallet; no Live Activity mentioned."
+    }
+  ]
+}

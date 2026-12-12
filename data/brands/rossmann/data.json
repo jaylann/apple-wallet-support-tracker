@@ -1,0 +1,21 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "rossmann",
+  "brand": "Rossmann",
+  "category": "loyalty",
+  "region": "dach",
+  "nativePkpass": "none",
+  "iosLiveActivity": false,
+  "watchSync": false,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "rossmann-karte-apple-wallet",
+  "notes": "The ROSSMANN app itself is the digital customer card ('Die digitale Kundenkarte von Rossmann') and holds activated coupons; its code is scanned at the till. No Wallet badge or Apple Wallet export is documented.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/de/app/id1034309353",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "ROSSMANN App Store listing (DE): 'Die digitale Kundenkarte von Rossmann' with activated coupons; no Wallet badge or Wallet mention."
+    }
+  ]
+}

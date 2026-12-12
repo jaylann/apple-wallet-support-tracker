@@ -1,0 +1,21 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "viva-aerobus",
+  "brand": "Viva Aerobus",
+  "category": "airline",
+  "region": "north-america",
+  "nativePkpass": "full",
+  "iosLiveActivity": true,
+  "watchSync": true,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "aeromexico-volaris-viva-boarding-pass-apple-wallet",
+  "notes": "The Viva Aerobus app (id1563307248) adds the digital boarding pass to Wallet and lists Live Activities for step-by-step flight status.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/MX/app/id1563307248",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Viva Aerobus App Store listing (seller Aeroenlaces Nacionales): boarding pass offline, add it to Wallet; flight status via Actividades en Vivo (Live Activities)."
+    }
+  ]
+}

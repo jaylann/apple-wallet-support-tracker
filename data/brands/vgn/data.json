@@ -1,0 +1,30 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "vgn",
+  "brand": "VGN (Nuremberg)",
+  "category": "transit",
+  "region": "dach",
+  "nativePkpass": "none",
+  "iosLiveActivity": false,
+  "watchSync": false,
+  "knownIssues": [
+    "HandyTickets are saved as an image (app or online shop); Solo31, weekly/monthly passes and the 365-Euro-Ticket display only in a VGN app."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "vgn-ticket-apple-wallet",
+  "notes": "VGN HandyTickets are delivered as an image in the VGN app or online shop (offline-capable) or as a PrintTicket PDF; VGN documents no Apple Wallet export. Apple Pay is only a payment method.",
+  "sources": [
+    {
+      "url": "https://www.vgn.de/service/app/",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "VGN app page: HandyTicket is saved as an image on the smartphone and available offline; Apple Pay/Google Pay only as payment; no Wallet export."
+    },
+    {
+      "url": "https://shop.vgn.de/cms/faq/0",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "VGN online shop FAQ: tickets as HandyTicket on the phone or PrintTicket PDF; personal tickets need photo ID; no Wallet option mentioned."
+    }
+  ]
+}

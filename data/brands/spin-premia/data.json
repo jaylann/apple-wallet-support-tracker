@@ -1,0 +1,27 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "spin-premia",
+  "brand": "Spin Premia (OXXO)",
+  "category": "loyalty",
+  "region": "north-america",
+  "nativePkpass": "none",
+  "iosLiveActivity": false,
+  "watchSync": false,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "spin-premia-oxxo-apple-wallet",
+  "notes": "Spin Premia (FEMSA, successor to OXXO Premia) is used by scanning the physical or digital card in the Spin Premia app, or by giving a mobile number at the till. The App Store listing declares no Wallet capability and a 2024 user review asks for Apple Wallet support.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/mx/app/spin-premia/id6448477929",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Spin Premia App Store (MX, v27.0.0): no Wallet capability listed; 2024 review notes 'falta compatibilidad con apple wallet'."
+    },
+    {
+      "url": "https://blog.kardmatch.com.mx/spin-premia",
+      "accessedAt": "2026-12-12",
+      "type": "community",
+      "note": "Kardmatch guide: earn points by scanning the physical or digital Spin Premia card, or by giving your mobile number at payment."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "carnival-cruise-line",
+  "brand": "Carnival Cruise Line",
+  "category": "transit",
+  "region": "north-america",
+  "nativePkpass": "none",
+  "iosLiveActivity": false,
+  "watchSync": false,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "carnival-cruise-boarding-pass-apple-wallet",
+  "notes": "Carnival lets guests check in and get boarding documents in the Carnival HUB app or online and accepts a printed or on-phone boarding pass, but documents no Add to Apple Wallet option; the HUB App Store listing has no Wallet badge.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/us/app/carnival-hub/id925117977",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Carnival HUB App Store listing: check in and obtain boarding documents in the app; no Wallet mention and no Wallet badge."
+    }
+  ]
+}

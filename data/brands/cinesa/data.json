@@ -1,0 +1,21 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "cinesa",
+  "brand": "Cinesa",
+  "category": "cinema",
+  "region": "europe",
+  "nativePkpass": "none",
+  "iosLiveActivity": false,
+  "watchSync": false,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "cinesa-yelmo-kinepolis-ticket-apple-wallet",
+  "notes": "The Cinesa app listing carries a Wallet badge but neither the description nor the release notes describe adding tickets to Wallet, and a review asks Cinesa to make access compatible with Apple Wallet. Cinesa's help centre has no Wallet article. Treated as none until a real ticket shows a button.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/es/app/cinesa-app/id6444631578?l=en-GB",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Cinesa App Store listing (v1.3, Oct 2024): Wallet badge but no Wallet mention in description or notes; a 2023 review asks for Apple Wallet compatibility."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "virgin-australia",
+  "brand": "Virgin Australia",
+  "category": "airline",
+  "region": "asia-pacific",
+  "nativePkpass": "full",
+  "iosLiveActivity": true,
+  "watchSync": true,
+  "knownIssues": [
+    "iOS 26 enhanced Wallet boarding pass (Wallet-level Live Flight Tracking) announced in June 2025 but not confirmed live as of May 2026; the app's own Journey Tracker Live Activity covers flight status."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "qantas-virgin-australia-boarding-pass-apple-wallet",
+  "notes": "The Virgin Australia app declares Wallet support and has updated its Apple Wallet boarding pass (v2.54.0, Sep 2025). Its Journey Tracker, launched Dec 2024, is an iOS Live Activity with flight status and boarding pass access from the lock screen. The iOS 26 enhanced Wallet pass itself was not confirmed live as of May 2026.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/au/app/virgin-australia/id1060472593",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Virgin Australia App Store listing: Wallet under Supports; v2.54.0 Apple Wallet boarding pass updates; Journey Tracker shows flight updates and boarding pass on lock screen."
+    },
+    {
+      "url": "https://www.virginaustralia.com/content/dam/vaa/documents/agency-hub/sales-tools/Virgin-Australia-Future-Airport-Experience-Flyer.pdf",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Virgin Australia flyer (seen via search snippet; site timed out on fetch): digital-first domestic check-in from May 2026; boarding passes can be added to Apple or Google Wallet."
+    },
+    {
+      "url": "https://eglobaltravelmedia.com.au/2024/12/12/virgin-australia-revolutionizes-travel-with-real-time-journey-tracker/",
+      "accessedAt": "2026-12-12",
+      "type": "press",
+      "note": "eGlobal Travel Media (Dec 2024; seen via search snippet): Journey Tracker uses iOS Live Activities for flight status and lock-screen boarding pass access, from 3h before departure."
+    },
+    {
+      "url": "https://bgr.com/2158115/us-airlines-that-support-boarding-passes-revamped-apple-wallet/",
+      "accessedAt": "2026-12-12",
+      "type": "press",
+      "note": "BGR (May 2, 2026): Virgin Australia listed as expected to follow, not yet live, for Apple Wallet's revamped iOS 26 boarding passes."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "singapore-airlines",
+  "brand": "Singapore Airlines",
+  "category": "airline",
+  "region": "asia-pacific",
+  "nativePkpass": "full",
+  "iosLiveActivity": true,
+  "watchSync": true,
+  "knownIssues": [
+    "Mobile boarding pass availability is subject to regulatory requirements at the departure airport."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "singapore-airlines-boarding-pass-apple-wallet",
+  "notes": "The Singapore Airlines app checks in and downloads the boarding pass (subject to regulatory requirements) and declares Wallet support; SIA's mobile app pages (seen via search snippets, site blocks automated fetch) say the pass can be saved to Apple or Google Wallet. App v26.9.0 (Sep 2026) added real-time flight status via Live Activity; v26.3.0 shows baggage belt info in the Live Activity for select flights.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/sg/app/singapore-airlines/id515287841",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Singapore Airlines App Store: check in and download your boarding pass (subject to regulatory requirements); Wallet under Supports; v26.9.0 flight status via Live Activity."
+    }
+  ]
+}

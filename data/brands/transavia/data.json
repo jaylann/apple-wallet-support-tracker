@@ -1,0 +1,30 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "transavia",
+  "brand": "Transavia",
+  "category": "airline",
+  "region": "europe",
+  "nativePkpass": "full",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "Flights to or from Morocco and Dubai need a printed boarding pass; a phone or Wallet pass is not accepted there.",
+    "Mobile boarding passes work on smartphones only, not tablets, and cannot be printed later."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "transavia-corsair-boarding-pass-apple-wallet",
+  "sources": [
+    {
+      "url": "https://www.transavia.com/help/en-eu/search-and-book/boarding-pass",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Transavia help: download the mobile boarding pass and add it to your wallet; Morocco and Dubai flights require a printed pass."
+    },
+    {
+      "url": "https://apps.apple.com/nl/app/transavia/id582302037?l=en-GB",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Transavia App Store listing (v7.2.0): download your boarding pass in the app; Wallet listed as supported."
+    }
+  ]
+}

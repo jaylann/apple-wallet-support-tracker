@@ -1,0 +1,27 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "walmart",
+  "brand": "Walmart (Walmart+ / gift card)",
+  "category": "loyalty",
+  "region": "north-america",
+  "nativePkpass": "none",
+  "iosLiveActivity": false,
+  "watchSync": false,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "walmart-card-apple-wallet",
+  "notes": "Walmart+ membership details stay in the Walmart app. Since Aug 2026 Walmart accepts Apple Pay and eligible Walmart, Sam's Club and OnePay payment cards can go in Apple Wallet, but that is payment, not a pkpass. The app lists the Wallet capability, yet no Walmart source documents a Walmart+ or gift card pass.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/us/app/walmart-shopping-savings/id338137227",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Walmart App Store listing: Walmart+ benefits and Walmart Pay in the app; Supports lists Wallet but no membership or gift card pass is described."
+    },
+    {
+      "url": "https://9to5mac.com/walmart-finally-launching-apple-pay-support-next-week/",
+      "accessedAt": "2026-12-12",
+      "type": "press",
+      "note": "9to5Mac (Aug 2026): Walmart rolls out Apple Pay from Aug 24; eligible Walmart, Sam's Club and OnePay payment cards can be added to Wallet."
+    }
+  ]
+}

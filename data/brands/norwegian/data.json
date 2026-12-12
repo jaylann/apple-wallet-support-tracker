@@ -1,0 +1,20 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "norwegian",
+  "brand": "Norwegian",
+  "category": "airline",
+  "region": "europe",
+  "nativePkpass": "full",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "sas-norwegian-finnair-boarding-pass-apple-wallet",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/us/app/id534487502",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Norwegian Travel Assistant App Store listing (v6.26.0): Passbook/Wallet support for boarding passes after online check-in."
+    }
+  ]
+}

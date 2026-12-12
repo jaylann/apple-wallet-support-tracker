@@ -1,0 +1,30 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "parkrun",
+  "brand": "parkrun",
+  "category": "sports",
+  "region": "global",
+  "nativePkpass": "none",
+  "iosLiveActivity": false,
+  "watchSync": false,
+  "knownIssues": [
+    "Third-party apps (e.g. parkrunner) offer Wallet barcodes but are not affiliated with or endorsed by parkrun."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "parkrun-barcode-apple-wallet",
+  "notes": "parkrun's official app shows the participant barcode in-app; the listing shows no Wallet support and parkrun does not document an Add to Apple Wallet flow. Wallet barcodes exist only through unaffiliated third-party apps.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/app/id1481416790",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "parkrun Official App Store listing (parkrun Global): barcode feature for event day; no Wallet support listed."
+    },
+    {
+      "url": "https://apps.apple.com/gb/app/parkrunner-5k-parkrun-results/id1422416889",
+      "accessedAt": "2026-12-12",
+      "type": "community",
+      "note": "parkrunner (third-party) adds a barcode to Apple Wallet and states it is not affiliated with or endorsed by parkrun Global."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "cebu-pacific",
+  "brand": "Cebu Pacific",
+  "category": "airline",
+  "region": "asia-pacific",
+  "nativePkpass": "none",
+  "iosLiveActivity": false,
+  "watchSync": false,
+  "knownIssues": [
+    "No Add to Apple Wallet button for boarding passes in the Cebu Pacific app (App Store reviews, Dec 2026)."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "cebu-pacific-boarding-pass-apple-wallet",
+  "notes": "Cebu Pacific's current app (Cebu Pacific Air: Book Flights, id6755435186) issues a digital boarding pass after online check-in but does not declare Wallet support, and December 2026 App Store reviews say boarding passes cannot be added to Apple Wallet. The older Cebu Pacific app (id1210712639) also makes no Wallet claim.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/ph/app/cebu-pacific-air-book-flights/id6755435186",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Cebu Pacific App Store listing: online check-in gives a digital boarding pass; no Wallet under Supports; Dec 2026 reviews ask for Apple Wallet boarding pass support."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "cinemex",
+  "brand": "Cinemex",
+  "category": "cinema",
+  "region": "north-america",
+  "nativePkpass": "partial",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "Wallet option is not described in the app listing; users report it working for app tickets but not always for web purchases"
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "cinepolis-cinemex-ticket-apple-wallet",
+  "notes": "The Cinemex app generates a QR code for every purchase and lists Wallet under supported features. Cinemex does not document a Wallet button, but September 2026 App Store reviews say Apple Wallet already works for tickets (asking for the Loop card too). Treated as partial until confirmed on an official page.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/mx/app/cinemex/id418163740",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Cinemex App Store listing (MX): every app purchase generates a QR code; Wallet badge under 'Compatible con'; no Wallet mention in description."
+    },
+    {
+      "url": "https://mwm.ai/ja/apps/cinemex/418163740",
+      "accessedAt": "2026-12-12",
+      "type": "community",
+      "note": "Aggregated Cinemex App Store reviews: Sept 2026 review says Apple Wallet already works for tickets and asks for the Loop card in Wallet too."
+    }
+  ]
+}

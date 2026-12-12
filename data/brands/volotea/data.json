@@ -1,0 +1,23 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "volotea",
+  "brand": "Volotea",
+  "category": "airline",
+  "region": "europe",
+  "nativePkpass": "full",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "Mobile check-in only at airports where Volotea permits it; elsewhere a printed pass is needed."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "air-europa-volotea-binter-boarding-pass-apple-wallet",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/es/app/volotea/id635331043?l=en",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Volotea App Store listing (v4.62.1): store boarding passes straight into Passbook/Wallet; mobile check-in at airports with permitted access."
+    }
+  ]
+}

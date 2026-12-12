@@ -1,0 +1,33 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "petco-vital-care",
+  "brand": "Petco Vital Care",
+  "category": "loyalty",
+  "region": "north-america",
+  "nativePkpass": "none",
+  "iosLiveActivity": false,
+  "watchSync": false,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "petco-vital-care-apple-wallet",
+  "notes": "Vital Care (free Core + paid Premier) was rebranded as Petco Perks / Petco Perks Premier and relaunched in Q2 2026. The program is managed in the Petco app and at checkout by phone or email; no Petco source documents an Apple Wallet pass.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/us/app/id1368715736",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Petco App Store listing: Petco Perks managed in the app; no Apple Wallet mention and no Wallet badge."
+    },
+    {
+      "url": "https://www.petco.com/s/vitalcare",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Petco Vital Care page (seen in search; HTTP 403 on fetch): 'Vital Care is now Petco Perks'."
+    },
+    {
+      "url": "https://www.retaildive.com/news/petco-learns-perils-overly-generous-loyalty-program/829664/",
+      "accessedAt": "2026-12-12",
+      "type": "press",
+      "note": "Retail Dive (Sep 2026): Petco relaunched the Petco Perks loyalty program in Q2 2026."
+    }
+  ]
+}

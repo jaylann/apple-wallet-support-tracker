@@ -1,0 +1,21 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "mueller",
+  "brand": "Müller",
+  "category": "loyalty",
+  "region": "dach",
+  "nativePkpass": "none",
+  "iosLiveActivity": false,
+  "watchSync": false,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "mueller-vorteilskarte-apple-wallet",
+  "notes": "The Müller app is the digital customer card (Blüten, coupons). The German App Store listing shows no Wallet support and no Apple Wallet export is documented.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/de/app/id1516484066",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Müller App Store listing (DE): the app is the digital customer card; no Wallet badge or Wallet mention."
+    }
+  ]
+}
