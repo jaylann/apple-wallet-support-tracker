@@ -7,7 +7,7 @@
   "nativePkpass": "none",
   "iosLiveActivity": false,
   "watchSync": false,
-  "lastChecked": "2026-07-11",
+  "lastChecked": "2026-12-01",
   "articleSlug": "ov-chipkaart-apple-wallet",
   "sources": [
     {
@@ -21,6 +21,18 @@
       "accessedAt": "2026-07-11",
       "type": "press",
       "note": "DutchReview: the OV-chipkaart is being replaced by the OV-pas; no barcode or native Wallet pass for the chipkaart."
+    },
+    {
+      "url": "https://www.iculture.nl/nieuws/ovpay-pas-chipkaart-opvolger-apple-pay-express/",
+      "accessedAt": "2026-11-01",
+      "type": "press",
+      "note": "iCulture Nov 2026: digital OV-pas still expected end of 2026 but not yet launched; OVpay in talks with Apple/Google; no Wallet pass; none status unchanged"
+    },
+    {
+      "url": "https://www.iculture.nl/nieuws/ovpay-pas-chipkaart-opvolger-apple-pay-express/",
+      "accessedAt": "2026-12-01",
+      "type": "press",
+      "note": "Dec 2026: digital OV-pas planned end 2026 but Apple Wallet unconfirmed; OVpay/Apple/Google negotiations ongoing; none status unchanged."
     }
   ]
 }
