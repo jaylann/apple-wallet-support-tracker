@@ -4,6 +4,22 @@ All notable changes to this dataset are documented here. The format is based on 
 
 ## [Unreleased]
 
+### Changed
+
+- Monthly sweep 2026-12: verified all 79 brands; refreshed citations for all 79 brands (lastChecked bumped to 2026-12-01); no fact changes — all statuses confirmed unchanged.
+- Monthly sweep 2026-11: verified all 79 brands; refreshed citations for all 79 brands (lastChecked bumped to 2026-11-01); corrected Delta Air Lines `iosLiveActivity` false → true (iOS 26 Live Activity boarding passes re-launched after brief Nov 2025 revert); corrected FlixBus `nativePkpass` partial → none (six sweeps with no evidence of native Wallet support); updated DM Active Beauty notes to reflect app discontinuation on 2026-02-02; updated Interrail/Eurail notes to reflect Eurail brand retirement on 9 Sep 2026 (unified under Interrail).
+- Monthly sweep 2026-10: verified all 79 brands; bumped `lastChecked` to 2026-10-01 for all brands. Fact changes: Delta Air Lines `iosLiveActivity` false → true (Live Activity boarding passes live as of May 2026). Notable notes updates: Eurail brand merged into Interrail (9 September 2026); dm active beauty PAYBACK app discontinued February 2026 (loyalty now in Mein dm app); Deutschlandticket VRR/VRS/RMV/VVS source URL corrected.
+- Monthly sweep 2026-09: verified all 79 brands; refreshed citations for all 79 brands (lastChecked bumped to 2026-09-01); upgraded MVV/MVG (Munich) from `nativePkpass: partial` to `full` — MVG launched a direct-purchase Wallet ticket flow in September 2026 with no app or registration required. FlixBus flagged for human review: five consecutive sweeps unable to confirm the existing `partial` classification.
+- Monthly sweep 2026-08: verified all 79 brands; refreshed citations for 78 brands (lastChecked bumped to 2026-08-01); corrected Kroger Plus Card from `nativePkpass: none` to `partial` — App Store listing confirms "Add your Plus Card to Apple Wallet" feature.
+
+## [2.2.0] — 2026-07-13
+
+### Changed
+
+- Monthly sweep 2026-07: verified all 79 brands; refreshed citations for 53 brands (lastChecked bumped to 2026-07-13); confirmed Ryanair's mandatory digital-only boarding pass policy (in effect since Nov 2025) in source notes; 25 brands checked within the last 30 days were skipped per cost-discipline rules.
+
+## [2.1.0] — 2026-07-13
+
 ### Added
 
 - 25 new brands (dataset now 79), sourced from the NeatPass Learn articles and verified with web search: airlines (Avianca, Frontier, Hawaiian, LATAM, WestJet), transit (Denver RTD, Seattle ORCA, Sydney Opal, OV-chipkaart, Wiener Linien), loyalty (Boots Advantage Card, Chick-fil-A One, Douglas Beauty Card, Dunkin' Rewards, Greggs Rewards, IKEA Family, Kroger Plus Card, Nectar, Safeway for U, Ulta Beauty Rewards), gym memberships (Equinox, LA Fitness, Planet Fitness), and credentials (Global Entry / TSA PreCheck, Veteran ID Card).
