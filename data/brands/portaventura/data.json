@@ -1,0 +1,24 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "portaventura",
+  "brand": "PortAventura World",
+  "category": "event",
+  "region": "europe",
+  "nativePkpass": "none",
+  "iosLiveActivity": false,
+  "watchSync": false,
+  "knownIssues": [
+    "Guests without a printed or on-device ticket pay EUR 5 per ticket for validation at Guest Service."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "portaventura-ticket-apple-wallet",
+  "notes": "PortAventura World emails park tickets as a PDF that can be printed or kept on a phone. The ticket FAQ mentions neither Apple Wallet nor the app for tickets.",
+  "sources": [
+    {
+      "url": "https://www.portaventuraworld.com/en/preguntas-frecuentes/entradas-a-los-parques",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "PortAventura FAQ: tickets arrive by email as PDF to print or keep on a mobile device; no Wallet mention."
+    }
+  ]
+}

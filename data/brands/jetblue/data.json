@@ -1,0 +1,38 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "jetblue",
+  "brand": "JetBlue",
+  "category": "airline",
+  "region": "north-america",
+  "nativePkpass": "full",
+  "iosLiveActivity": true,
+  "watchSync": true,
+  "knownIssues": [
+    "Emailed PDF itineraries do not include a boarding pass; use the app or a kiosk.",
+    "Standby customers receive only the first-segment boarding pass until seated on the connection; group bookings must check in at the counter.",
+    "iOS 26 enhanced Wallet boarding pass (Wallet-level Live Activity, Find My bag tracking) announced but not live as of May 2026."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "jetblue-boarding-pass-apple-wallet",
+  "notes": "JetBlue's help center tells customers to save the app boarding pass to Apple Wallet. The JetBlue app shows real-time flight updates, boarding alerts and trip info on the lock screen (an in-app Live Activity). JetBlue was named for Apple's iOS 26 enhanced Wallet boarding pass but was still not live as of May 2026.",
+  "sources": [
+    {
+      "url": "https://www.jetblue.com/help/boarding-pass",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "JetBlue help: get the self-scannable boarding pass in the app and save it to Apple Wallet; PDF itineraries exclude the pass; standby and group limits."
+    },
+    {
+      "url": "https://apps.apple.com/us/app/jetblue-book-manage-trips/id481370590",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "JetBlue App Store listing: mobile boarding pass, Wallet under Supports; real-time flight updates, boarding alerts and trip info on your lock screen."
+    },
+    {
+      "url": "https://bgr.com/2158115/us-airlines-that-support-boarding-passes-revamped-apple-wallet/",
+      "accessedAt": "2026-12-12",
+      "type": "press",
+      "note": "BGR (May 2, 2026): JetBlue reportedly expected to follow but not yet live with Apple Wallet's revamped iOS 26 boarding passes."
+    }
+  ]
+}

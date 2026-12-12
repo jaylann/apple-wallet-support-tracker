@@ -1,0 +1,31 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "ouigo-espana",
+  "brand": "OUIGO España",
+  "category": "transit",
+  "region": "europe",
+  "nativePkpass": "partial",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "The PKPASS is only a summary without all legal details; crew may accept it at their discretion and OUIGO may demand the original PDF ticket.",
+    "After a booking change, earlier tickets/passes become invalid; download the new PDF and PKPASS."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "ouigo-iryo-train-ticket-apple-wallet",
+  "notes": "OUIGO España provides an official PKPASS summary of the ticket for Apple Wallet alongside the PDF, but its conditions say the summary is not the ticket itself and is accepted at the crew's discretion. Classified partial.",
+  "sources": [
+    {
+      "url": "https://www.ouigo.com/es/condiciones-generales-de-transporte-ouigo",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "OUIGO conditions s.2.2 (eff. 16 Nov 2026): travellers may have a PKPASS summary of the ticket; it lacks legal details, crew may accept it at discretion; OUIGO may ask for the PDF."
+    },
+    {
+      "url": "https://apps.apple.com/es/app/ouigo-spain/id1540252023",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "OUIGO Spain App Store listing shows the Wallet (Cartera) compatibility badge; no Live Activities mentioned."
+    }
+  ]
+}

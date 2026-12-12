@@ -1,0 +1,30 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "sephora-beauty-insider",
+  "brand": "Sephora Beauty Insider",
+  "category": "loyalty",
+  "region": "north-america",
+  "nativePkpass": "none",
+  "iosLiveActivity": false,
+  "watchSync": false,
+  "knownIssues": [
+    "Sephora previously offered Add to Wallet/Passbook for the Beauty Insider card; before removal users reported blank screens or the card never arriving."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "sephora-beauty-insider-apple-wallet",
+  "notes": "Sephora staff replies on Sephora's community forum state the option to add the Beauty Insider card to Passbook/Wallet is no longer available; members use the barcode in the Sephora app or give their email/phone at checkout. The current App Store listing declares no Wallet capability.",
+  "sources": [
+    {
+      "url": "https://community.sephora.com/t5/Customer-Support/How-to-Add-sephora-card-to-my-wallet/m-p/6118520",
+      "accessedAt": "2026-12-12",
+      "type": "community",
+      "note": "Sephora Community (staff reply, seen in search; forum now redirects): adding the Beauty Insider card to Passbook/Wallet is no longer available."
+    },
+    {
+      "url": "https://apps.apple.com/us/app/sephora-buy-makeup-skincare/id393328150",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Sephora App Store listing (v26.20.2): Beauty Insider offers and points; no Apple Wallet mention and no Wallet badge."
+    }
+  ]
+}

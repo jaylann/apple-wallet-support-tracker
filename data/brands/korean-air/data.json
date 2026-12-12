@@ -1,0 +1,27 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "korean-air",
+  "brand": "Korean Air",
+  "category": "airline",
+  "region": "asia-pacific",
+  "nativePkpass": "partial",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "korean-air-boarding-pass-apple-wallet",
+  "notes": "The Korean Air My app declares Wallet support, and Korean Air replied to an App Store review (Jan 2022) that adding boarding passes to Apple Wallet is already supported. No current Korean Air help page documenting the Wallet button was found, and mobile passes depend on airport support, so rated partial. No Live Activity found; the app uses push notifications for flight info.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/hk/app/korean-air-my/id1512918989?l=en",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Korean Air My App Store (HK): Korean Air developer reply, 10 Jan 2022: 'adding boarding passes to your apple wallet is already supported'."
+    },
+    {
+      "url": "https://apps.apple.com/us/app/korean-air-my/id1512918989?l=en",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Korean Air My App Store (US): Wallet listed under Supports; boarding pass and SKYPASS card available offline; no Live Activity mentioned."
+    }
+  ]
+}

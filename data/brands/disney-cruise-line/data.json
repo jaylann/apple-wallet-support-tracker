@@ -1,0 +1,33 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "disney-cruise-line",
+  "brand": "Disney Cruise Line",
+  "category": "transit",
+  "region": "global",
+  "nativePkpass": "partial",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "disney-cruise-port-arrival-form-apple-wallet",
+  "notes": "After online check-in, the Port Arrival Form (QR code scanned at the terminal) can be printed, emailed or saved to the phone; planDisney panelists describe an 'Add to Mobile Wallet' option on the check-in status page. Disney's own know-before-you-go page only says print or save electronically, so the Wallet option is treated as partial until Disney documents it.",
+  "sources": [
+    {
+      "url": "https://disneycruise.disney.go.com/en-my/why-cruise-disney/know-before-you-go/kbyg-olci-open/",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Disney Cruise Line know-before-you-go: print the Port Arrival Form or save it electronically to your mobile device at least a day before sailing; no Wallet mention."
+    },
+    {
+      "url": "https://plandisney.disney.go.com/question/find-port-arrival-form-line-phone-printed-497484",
+      "accessedAt": "2026-12-12",
+      "type": "community",
+      "note": "planDisney panelist answer (Apr 2022): after online check-in you can print or email the form, or scroll down and select 'Add to Mobile Wallet'."
+    },
+    {
+      "url": "https://plandisney.disney.go.com/question/once-dcl-checkin-completed-boarding-passes-printed-add-550624",
+      "accessedAt": "2026-12-12",
+      "type": "community",
+      "note": "planDisney panelist answer (Sep 2023): you can return to the website anytime and add your Port Arrival Form to your digital wallet."
+    }
+  ]
+}

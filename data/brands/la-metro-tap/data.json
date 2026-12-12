@@ -1,0 +1,36 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "la-metro-tap",
+  "brand": "LA Metro TAP",
+  "category": "transit",
+  "region": "north-america",
+  "nativePkpass": "full",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "Requires iPhone 8+ (iOS 13.6+) or Apple Watch Series 3+; plastic cards move via the TAP LA app."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "la-tap-card-apple-wallet-not-working",
+  "notes": "Not a pkpass: a provisioned TAP transit card ('TAP - Greater Los Angeles') in Apple Wallet since Sept 2020, with Express Transit, valid on Metro and the other TAP agencies in LA County. Plastic cards, including reduced fare cards, can be transferred through the TAP app.",
+  "sources": [
+    {
+      "url": "https://www.metro.net/riding/tap/",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "LA Metro (Sept 2020): TAP card launched on iPhone and Apple Watch; add in Apple Wallet or via the TAP app; transfer plastic cards; iPhone 8+/Apple Watch Series 3+."
+    },
+    {
+      "url": "https://www.taptogo.net/iPhone-and-Apple-Watch",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "TAP: add a new TAP card in Apple Wallet (TAP - Greater Los Angeles) or transfer plastic cards, incl. Reduced Fare and LIFE, via the TAP app."
+    },
+    {
+      "url": "https://www.macrumors.com/2020/09/03/la-metro-tap-card-apple-pay-express-transit/",
+      "accessedAt": "2026-12-12",
+      "type": "press",
+      "note": "MacRumors (Sept 2020): LA Metro's TAP card now supports Apple Pay with Express Transit mode on iPhone and Apple Watch."
+    }
+  ]
+}

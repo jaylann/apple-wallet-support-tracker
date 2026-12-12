@@ -1,0 +1,27 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "klm",
+  "brand": "KLM",
+  "category": "airline",
+  "region": "europe",
+  "nativePkpass": "full",
+  "iosLiveActivity": true,
+  "watchSync": true,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "klm-boarding-pass-apple-wallet",
+  "notes": "Wallet pass from the KLM app or check-in email. iosLiveActivity is true for the KLM app's own Live Activity (flight tracking, boarding progress, jump to boarding pass), not Apple's iOS 26 enhanced Wallet boarding pass, which KLM has not joined.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/ie/app/klm/id391732065",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "KLM App Store listing (v26.3.0): boarding pass in the app or added to Wallet; release notes add Lock Screen Live Activity for flights and boarding."
+    },
+    {
+      "url": "https://www.klm.com/information/airport/boarding-pass",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "KLM boarding pass help: Wallet may pick up the pass automatically; otherwise add it from the email or the KLM app's Apple Wallet option."
+    }
+  ]
+}

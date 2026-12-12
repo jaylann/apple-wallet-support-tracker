@@ -1,0 +1,21 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "egyptair",
+  "brand": "EgyptAir",
+  "category": "airline",
+  "region": "global",
+  "nativePkpass": "full",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "egyptair-boarding-pass-apple-wallet",
+  "notes": "The EGYPTAIR app checks in from 48h before departure and issues the boarding pass; version 7.2.3 (Nov 2026) notes 'Add the check-in boarding pass to Apple wallet'. The app offers flight status lookups but no Live Activity. Region set to global (Cairo hub, Africa/Middle East network); no closer enum value exists.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/eg/app/egyptair/id591656508",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "EGYPTAIR App Store listing: check in and issue the boarding pass 48h before departure; v7.2.3 notes 'Add the check-in boarding pass to Apple wallet'; no Live Activity."
+    }
+  ]
+}

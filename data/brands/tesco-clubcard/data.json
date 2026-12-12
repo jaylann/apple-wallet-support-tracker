@@ -1,0 +1,37 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "tesco-clubcard",
+  "brand": "Tesco Clubcard",
+  "category": "loyalty",
+  "region": "uk-ireland",
+  "nativePkpass": "full",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "Tesco pulled Clubcard Apple Wallet support in March 2023 and restored it in May 2023.",
+    "Apple Community users have reported the Clubcard disappearing from Wallet or showing on Apple Watch but not on iPhone.",
+    "Clubcard Prices offers, coupons and vouchers are not shown in the Wallet pass; they stay in the Tesco app."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "tesco-clubcard-apple-wallet",
+  "sources": [
+    {
+      "url": "https://www.tesco.com/help/pages/tesco-account-faqs/plastic-and-digital-clubcards/moving-from-plastic-to-a-digital-clubcard",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Tesco help (seen in search results): Account > Clubcard management > 'Add Clubcard' to add it to Google Wallet or Apple Wallet."
+    },
+    {
+      "url": "https://theinterface.uk/2023/05/05/tesco-returns-support-for-clubcard-in-apple-wallet/",
+      "accessedAt": "2026-12-12",
+      "type": "community",
+      "note": "The Interface (May 2023): Tesco restored Clubcard support in Apple Wallet after removing it in March 2023."
+    },
+    {
+      "url": "https://discussions.apple.com/thread/255708476",
+      "accessedAt": "2026-12-12",
+      "type": "community",
+      "note": "Apple Community thread: Tesco loyalty card disappearing from Apple Wallet. Supporting evidence only."
+    }
+  ]
+}

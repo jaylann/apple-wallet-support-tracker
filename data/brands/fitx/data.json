@@ -1,0 +1,30 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "fitx",
+  "brand": "FitX",
+  "category": "sports",
+  "region": "dach",
+  "nativePkpass": "none",
+  "iosLiveActivity": false,
+  "watchSync": false,
+  "knownIssues": [
+    "The FitX App listing shows a Wallet badge, but no FitX page documents an Apple Wallet pass; a 2024 review notes other chains already moved the card to Wallet."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "fitx-membership-card-apple-wallet",
+  "notes": "The FitX app page lists training plans, live classes, studio occupancy and contract self-service, but no access pass or Wallet export. No FitX-issued Apple Wallet membership pass is documented.",
+  "sources": [
+    {
+      "url": "https://www.fitx.de/fitness-app",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "FitX app page: training plans, live classes, occupancy, self-service; no check-in pass, membership card or Apple Wallet mentioned."
+    },
+    {
+      "url": "https://apps.apple.com/de/app/id6444621085",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "FitX App Store listing: Wallet badge but no Wallet feature described; Feb 2024 review: card already in Wallet at other gym chains."
+    }
+  ]
+}

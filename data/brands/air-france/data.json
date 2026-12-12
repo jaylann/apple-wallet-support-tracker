@@ -1,0 +1,27 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "air-france",
+  "brand": "Air France",
+  "category": "airline",
+  "region": "europe",
+  "nativePkpass": "full",
+  "iosLiveActivity": true,
+  "watchSync": true,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "air-france-boarding-pass-apple-wallet",
+  "notes": "Wallet pass from the Air France app after check-in. iosLiveActivity is true for the Air France app's own Live Activity (flight tracking on the Lock Screen, boarding progress, jump to boarding pass), not for Apple's iOS 26 enhanced Wallet boarding pass, which Air France has not joined.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/se/app/air-france/id391968627?l=en",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Air France App Store listing (v26.3.0): Wallet supported; release notes add Lock Screen Live Activity flight tracking and boarding progress."
+    },
+    {
+      "url": "https://wwws.airfrance.fr/en/information/prepare/services/app-air-france",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Air France app page: check in, add extra options and save your boarding pass to your Wallet."
+    }
+  ]
+}

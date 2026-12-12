@@ -1,0 +1,31 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "oeav",
+  "brand": "Österreichischer Alpenverein (ÖAV)",
+  "category": "credentials",
+  "region": "dach",
+  "nativePkpass": "partial",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "Not yet available to members of the Flandern section.",
+    "The official page offers the card 'for the Wallet' without naming Apple Wallet or the pkpass format."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "oeav-mitgliedskarte-apple-wallet",
+  "notes": "The ÖAV's mein.alpenverein portal offers the mobile membership card 'online or for the Wallet', and saving it offline works for hut check-ins. Rated partial until the Apple Wallet flow is confirmed in detail, and because the Flandern section is excluded.",
+  "sources": [
+    {
+      "url": "https://www.alpenverein.at/meinalpenverein/willkommen/",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "ÖAV mein.alpenverein: mobile membership card 'als digitale Mitgliedskarte online oder für die Wallet'; offline use at huts; not yet for Flandern section."
+    },
+    {
+      "url": "https://www.alpenverein.at/portal/service/mitgliedschaft/FAQ-zur-Mitgliedschaft.php",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "ÖAV membership FAQ: the digital membership card is downloaded via the mein.alpenverein service platform after registration."
+    }
+  ]
+}

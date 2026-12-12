@@ -1,0 +1,24 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "parc-asterix",
+  "brand": "Parc Astérix",
+  "category": "event",
+  "region": "europe",
+  "nativePkpass": "none",
+  "iosLiveActivity": false,
+  "watchSync": false,
+  "knownIssues": [
+    "Printed e-tickets must be the full page on blank white paper."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "parc-asterix-puy-du-fou-ticket-apple-wallet",
+  "notes": "Parc Astérix e-tickets (including Season Passes) are valid printed in full or shown on a smartphone screen; tickets also sit in the customer account. The terms of sale and FAQ mention no Apple Wallet option.",
+  "sources": [
+    {
+      "url": "https://www.parcasterix.fr/en/terms-and-conditions-of-sale",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Parc Astérix terms 7.1: e-ticket valid printed in full on blank white paper or shown on a smartphone screen; no Wallet mention."
+    }
+  ]
+}

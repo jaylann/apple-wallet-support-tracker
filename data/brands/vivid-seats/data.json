@@ -1,0 +1,38 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "vivid-seats",
+  "brand": "Vivid Seats",
+  "category": "event",
+  "region": "north-america",
+  "nativePkpass": "partial",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "Electronic Transfer tickets are accepted and stored on the original platform (e.g. Ticketmaster), not Vivid Seats.",
+    "AXS Mobile ID orders live in the AXS app.",
+    "Vivid Seats support pages do not document an Add to Apple Wallet step."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "vivid-seats-ticket-apple-wallet",
+  "notes": "Vivid Seats is a resale marketplace; delivery method varies per listing (Mobile E-ticket, Email/PDF, Electronic Transfer, AXS Mobile ID). The app lists Wallet support and shows mobile e-tickets in-app depending on the venue, but Vivid Seats help pages don't describe a Wallet button, so Wallet availability depends on the order. Kept conservative at partial.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/us/app/vivid-seats-buy-tickets/id963355757",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Vivid Seats App Store listing: Wallet support badge; mobile e-tickets are accessed in the app depending on venue."
+    },
+    {
+      "url": "https://support.vividseats.com/support/solutions/articles/1000210347-how-are-tickets-on-your-site-delivered-",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Vivid Seats help: delivery methods are Mobile E-tickets, Email/Instant Download, Shipping, Electronic Transfer, AXS Mobile ID, Special Delivery; no Wallet mention."
+    },
+    {
+      "url": "https://support.vividseats.com/support/solutions/articles/11000005315-how-do-i-accept-my-mobile-electronic-transfer-tickets-",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Vivid Seats help: transfer tickets are accepted through the original platform's link and shown from there."
+    }
+  ]
+}

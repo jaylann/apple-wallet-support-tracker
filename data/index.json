@@ -1,8 +1,15 @@
 {
   "$schemaVersion": "2.0.0",
-  "lastModified": "2026-12-01",
-  "brandCount": 79,
+  "lastModified": "2026-12-12",
+  "brandCount": 242,
   "brands": [
+    {
+      "slug": "aaa",
+      "brand": "AAA Membership",
+      "category": "loyalty",
+      "region": "north-america",
+      "lastChecked": "2026-12-12"
+    },
     {
       "slug": "aarp",
       "brand": "AARP",
@@ -18,11 +25,109 @@
       "lastChecked": "2026-12-01"
     },
     {
+      "slug": "aer-lingus",
+      "brand": "Aer Lingus",
+      "category": "airline",
+      "region": "uk-ireland",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "aerolineas-argentinas",
+      "brand": "Aerolíneas Argentinas",
+      "category": "airline",
+      "region": "global",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "aeromexico",
+      "brand": "Aeroméxico",
+      "category": "airline",
+      "region": "north-america",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "aeroplan",
+      "brand": "Aeroplan",
+      "category": "loyalty",
+      "region": "north-america",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "air-canada",
+      "brand": "Air Canada",
+      "category": "airline",
+      "region": "north-america",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "air-europa",
+      "brand": "Air Europa",
+      "category": "airline",
+      "region": "europe",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "air-france",
+      "brand": "Air France",
+      "category": "airline",
+      "region": "europe",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "air-india",
+      "brand": "Air India",
+      "category": "airline",
+      "region": "asia-pacific",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "air-miles",
+      "brand": "AIR MILES",
+      "category": "loyalty",
+      "region": "north-america",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "air-new-zealand",
+      "brand": "Air New Zealand",
+      "category": "airline",
+      "region": "asia-pacific",
+      "lastChecked": "2026-12-12"
+    },
+    {
       "slug": "alaska-airlines",
       "brand": "Alaska Airlines",
       "category": "airline",
       "region": "north-america",
       "lastChecked": "2026-12-01"
+    },
+    {
+      "slug": "aldi",
+      "brand": "ALDI",
+      "category": "loyalty",
+      "region": "dach",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "alhambra",
+      "brand": "Alhambra (Granada)",
+      "category": "event",
+      "region": "europe",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "allegiant",
+      "brand": "Allegiant Air",
+      "category": "airline",
+      "region": "north-america",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "alsa",
+      "brand": "ALSA",
+      "category": "transit",
+      "region": "europe",
+      "lastChecked": "2026-12-12"
     },
     {
       "slug": "amc-theatres",
@@ -46,6 +151,34 @@
       "lastChecked": "2026-12-01"
     },
     {
+      "slug": "ana",
+      "brand": "ANA (All Nippon Airways)",
+      "category": "airline",
+      "region": "asia-pacific",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "arsenal",
+      "brand": "Arsenal FC",
+      "category": "sports",
+      "region": "uk-ireland",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "asda-rewards",
+      "brand": "Asda Rewards",
+      "category": "loyalty",
+      "region": "uk-ireland",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "asiana-airlines",
+      "brand": "Asiana Airlines",
+      "category": "airline",
+      "region": "asia-pacific",
+      "lastChecked": "2026-12-12"
+    },
+    {
       "slug": "austrian-airlines",
       "brand": "Austrian Airlines",
       "category": "airline",
@@ -58,6 +191,55 @@
       "category": "airline",
       "region": "global",
       "lastChecked": "2026-12-01"
+    },
+    {
+      "slug": "axs",
+      "brand": "AXS",
+      "category": "event",
+      "region": "global",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "barnes-noble",
+      "brand": "Barnes & Noble Membership",
+      "category": "loyalty",
+      "region": "north-america",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "batik-air",
+      "brand": "Batik Air",
+      "category": "airline",
+      "region": "asia-pacific",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "binter",
+      "brand": "Binter",
+      "category": "airline",
+      "region": "europe",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "bjs-wholesale",
+      "brand": "BJ's Wholesale Club",
+      "category": "loyalty",
+      "region": "north-america",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "bmw-digital-key",
+      "brand": "BMW Digital Key",
+      "category": "credentials",
+      "region": "global",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "bodensee-card-plus",
+      "brand": "Bodensee Card PLUS",
+      "category": "transit",
+      "region": "dach",
+      "lastChecked": "2026-12-12"
     },
     {
       "slug": "boots-advantage-card",
@@ -74,11 +256,130 @@
       "lastChecked": "2026-12-01"
     },
     {
+      "slug": "bvb",
+      "brand": "Borussia Dortmund (BVB)",
+      "category": "sports",
+      "region": "dach",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "carnival-cruise-line",
+      "brand": "Carnival Cruise Line",
+      "category": "transit",
+      "region": "north-america",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "carrefour",
+      "brand": "Carrefour",
+      "category": "loyalty",
+      "region": "europe",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "cathay-pacific",
+      "brand": "Cathay Pacific",
+      "category": "airline",
+      "region": "asia-pacific",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "cebu-pacific",
+      "brand": "Cebu Pacific",
+      "category": "airline",
+      "region": "asia-pacific",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "chicago-ventra",
+      "brand": "Ventra (Chicago)",
+      "category": "transit",
+      "region": "north-america",
+      "lastChecked": "2026-12-12"
+    },
+    {
       "slug": "chick-fil-a-one",
       "brand": "Chick-fil-A One",
       "category": "loyalty",
       "region": "north-america",
       "lastChecked": "2026-12-01"
+    },
+    {
+      "slug": "cinemaxx",
+      "brand": "CinemaxX",
+      "category": "cinema",
+      "region": "dach",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "cinemex",
+      "brand": "Cinemex",
+      "category": "cinema",
+      "region": "north-america",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "cinepolis",
+      "brand": "Cinépolis",
+      "category": "cinema",
+      "region": "north-america",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "cinesa",
+      "brand": "Cinesa",
+      "category": "cinema",
+      "region": "europe",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "cinestar",
+      "brand": "Cinestar",
+      "category": "cinema",
+      "region": "dach",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "co-op-membership",
+      "brand": "Co-op Membership (UK)",
+      "category": "loyalty",
+      "region": "uk-ireland",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "condor",
+      "brand": "Condor",
+      "category": "airline",
+      "region": "dach",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "coop-supercard",
+      "brand": "Coop Supercard",
+      "category": "loyalty",
+      "region": "dach",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "copa-airlines",
+      "brand": "Copa Airlines",
+      "category": "airline",
+      "region": "global",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "corsair",
+      "brand": "Corsair",
+      "category": "airline",
+      "region": "europe",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "costa-club",
+      "brand": "Costa Coffee Club",
+      "category": "loyalty",
+      "region": "uk-ireland",
+      "lastChecked": "2026-12-12"
     },
     {
       "slug": "costco",
@@ -102,6 +403,20 @@
       "lastChecked": "2026-12-01"
     },
     {
+      "slug": "dav",
+      "brand": "Deutscher Alpenverein (DAV)",
+      "category": "credentials",
+      "region": "dach",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "decathlon",
+      "brand": "Decathlon",
+      "category": "loyalty",
+      "region": "europe",
+      "lastChecked": "2026-12-12"
+    },
+    {
       "slug": "delta-air-lines",
       "brand": "Delta Air Lines",
       "category": "airline",
@@ -121,6 +436,13 @@
       "category": "transit",
       "region": "dach",
       "lastChecked": "2026-12-01"
+    },
+    {
+      "slug": "deutschlandcard",
+      "brand": "DeutschlandCard",
+      "category": "loyalty",
+      "region": "dach",
+      "lastChecked": "2026-12-12"
     },
     {
       "slug": "deutschlandticket-bvg",
@@ -165,6 +487,13 @@
       "lastChecked": "2026-12-01"
     },
     {
+      "slug": "disney-cruise-line",
+      "brand": "Disney Cruise Line",
+      "category": "transit",
+      "region": "global",
+      "lastChecked": "2026-12-12"
+    },
+    {
       "slug": "dm-active-beauty",
       "brand": "DM Active Beauty",
       "category": "loyalty",
@@ -193,11 +522,32 @@
       "lastChecked": "2026-12-01"
     },
     {
+      "slug": "edeka",
+      "brand": "EDEKA",
+      "category": "loyalty",
+      "region": "dach",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "egyptair",
+      "brand": "EgyptAir",
+      "category": "airline",
+      "region": "global",
+      "lastChecked": "2026-12-12"
+    },
+    {
       "slug": "emirates-qatar-etihad",
       "brand": "Emirates / Qatar / Etihad",
       "category": "airline",
       "region": "gulf",
       "lastChecked": "2026-12-01"
+    },
+    {
+      "slug": "english-heritage",
+      "brand": "English Heritage Membership",
+      "category": "loyalty",
+      "region": "uk-ireland",
+      "lastChecked": "2026-12-12"
     },
     {
       "slug": "equinox",
@@ -207,11 +557,32 @@
       "lastChecked": "2026-12-01"
     },
     {
+      "slug": "europa-park",
+      "brand": "Europa-Park",
+      "category": "event",
+      "region": "dach",
+      "lastChecked": "2026-12-12"
+    },
+    {
       "slug": "eurostar",
       "brand": "Eurostar",
       "category": "transit",
       "region": "europe",
       "lastChecked": "2026-12-01"
+    },
+    {
+      "slug": "eurowings",
+      "brand": "Eurowings",
+      "category": "airline",
+      "region": "dach",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "eva-air",
+      "brand": "EVA Air",
+      "category": "airline",
+      "region": "asia-pacific",
+      "lastChecked": "2026-12-12"
     },
     {
       "slug": "eventbrite",
@@ -228,6 +599,13 @@
       "lastChecked": "2026-12-01"
     },
     {
+      "slug": "everyday-rewards",
+      "brand": "Woolworths Everyday Rewards",
+      "category": "loyalty",
+      "region": "asia-pacific",
+      "lastChecked": "2026-12-12"
+    },
+    {
       "slug": "fc-bayern-jahreskarte",
       "brand": "FC Bayern Jahreskarte",
       "category": "sports",
@@ -242,11 +620,60 @@
       "lastChecked": "2026-12-01"
     },
     {
+      "slug": "finnair",
+      "brand": "Finnair",
+      "category": "airline",
+      "region": "europe",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "fitness-first",
+      "brand": "Fitness First",
+      "category": "sports",
+      "region": "dach",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "fitx",
+      "brand": "FitX",
+      "category": "sports",
+      "region": "dach",
+      "lastChecked": "2026-12-12"
+    },
+    {
       "slug": "flixbus",
       "brand": "FlixBus",
       "category": "transit",
       "region": "europe",
       "lastChecked": "2026-12-01"
+    },
+    {
+      "slug": "flixtrain",
+      "brand": "FlixTrain",
+      "category": "transit",
+      "region": "dach",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "flybuys",
+      "brand": "Flybuys",
+      "category": "loyalty",
+      "region": "asia-pacific",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "fnac",
+      "brand": "Fnac",
+      "category": "loyalty",
+      "region": "europe",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "food-lion-mvp",
+      "brand": "Food Lion MVP",
+      "category": "loyalty",
+      "region": "north-america",
+      "lastChecked": "2026-12-12"
     },
     {
       "slug": "frontier-airlines",
@@ -256,11 +683,25 @@
       "lastChecked": "2026-12-01"
     },
     {
+      "slug": "giant-eagle-advantage",
+      "brand": "Giant Eagle Advantage Card",
+      "category": "loyalty",
+      "region": "north-america",
+      "lastChecked": "2026-12-12"
+    },
+    {
       "slug": "global-entry-tsa-precheck",
       "brand": "Global Entry / TSA PreCheck",
       "category": "credentials",
       "region": "north-america",
       "lastChecked": "2026-12-01"
+    },
+    {
+      "slug": "go-city",
+      "brand": "Go City",
+      "category": "event",
+      "region": "global",
+      "lastChecked": "2026-12-12"
     },
     {
       "slug": "greggs-rewards",
@@ -277,6 +718,27 @@
       "lastChecked": "2026-12-01"
     },
     {
+      "slug": "heathrow-express",
+      "brand": "Heathrow Express",
+      "category": "transit",
+      "region": "uk-ireland",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "helloasso",
+      "brand": "HelloAsso",
+      "category": "event",
+      "region": "europe",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "home-depot",
+      "brand": "The Home Depot (gift card)",
+      "category": "loyalty",
+      "region": "north-america",
+      "lastChecked": "2026-12-12"
+    },
+    {
       "slug": "hotel-keys-hilton-marriott-hyatt",
       "brand": "Hotel keys (Hilton, Marriott, Hyatt)",
       "category": "hotel",
@@ -291,11 +753,39 @@
       "lastChecked": "2026-12-01"
     },
     {
+      "slug": "hyundai-digital-key",
+      "brand": "Hyundai Digital Key",
+      "category": "credentials",
+      "region": "global",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "iberia",
+      "brand": "Iberia",
+      "category": "airline",
+      "region": "europe",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "iceland-bonus-card",
+      "brand": "Iceland Bonus Card",
+      "category": "loyalty",
+      "region": "uk-ireland",
+      "lastChecked": "2026-12-12"
+    },
+    {
       "slug": "ikea-family",
       "brand": "IKEA Family",
       "category": "loyalty",
       "region": "global",
       "lastChecked": "2026-12-01"
+    },
+    {
+      "slug": "indigo",
+      "brand": "IndiGo",
+      "category": "airline",
+      "region": "asia-pacific",
+      "lastChecked": "2026-12-12"
     },
     {
       "slug": "insurance-card",
@@ -312,6 +802,76 @@
       "lastChecked": "2026-12-01"
     },
     {
+      "slug": "iryo",
+      "brand": "iryo",
+      "category": "transit",
+      "region": "europe",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "ita-airways",
+      "brand": "ITA Airways",
+      "category": "airline",
+      "region": "europe",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "japan-airlines",
+      "brand": "Japan Airlines (JAL)",
+      "category": "airline",
+      "region": "asia-pacific",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "jet2",
+      "brand": "Jet2",
+      "category": "airline",
+      "region": "uk-ireland",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "jetblue",
+      "brand": "JetBlue",
+      "category": "airline",
+      "region": "north-america",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "jetsmart",
+      "brand": "JetSMART",
+      "category": "airline",
+      "region": "global",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "joe-bonus-club",
+      "brand": "jö Bonus Club",
+      "category": "loyalty",
+      "region": "dach",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "kaufland-card",
+      "brand": "Kaufland Card",
+      "category": "loyalty",
+      "region": "dach",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "kia-digital-key",
+      "brand": "Kia Digital Key",
+      "category": "credentials",
+      "region": "global",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "kinepolis",
+      "brand": "Kinepolis",
+      "category": "cinema",
+      "region": "europe",
+      "lastChecked": "2026-12-12"
+    },
+    {
       "slug": "klarna-loyalty-cards",
       "brand": "Klarna (loyalty cards)",
       "category": "loyalty",
@@ -324,6 +884,34 @@
       "category": "transit",
       "region": "europe",
       "lastChecked": "2026-12-01"
+    },
+    {
+      "slug": "klm",
+      "brand": "KLM",
+      "category": "airline",
+      "region": "europe",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "kohls-rewards",
+      "brand": "Kohl's Rewards",
+      "category": "loyalty",
+      "region": "north-america",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "korean-air",
+      "brand": "Korean Air",
+      "category": "airline",
+      "region": "asia-pacific",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "krisflyer",
+      "brand": "KrisFlyer",
+      "category": "loyalty",
+      "region": "asia-pacific",
+      "lastChecked": "2026-12-12"
     },
     {
       "slug": "kroger-plus-card",
@@ -340,11 +928,39 @@
       "lastChecked": "2026-12-01"
     },
     {
+      "slug": "la-metro-tap",
+      "brand": "LA Metro TAP",
+      "category": "transit",
+      "region": "north-america",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "laliga",
+      "brand": "LaLiga clubs",
+      "category": "sports",
+      "region": "europe",
+      "lastChecked": "2026-12-12"
+    },
+    {
       "slug": "latam-airlines",
       "brand": "LATAM Airlines",
       "category": "airline",
       "region": "global",
       "lastChecked": "2026-12-01"
+    },
+    {
+      "slug": "leclerc",
+      "brand": "E.Leclerc",
+      "category": "loyalty",
+      "region": "europe",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "leroy-merlin",
+      "brand": "Leroy Merlin",
+      "category": "loyalty",
+      "region": "europe",
+      "lastChecked": "2026-12-12"
     },
     {
       "slug": "lidl-plus",
@@ -361,11 +977,81 @@
       "lastChecked": "2026-12-01"
     },
     {
+      "slug": "marks-spencer-sparks",
+      "brand": "M&S Sparks",
+      "category": "loyalty",
+      "region": "uk-ireland",
+      "lastChecked": "2026-12-12"
+    },
+    {
       "slug": "mathaeser",
       "brand": "Mathäser",
       "category": "cinema",
       "region": "dach",
       "lastChecked": "2026-12-01"
+    },
+    {
+      "slug": "mbta-charliecard",
+      "brand": "MBTA CharlieCard (Boston)",
+      "category": "transit",
+      "region": "north-america",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "mcfit",
+      "brand": "McFit",
+      "category": "sports",
+      "region": "dach",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "mein-schiff",
+      "brand": "Mein Schiff (TUI Cruises)",
+      "category": "transit",
+      "region": "dach",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "mercedes-benz-digital-key",
+      "brand": "Mercedes-Benz Digital Key",
+      "category": "credentials",
+      "region": "global",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "migros-cumulus",
+      "brand": "Migros Cumulus",
+      "category": "loyalty",
+      "region": "dach",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "miles-and-more",
+      "brand": "Miles & More",
+      "category": "loyalty",
+      "region": "dach",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "morrisons-more",
+      "brand": "Morrisons More",
+      "category": "loyalty",
+      "region": "uk-ireland",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "msc-cruises",
+      "brand": "MSC Cruises",
+      "category": "transit",
+      "region": "global",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "mueller",
+      "brand": "Müller",
+      "category": "loyalty",
+      "region": "dach",
+      "lastChecked": "2026-12-12"
     },
     {
       "slug": "mvv-mvg-munich",
@@ -375,6 +1061,34 @@
       "lastChecked": "2026-12-01"
     },
     {
+      "slug": "myer-one",
+      "brand": "MYER one",
+      "category": "loyalty",
+      "region": "asia-pacific",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "mywaitrose",
+      "brand": "myWaitrose",
+      "category": "loyalty",
+      "region": "uk-ireland",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "nandos-rewards",
+      "brand": "Nando's Rewards",
+      "category": "loyalty",
+      "region": "uk-ireland",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "national-rail",
+      "brand": "National Rail (UK)",
+      "category": "transit",
+      "region": "uk-ireland",
+      "lastChecked": "2026-12-12"
+    },
+    {
       "slug": "nectar-card",
       "brand": "Nectar",
       "category": "loyalty",
@@ -382,11 +1096,39 @@
       "lastChecked": "2026-12-01"
     },
     {
+      "slug": "norwegian",
+      "brand": "Norwegian",
+      "category": "airline",
+      "region": "europe",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "nyc-omny",
+      "brand": "MTA OMNY (New York)",
+      "category": "transit",
+      "region": "north-america",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "oeav",
+      "brand": "Österreichischer Alpenverein (ÖAV)",
+      "category": "credentials",
+      "region": "dach",
+      "lastChecked": "2026-12-12"
+    },
+    {
       "slug": "oebb",
       "brand": "OEBB",
       "category": "transit",
       "region": "europe",
       "lastChecked": "2026-12-01"
+    },
+    {
+      "slug": "ouigo-espana",
+      "brand": "OUIGO España",
+      "category": "transit",
+      "region": "europe",
+      "lastChecked": "2026-12-12"
     },
     {
       "slug": "ov-chipkaart",
@@ -403,6 +1145,20 @@
       "lastChecked": "2026-12-01"
     },
     {
+      "slug": "parc-asterix",
+      "brand": "Parc Astérix",
+      "category": "event",
+      "region": "europe",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "parkrun",
+      "brand": "parkrun",
+      "category": "sports",
+      "region": "global",
+      "lastChecked": "2026-12-12"
+    },
+    {
       "slug": "payback",
       "brand": "PAYBACK",
       "category": "loyalty",
@@ -410,11 +1166,102 @@
       "lastChecked": "2026-12-01"
     },
     {
+      "slug": "pc-optimum",
+      "brand": "PC Optimum",
+      "category": "loyalty",
+      "region": "north-america",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "petco-vital-care",
+      "brand": "Petco Vital Care",
+      "category": "loyalty",
+      "region": "north-america",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "petsmart-treats",
+      "brand": "PetSmart Treats Rewards",
+      "category": "loyalty",
+      "region": "north-america",
+      "lastChecked": "2026-12-12"
+    },
+    {
       "slug": "planet-fitness",
       "brand": "Planet Fitness",
       "category": "sports",
       "region": "north-america",
       "lastChecked": "2026-12-01"
+    },
+    {
+      "slug": "portaventura",
+      "brand": "PortAventura World",
+      "category": "event",
+      "region": "europe",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "publix-club",
+      "brand": "Club Publix",
+      "category": "loyalty",
+      "region": "north-america",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "puy-du-fou",
+      "brand": "Puy du Fou",
+      "category": "event",
+      "region": "europe",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "qantas",
+      "brand": "Qantas",
+      "category": "airline",
+      "region": "asia-pacific",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "regal-crown-club",
+      "brand": "Regal Crown Club",
+      "category": "cinema",
+      "region": "north-america",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "renfe",
+      "brand": "Renfe",
+      "category": "transit",
+      "region": "europe",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "rewe-bonus",
+      "brand": "REWE Bonus",
+      "category": "loyalty",
+      "region": "dach",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "rmv",
+      "brand": "RMV",
+      "category": "transit",
+      "region": "dach",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "rossmann",
+      "brand": "Rossmann",
+      "category": "loyalty",
+      "region": "dach",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "royal-caribbean",
+      "brand": "Royal Caribbean",
+      "category": "transit",
+      "region": "global",
+      "lastChecked": "2026-12-12"
     },
     {
       "slug": "ryanair",
@@ -431,11 +1278,25 @@
       "lastChecked": "2026-12-01"
     },
     {
+      "slug": "sagrada-familia",
+      "brand": "Sagrada Família",
+      "category": "event",
+      "region": "europe",
+      "lastChecked": "2026-12-12"
+    },
+    {
       "slug": "sam-s-club",
       "brand": "Sam's Club",
       "category": "loyalty",
       "region": "north-america",
       "lastChecked": "2026-12-01"
+    },
+    {
+      "slug": "sas",
+      "brand": "SAS",
+      "category": "airline",
+      "region": "europe",
+      "lastChecked": "2026-12-12"
     },
     {
       "slug": "sbb",
@@ -445,6 +1306,20 @@
       "lastChecked": "2026-12-01"
     },
     {
+      "slug": "scene-plus",
+      "brand": "Scene+",
+      "category": "loyalty",
+      "region": "north-america",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "seatgeek",
+      "brand": "SeatGeek",
+      "category": "event",
+      "region": "north-america",
+      "lastChecked": "2026-12-12"
+    },
+    {
       "slug": "seattle-orca",
       "brand": "ORCA (Seattle)",
       "category": "transit",
@@ -452,11 +1327,53 @@
       "lastChecked": "2026-12-01"
     },
     {
+      "slug": "sephora-beauty-insider",
+      "brand": "Sephora Beauty Insider",
+      "category": "loyalty",
+      "region": "north-america",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "septa-key",
+      "brand": "SEPTA Key (Philadelphia)",
+      "category": "transit",
+      "region": "north-america",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "sf-clipper",
+      "brand": "Clipper (San Francisco Bay Area)",
+      "category": "transit",
+      "region": "north-america",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "singapore-airlines",
+      "brand": "Singapore Airlines",
+      "category": "airline",
+      "region": "asia-pacific",
+      "lastChecked": "2026-12-12"
+    },
+    {
       "slug": "sncf-connect",
       "brand": "SNCF Connect",
       "category": "transit",
       "region": "europe",
       "lastChecked": "2026-12-01"
+    },
+    {
+      "slug": "southwest-airlines",
+      "brand": "Southwest Airlines",
+      "category": "airline",
+      "region": "north-america",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "spin-premia",
+      "brand": "Spin Premia (OXXO)",
+      "category": "loyalty",
+      "region": "north-america",
+      "lastChecked": "2026-12-12"
     },
     {
       "slug": "starbucks",
@@ -487,6 +1404,20 @@
       "lastChecked": "2026-12-01"
     },
     {
+      "slug": "sunexpress",
+      "brand": "SunExpress",
+      "category": "airline",
+      "region": "europe",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "swiss",
+      "brand": "SWISS",
+      "category": "airline",
+      "region": "dach",
+      "lastChecked": "2026-12-12"
+    },
+    {
       "slug": "swisspass",
       "brand": "SwissPass",
       "category": "transit",
@@ -501,6 +1432,34 @@
       "lastChecked": "2026-12-01"
     },
     {
+      "slug": "tap-air-portugal",
+      "brand": "TAP Air Portugal",
+      "category": "airline",
+      "region": "europe",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "target-circle",
+      "brand": "Target Circle",
+      "category": "loyalty",
+      "region": "north-america",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "tesco-clubcard",
+      "brand": "Tesco Clubcard",
+      "category": "loyalty",
+      "region": "uk-ireland",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "thai-airways",
+      "brand": "Thai Airways",
+      "category": "airline",
+      "region": "asia-pacific",
+      "lastChecked": "2026-12-12"
+    },
+    {
       "slug": "ticketmaster",
       "brand": "Ticketmaster",
       "category": "event",
@@ -508,11 +1467,60 @@
       "lastChecked": "2026-12-01"
     },
     {
+      "slug": "tim-hortons-rewards",
+      "brand": "Tim Hortons Rewards",
+      "category": "loyalty",
+      "region": "north-america",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "trainline",
+      "brand": "Trainline",
+      "category": "transit",
+      "region": "europe",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "transavia",
+      "brand": "Transavia",
+      "category": "airline",
+      "region": "europe",
+      "lastChecked": "2026-12-12"
+    },
+    {
       "slug": "trenitalia",
       "brand": "Trenitalia",
       "category": "transit",
       "region": "europe",
       "lastChecked": "2026-12-01"
+    },
+    {
+      "slug": "triangle-rewards",
+      "brand": "Triangle Rewards",
+      "category": "loyalty",
+      "region": "north-america",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "tui-fly",
+      "brand": "TUI fly",
+      "category": "airline",
+      "region": "dach",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "turkish-airlines",
+      "brand": "Turkish Airlines",
+      "category": "airline",
+      "region": "europe",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "uci-kinowelt",
+      "brand": "UCI Kinowelt",
+      "category": "cinema",
+      "region": "dach",
+      "lastChecked": "2026-12-12"
     },
     {
       "slug": "ulta-beauty-rewards",
@@ -529,11 +1537,123 @@
       "lastChecked": "2026-12-01"
     },
     {
+      "slug": "universal-orlando",
+      "brand": "Universal Orlando Resort",
+      "category": "event",
+      "region": "north-america",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "urban-sports-club",
+      "brand": "Urban Sports Club",
+      "category": "sports",
+      "region": "europe",
+      "lastChecked": "2026-12-12"
+    },
+    {
       "slug": "veteran-id-card",
       "brand": "Veteran ID Card",
       "category": "credentials",
       "region": "north-america",
       "lastChecked": "2026-12-01"
+    },
+    {
+      "slug": "vgn",
+      "brand": "VGN (Nuremberg)",
+      "category": "transit",
+      "region": "dach",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "via-rail",
+      "brand": "VIA Rail Canada",
+      "category": "transit",
+      "region": "north-america",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "vienna-pass",
+      "brand": "Vienna Pass",
+      "category": "event",
+      "region": "dach",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "virgin-atlantic",
+      "brand": "Virgin Atlantic",
+      "category": "airline",
+      "region": "uk-ireland",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "virgin-australia",
+      "brand": "Virgin Australia",
+      "category": "airline",
+      "region": "asia-pacific",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "viva-aerobus",
+      "brand": "Viva Aerobus",
+      "category": "airline",
+      "region": "north-america",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "vivid-seats",
+      "brand": "Vivid Seats",
+      "category": "event",
+      "region": "north-america",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "volaris",
+      "brand": "Volaris",
+      "category": "airline",
+      "region": "north-america",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "volotea",
+      "brand": "Volotea",
+      "category": "airline",
+      "region": "europe",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "vueling",
+      "brand": "Vueling",
+      "category": "airline",
+      "region": "europe",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "walgreens",
+      "brand": "Walgreens (myWalgreens / Balance Rewards)",
+      "category": "loyalty",
+      "region": "north-america",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "walmart",
+      "brand": "Walmart (Walmart+ / gift card)",
+      "category": "loyalty",
+      "region": "north-america",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "washington-state-ferries",
+      "brand": "Washington State Ferries",
+      "category": "transit",
+      "region": "north-america",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "weezevent",
+      "brand": "Weezevent",
+      "category": "event",
+      "region": "europe",
+      "lastChecked": "2026-12-12"
     },
     {
       "slug": "westjet",
@@ -555,6 +1675,27 @@
       "category": "airline",
       "region": "europe",
       "lastChecked": "2026-12-01"
+    },
+    {
+      "slug": "wmata-smartrip",
+      "brand": "WMATA SmarTrip (Washington DC)",
+      "category": "transit",
+      "region": "north-america",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "yelmo-cines",
+      "brand": "Yelmo Cines",
+      "category": "cinema",
+      "region": "europe",
+      "lastChecked": "2026-12-12"
+    },
+    {
+      "slug": "zvv",
+      "brand": "ZVV (Zurich)",
+      "category": "transit",
+      "region": "dach",
+      "lastChecked": "2026-12-12"
     }
   ]
 }

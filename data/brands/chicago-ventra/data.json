@@ -1,0 +1,38 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "chicago-ventra",
+  "brand": "Ventra (Chicago)",
+  "category": "transit",
+  "region": "north-america",
+  "nativePkpass": "partial",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "Only full fare Ventra Cards can be added; RTA Reduced Fare, Student and U-Pass cards are excluded.",
+    "Ventra Card in Apple Wallet is not accepted on Metra trains or Pace paratransit; Metra uses Ventra app mobile tickets.",
+    "A card lives on one device at a time (iPhone or Apple Watch); the plastic card is deactivated after transfer."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "chicago-ventra-apple-wallet",
+  "notes": "Not a pkpass: a provisioned Ventra transit card (stored value and passes) in Apple Wallet with Express Transit, added through the Ventra app since Oct 2020. Classified partial because only full fare cards qualify and Metra is not covered.",
+  "sources": [
+    {
+      "url": "https://ventrachicago.com/applepay",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Ventra: only full fare cards can be added to Apple Wallet; works on CTA buses, 'L' faregates and Pace buses, not Metra; iPhone or Apple Watch; Express Transit on first card."
+    },
+    {
+      "url": "https://www.transitchicago.com/cta-and-pace-launch-ventra-card-on-iphone-and-apple-watch/",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "CTA launch release (Oct 2020): Ventra Card available on iPhone and Apple Watch via the Ventra app; plastic card invalid once added to Apple Wallet."
+    },
+    {
+      "url": "https://macrumors.com/2020/10/26/chicago-ventra-card-now-supports-apple-pay",
+      "accessedAt": "2026-12-12",
+      "type": "press",
+      "note": "MacRumors (Oct 2020): Ventra card in Apple Wallet with Express Transit mode now available in Chicago."
+    }
+  ]
+}

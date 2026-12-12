@@ -1,0 +1,36 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "nyc-omny",
+  "brand": "MTA OMNY (New York)",
+  "category": "transit",
+  "region": "north-america",
+  "nativePkpass": "none",
+  "iosLiveActivity": false,
+  "watchSync": false,
+  "knownIssues": [
+    "A virtual reloadable OMNY card was promised for 2025 and slipped; in Aug 2026 the MTA said testing would start later in the year, with no public launch confirmed."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "nyc-omny-mta-apple-wallet",
+  "notes": "No OMNY card in Apple Wallet. Every OMNY reader accepts open-loop Apple Pay (bank card in Wallet, Express Transit) on subway and buses, which does not count as a pkpass or provisioned transit card. Revisit once the MTA's virtual OMNY card ships.",
+  "sources": [
+    {
+      "url": "https://tollbit.gothamist.com/news/mta-plans-to-pilot-virtual-omny-cards-after-year-of-delays",
+      "accessedAt": "2026-12-12",
+      "type": "press",
+      "note": "Gothamist (Aug 23, 2026): MTA plans to begin testing a virtual reloadable OMNY card for smartphones later this year after delays from 2025 targets."
+    },
+    {
+      "url": "https://www.macrumors.com/2021/01/04/new-york-subway-completes-rollout-of-apple-pay",
+      "accessedAt": "2026-12-12",
+      "type": "press",
+      "note": "MacRumors (Jan 2021): MTA completed Apple Pay (open-loop contactless, Express Transit) rollout to all NYC subway stations and buses via OMNY."
+    },
+    {
+      "url": "https://9to5mac.com/2025/04/26/apple-wallet-transit-cards-new-york-omny/",
+      "accessedAt": "2026-12-12",
+      "type": "press",
+      "note": "9to5Mac (Apr 2025): MTA planned a virtual OMNY card for iPhone/Apple Watch by Dec 2025; a plan, not a shipped feature."
+    }
+  ]
+}

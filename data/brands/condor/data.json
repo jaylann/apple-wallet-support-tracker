@@ -1,0 +1,29 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "condor",
+  "brand": "Condor",
+  "category": "airline",
+  "region": "dach",
+  "nativePkpass": "full",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "No mobile boarding pass after online check-in at Hurghada, Agadir, Cancun, Punta Cana, Santo Domingo, Yerevan, Mombasa, Haikou and Sanya; print or collect at the desk."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "eurowings-condor-ita-boarding-pass-apple-wallet",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/de/app/id689238673",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Condor App Store listing (v7.5.0): get the boarding pass in the app and store it in your smartphone's Wallet; Wallet listed as supported."
+    },
+    {
+      "url": "https://www.condor.com/eu/flight-preparation/check-in/online-check-in.jsp",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Condor online check-in: mobile boarding pass on your smartphone; lists airports where no mobile boarding pass can be issued."
+    }
+  ]
+}

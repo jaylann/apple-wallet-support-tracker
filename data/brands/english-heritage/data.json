@@ -1,0 +1,27 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "english-heritage",
+  "brand": "English Heritage Membership",
+  "category": "loyalty",
+  "region": "uk-ireland",
+  "nativePkpass": "none",
+  "iosLiveActivity": false,
+  "watchSync": false,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "english-heritage-membership-apple-wallet",
+  "notes": "English Heritage issues physical membership cards (temporary card on joining in person, permanent card within 28 days); before the card arrives, the email confirmation plus photo ID is accepted. No digital card or Wallet pass for membership was found. Separately, tickets for member events can be added to Apple Wallet.",
+  "sources": [
+    {
+      "url": "https://www.english-heritage.org.uk/about/contact-us-and-faqs/membership-faqs/",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "English Heritage membership FAQs: physical membership cards; email confirmation plus ID accepted before card arrives. No digital card or Wallet mentioned."
+    },
+    {
+      "url": "https://www.english-heritage.org.uk/siteassets/home/members-area/ticketing-update-ventrata-april-25/guidance-for-members-2-may-2025.pdf",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "EH member guidance May 2025 (seen in search results): member event tickets can be added to Apple Wallet from the confirmation screen or email."
+    }
+  ]
+}

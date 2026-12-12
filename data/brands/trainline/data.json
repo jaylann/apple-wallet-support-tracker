@@ -1,0 +1,31 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "trainline",
+  "brand": "Trainline",
+  "category": "transit",
+  "region": "europe",
+  "nativePkpass": "partial",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "Phone tickets are offered on selected routes only; operator-issued mobile tickets can stay locked in the Trainline app.",
+    "Trainline's help centre blocked automated access, so the Wallet button conditions are not verified from Trainline's own help pages."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "trainline-ticket-apple-wallet",
+  "notes": "Trainline's iOS app declares Wallet support and offers phone tickets on selected routes; UK rail mTickets can be stored in Apple Wallet depending on retailer/operator. Wallet availability varies by route and ticket type, so partial.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/gb/app/trainline-buy-train-tickets/id334235181",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Trainline App Store listing: Wallet badge; 'tickets on your phone (selected routes)'; Apple Watch app (watchOS 9+); no Live Activities mentioned."
+    },
+    {
+      "url": "https://www.nationalrail.co.uk/tickets-railcards-and-offers/buying-a-ticket/smart-tickets/",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "National Rail: UK mTickets are stored in your Apple or Google wallet or a train company/retailer app, depending on the seller."
+    }
+  ]
+}

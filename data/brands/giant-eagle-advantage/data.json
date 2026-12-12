@@ -1,0 +1,27 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "giant-eagle-advantage",
+  "brand": "Giant Eagle Advantage Card",
+  "category": "loyalty",
+  "region": "north-america",
+  "nativePkpass": "none",
+  "iosLiveActivity": false,
+  "watchSync": false,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "giant-eagle-advantage-card-apple-wallet",
+  "notes": "Giant Eagle's official phone option is the digital loyalty card inside the Giant Eagle app ('digital wallet' = Giant Eagle's own screen). The App Store listing carries a Wallet capability badge, but no Giant Eagle source documents an Add to Apple Wallet pass for the Advantage Card; rated none until one is confirmed.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/us/app/id1465897036",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Giant Eagle App Store listing: digital Loyalty Card for in-store/online scanning inside the app's own digital wallet; Supports lists Wallet but no loyalty pass is described."
+    },
+    {
+      "url": "https://gianteagle.com/save/giant-eagle-advantage-card",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Giant Eagle Advantage Card page (seen in search; HTTP 403 on fetch): a scannable version of the Advantage Card is in the Giant Eagle app."
+    }
+  ]
+}

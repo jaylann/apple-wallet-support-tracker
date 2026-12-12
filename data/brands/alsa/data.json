@@ -1,0 +1,31 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "alsa",
+  "brand": "ALSA",
+  "category": "transit",
+  "region": "europe",
+  "nativePkpass": "partial",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "Wallet download only for tickets bought in the ALSA app; tickets bought on alsa.es arrive as PDF/e-ticket without a Wallet button.",
+    "An App Store review (Jun 2024) reported Wallet adds no longer working for some app tickets."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "alsa-bus-ticket-apple-wallet",
+  "notes": "ALSA issues Wallet (Passbook) tickets only for purchases made in its iOS/Android app; website and other-channel tickets have no native Wallet path. Classified partial.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/es/app/alsa/id444511709",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "ALSA App Store listing: 'lleva tus billetes en el móvil o en tu Wallet'; no Live Activities mentioned."
+    },
+    {
+      "url": "https://www.alsa.es/ayuda/descargar-billetes-passbook/-/asset_publisher/AF321fmpQo9z/",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "ALSA help 'Cómo descargar el billete de Alsa al Passbook': Wallet/Passbook download works only for tickets bought in the ALSA iOS or Android app."
+    }
+  ]
+}

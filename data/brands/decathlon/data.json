@@ -1,0 +1,30 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "decathlon",
+  "brand": "Decathlon",
+  "category": "loyalty",
+  "region": "europe",
+  "nativePkpass": "partial",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "No market-wide Decathlon help article documents the Add to Apple Wallet step; availability may vary by country."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "decathlon-card-apple-wallet",
+  "notes": "The Decathlon app declares Apple Wallet support on the App Store, and Decathlon Canada tells members to save the membership card to their phone's digital wallet. A 2021 UK App Store review confirms adding the card to Apple Wallet. Rated partial because the step is not documented consistently across markets.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/gb/app/decathlon/id1168607403",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Decathlon App Store listing (GB): Wallet badge; 2021 review: 'Adding your card to Apple wallet is brilliant'."
+    },
+    {
+      "url": "https://decathlon.ca/en/lp/c/decathlon-application",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Decathlon Canada app page, step 4 'Add Your Card': save your membership card to your phone's digital wallet."
+    }
+  ]
+}

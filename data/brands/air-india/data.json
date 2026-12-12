@@ -1,0 +1,21 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "air-india",
+  "brand": "Air India",
+  "category": "airline",
+  "region": "asia-pacific",
+  "nativePkpass": "full",
+  "iosLiveActivity": true,
+  "watchSync": true,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "indigo-air-india-boarding-pass-apple-wallet",
+  "notes": "The Air India app stores the boarding pass in the digital wallet, auto-updates gate and time changes, and declares Wallet support. Version 21.0 (Dec 2025) shipped a redesigned Apple Wallet boarding pass for iOS 26 users, and v20.4 (Oct 2025) redesigned the app's Live Activity screens.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/in/app/air-india-book-flight-tickets/id932302964",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Air India App Store: store your boarding pass in your digital wallet; v21.0 (Dec 2025) redesigned Apple Wallet pass for iOS 26; v20.4 redesigned Live Activity screens."
+    }
+  ]
+}

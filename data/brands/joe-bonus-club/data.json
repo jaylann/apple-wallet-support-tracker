@@ -1,0 +1,27 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "joe-bonus-club",
+  "brand": "jö Bonus Club",
+  "category": "loyalty",
+  "region": "dach",
+  "nativePkpass": "none",
+  "iosLiveActivity": false,
+  "watchSync": false,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "joe-bonus-club-apple-wallet",
+  "notes": "Since 2 June 2025 the jö Bonus Club is app-based: the card lives in the jö äpp and plastic cards are only issued on request. No official Apple Wallet export is documented. The club's own FAQ pages could not be read automatically, so the row relies on press coverage of the digital switch.",
+  "sources": [
+    {
+      "url": "https://www.news.at/corporate/joe-bonus-club-wird-rein-digital",
+      "accessedAt": "2026-12-12",
+      "type": "press",
+      "note": "news.at (May 2025): jö replaces the plastic card with a purely digital, app-based model from 2 June 2025; no mobile wallet integration mentioned."
+    },
+    {
+      "url": "https://www.vol.at/das-aendert-sich-im-juni-im-joe-bonus-club/9432050",
+      "accessedAt": "2026-12-12",
+      "type": "press",
+      "note": "VOL.at: what changes in June 2025 in the jö Bonus Club as the card moves into the app."
+    }
+  ]
+}

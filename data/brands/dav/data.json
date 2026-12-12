@@ -1,0 +1,21 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "dav",
+  "brand": "Deutscher Alpenverein (DAV)",
+  "category": "credentials",
+  "region": "dach",
+  "nativePkpass": "none",
+  "iosLiveActivity": false,
+  "watchSync": false,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "dav-mitgliedsausweis-apple-wallet",
+  "notes": "The DAV issues its digital membership card as a PDF via the Mein.Alpenverein portal and by email; it is valid only together with an official photo ID. No Apple Wallet pass is documented.",
+  "sources": [
+    {
+      "url": "https://www.alpenverein.de/verband/dav-mitglied-werden/der-digitale-dav-mitgliedsausweis",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "DAV: digital card downloaded as PDF from mein.alpenverein and emailed; valid only with official photo ID; no Wallet option mentioned."
+    }
+  ]
+}

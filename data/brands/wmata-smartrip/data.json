@@ -1,0 +1,38 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "wmata-smartrip",
+  "brand": "WMATA SmarTrip (Washington DC)",
+  "category": "transit",
+  "region": "north-america",
+  "nativePkpass": "full",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "Apple Wallet only adds stored value; passes must be bought in the SmarTrip app.",
+    "Available for full fare and Senior cards; other reduced fare programs are not listed as eligible.",
+    "A transferred physical card is permanently disabled; one device per card."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "washington-dc-smartrip-apple-wallet",
+  "notes": "Not a pkpass: a provisioned SmarTrip transit card in Apple Wallet (since Sept 2020) with Express Transit. New cards can be bought directly in Wallet or the SmarTrip app; physical cards can be transferred.",
+  "sources": [
+    {
+      "url": "https://www.wmata.com/applepay",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "WMATA: buy a new SmarTrip in Apple Wallet or the app, or transfer a card; full fare and Senior; Apple Watch Series 3+; passes bought in the SmarTrip app."
+    },
+    {
+      "url": "https://wmata.com/about/news/SmarTrip-now-available-on-iPhone-and-Apple-Watch.cfm",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "WMATA launch release: SmarTrip now available on iPhone and Apple Watch."
+    },
+    {
+      "url": "https://WMATA.com/fares/MobilePay/SmarTrip-in-Apple-Wallet-FAQs.cfm",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "WMATA FAQ on SmarTrip in Apple Wallet: adding/removing cards, moving between iPhone and Apple Watch, paying for rides."
+    }
+  ]
+}

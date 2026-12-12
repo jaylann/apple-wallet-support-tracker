@@ -1,0 +1,24 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "coop-supercard",
+  "brand": "Coop Supercard",
+  "category": "loyalty",
+  "region": "dach",
+  "nativePkpass": "none",
+  "iosLiveActivity": false,
+  "watchSync": false,
+  "knownIssues": [
+    "Coop replied on the App Store (Oct 2022) that the Supercard cannot be shown in Wallet because Apple does not support its number format; no Wallet support is listed as of Dec 2026."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "coop-supercard-apple-wallet",
+  "notes": "The Supercard app shows the Supercard loyalty code at the till alongside digital receipts and a payment card. The App Store listing shows no Wallet support. A Supercard credit or prepaid card in Apple Pay is a payment credential and does not put the loyalty code in Wallet.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/ch/app/supercard/id397533053",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Supercard App Store (CH): show the Supercard code at the till; no Wallet badge; Coop reply (17 Oct 2022): Supercard cannot be shown in Wallet."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "scene-plus",
+  "brand": "Scene+",
+  "category": "loyalty",
+  "region": "north-america",
+  "nativePkpass": "full",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "In early 2023 users reported the 'Add to Wallet' button missing from the Scene+ iOS app.",
+    "The Wallet card can earn points only; redemptions, balance and offers stay in the Scene+ app."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "scene-plus-card-apple-wallet",
+  "sources": [
+    {
+      "url": "https://help.sceneplus.ca/hc/en-ca/articles/8488860726171-Should-I-add-my-Scene-card-to-my-digital-wallet",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Scene+ help (seen in search results): open the Card tab in the app and select 'Add to Apple Wallet'; Wallet card earns but cannot redeem."
+    },
+    {
+      "url": "https://discussions-kr-prz.apple.com/thread/254550220",
+      "accessedAt": "2026-12-12",
+      "type": "community",
+      "note": "Apple Community (Jan 2023): 'No Add to Wallet in Scene+ App' after an iOS 16-era update. Supporting evidence only."
+    }
+  ]
+}

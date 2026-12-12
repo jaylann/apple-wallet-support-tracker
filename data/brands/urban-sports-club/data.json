@@ -1,0 +1,27 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "urban-sports-club",
+  "brand": "Urban Sports Club",
+  "category": "sports",
+  "region": "europe",
+  "nativePkpass": "none",
+  "iosLiveActivity": false,
+  "watchSync": false,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "urban-sports-club-apple-wallet",
+  "notes": "Check-in works by scanning the venue's QR code in the Urban Sports Club app (also at turnstiles); there is no member pass to add to Wallet. The app's own 'Wallet' section manages company-benefit vouchers and is not Apple Wallet.",
+  "sources": [
+    {
+      "url": "https://urbansportsclub.com/en",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Urban Sports Club: check in by scanning the partner's QR code at the studio using the app; no Apple Wallet mention."
+    },
+    {
+      "url": "https://apps.apple.com/de/app/urban-sports-club/id998362348",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "USC App Store (DE): no Wallet badge; release notes: tap booking and scan the QR code (also at turnstiles) to check in."
+    }
+  ]
+}

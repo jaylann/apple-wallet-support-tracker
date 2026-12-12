@@ -1,0 +1,31 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "pc-optimum",
+  "brand": "PC Optimum",
+  "category": "loyalty",
+  "region": "north-america",
+  "nativePkpass": "partial",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "Users reported the Wallet card on Apple Watch showing card numbers or a 'load your offers' screen instead of a barcode (2017-2020 reports).",
+    "PC Optimum publishes no Apple Wallet steps for the loyalty card; PC Financial's Wallet guides cover its payment cards only."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "pc-optimum-card-apple-wallet",
+  "notes": "The PC Optimum app lists Wallet under its App Store Supports section and users report the card appearing in Apple Wallet, but Loblaw documents no Wallet flow. Points/offers stay in the app.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/ca/app/pc-optimum/id634040057",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "PC Optimum App Store (CA) by Loblaw: Wallet listed under Supports; a review says Apple Watch shows card numbers instead of a barcode."
+    },
+    {
+      "url": "https://discussions.apple.com/thread/251391720",
+      "accessedAt": "2026-12-12",
+      "type": "community",
+      "note": "Apple Community (2020, seen in search results): PC Optimum card in iPhone Wallet but Apple Watch shows only a 'load your offers' screen."
+    }
+  ]
+}

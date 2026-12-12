@@ -1,0 +1,31 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "europa-park",
+  "brand": "Europa-Park",
+  "category": "event",
+  "region": "dach",
+  "nativePkpass": "partial",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "Day e-tickets from the Mack International ticket shop have no documented Wallet option.",
+    "A blocked ResortPass also invalidates the copy stored in the smartphone Wallet."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "europa-park-ticket-apple-wallet",
+  "notes": "The ResortPass (Silver/Gold season pass) can be stored in the smartphone Wallet from the ResortPass portal or MackOne account, replacing the physical card. Day tickets are e-tickets shown from the MackOne profile or app; the ticket shop FAQ mentions no Wallet. Hence partial (product-limited).",
+  "sources": [
+    {
+      "url": "https://www.europapark.de/de/resortpass/faq",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Europa-Park ResortPass FAQ: after reservation in the portal, the pass can be stored in the smartphone Wallet; physical card no longer needed."
+    },
+    {
+      "url": "https://tickets.mackinternational.de/de/info/faq",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Mack International ticket shop FAQ: tickets only as e-tickets, shown on smartphone, viewable in MackOne profile; no Wallet mention."
+    }
+  ]
+}

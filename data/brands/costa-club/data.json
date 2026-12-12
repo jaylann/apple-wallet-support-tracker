@@ -1,0 +1,25 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "costa-club",
+  "brand": "Costa Coffee Club",
+  "category": "loyalty",
+  "region": "uk-ireland",
+  "nativePkpass": "full",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "The Costa Coffee app is not available for use in Northern Ireland, per its App Store listing.",
+    "Version 5.3.1 (Dec 2024) fixed a bug when adding the Costa Club card to Apple Wallet.",
+    "Bean balance, Swaps and Costa Express Bean collection stay in the app; the Wallet card is not a live balance view."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "costa-club-card-apple-wallet",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/gb/app/id578627826",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Costa Coffee Club App Store (GB): 'Add your Costa Club card to your Apple Wallet.' v5.3.1 notes fix a Wallet-add bug; app not available in Northern Ireland."
+    }
+  ]
+}

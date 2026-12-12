@@ -1,0 +1,32 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "weezevent",
+  "brand": "Weezevent",
+  "category": "event",
+  "region": "europe",
+  "nativePkpass": "full",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "Organisers can switch the Apple Wallet option off, so some events only send the PDF.",
+    "The attached PDF does not add anything to Wallet; the pass comes from the Download my tickets page.",
+    "Standard ticket terms require an A4 printout unless the organiser accepts phones."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "weezevent-helloasso-ticket-apple-wallet",
+  "notes": "Weezevent issues its own Apple Wallet pass, switched on by default for new events. Attendees tap Download my tickets in the confirmation email and choose Apple Wallet or PDF.",
+  "sources": [
+    {
+      "url": "https://support.weezevent.com/fr/configurer-option-apple-wallet",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Weezevent help (FR): Apple Wallet option is on by default for new events; attendees choose Wallet or PDF after Download my tickets."
+    },
+    {
+      "url": "https://weezevent.com/en-gb/blog/apple-wallet/",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Weezevent blog (May 2019): e-tickets integrate automatically into Apple Wallet for all attendees, saved at purchase."
+    }
+  ]
+}

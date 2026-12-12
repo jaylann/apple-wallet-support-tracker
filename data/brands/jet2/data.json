@@ -1,0 +1,30 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "jet2",
+  "brand": "Jet2",
+  "category": "airline",
+  "region": "uk-ireland",
+  "nativePkpass": "full",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "Web check-in (Manage My Booking) gives a PDF boarding pass rather than a Wallet pass.",
+    "Bookings saved by non-lead passengers could not pull boarding passes into the app (2023 developer reply)."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "jet2-boarding-pass-apple-wallet",
+  "sources": [
+    {
+      "url": "https://app.jet2.com/app",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Jet2 app page and FAQ: download boarding passes to your digital wallet; supports Apple Wallet, Google Wallet and Samsung Wallet."
+    },
+    {
+      "url": "https://apps.apple.com/gb/app/id784548884",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Jet2 App Store listing (v15.17.0): check in online and access boarding passes in the app or via Apple Wallet."
+    }
+  ]
+}

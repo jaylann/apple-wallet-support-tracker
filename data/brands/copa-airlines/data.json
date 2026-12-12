@@ -1,0 +1,27 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "copa-airlines",
+  "brand": "Copa Airlines",
+  "category": "airline",
+  "region": "global",
+  "nativePkpass": "full",
+  "iosLiveActivity": true,
+  "watchSync": true,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "copa-aerolineas-argentinas-jetsmart-boarding-pass-apple-wallet",
+  "notes": "The Copa Airlines app (id533700785) declares Wallet support and Copa's help center says boarding passes can be saved to Apple Wallet for offline use. App version 16.0.23 (Mar 2025) introduced Live Activities with real-time flight status, boarding pass and gate, starting three hours before departure. Region is Latin America (Panama hub); 'global' used as the enum has no Latin America value.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/us/app/copa-airlines/id533700785",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Copa Airlines App Store listing: check-in and boarding pass in the app, Wallet listed under Supports; v16.0.23 notes introduce Live Activities for flight status and boarding pass."
+    },
+    {
+      "url": "https://help.copaair.com/hc/en-us/articles/360051188954",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Copa help center (boarding pass options; content seen via search snippet, page blocks automated fetch): passes can be stored in Apple Wallet (formerly Passbook) for offline use."
+    }
+  ]
+}

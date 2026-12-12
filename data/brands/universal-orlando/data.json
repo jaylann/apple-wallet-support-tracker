@@ -1,0 +1,30 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "universal-orlando",
+  "brand": "Universal Orlando Resort",
+  "category": "event",
+  "region": "north-america",
+  "nativePkpass": "none",
+  "iosLiveActivity": false,
+  "watchSync": false,
+  "knownIssues": [
+    "The wallet in the Universal Orlando app is Universal's own ticket wallet, not Apple Wallet."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "universal-orlando-ticket-apple-wallet",
+  "notes": "Universal Orlando keeps mobile tickets in the Universal Account Wallet inside its app (QR shown in-app). Neither the app page nor the App Store listing mentions Apple Wallet.",
+  "sources": [
+    {
+      "url": "https://www.universalorlando.com/web/en/us/landing-page/mobile-app",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Universal Orlando app page: Tickets and Passes kept in the Universal Account Wallet; mobile ticket QR in the app; no Apple Wallet mention."
+    },
+    {
+      "url": "https://apps.apple.com/us/app/id878217080",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Universal Orlando Resort App Store listing: link tickets in the app; no Wallet support listed."
+    }
+  ]
+}

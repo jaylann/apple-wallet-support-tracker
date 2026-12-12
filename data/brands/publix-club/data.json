@@ -1,0 +1,27 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "publix-club",
+  "brand": "Club Publix",
+  "category": "loyalty",
+  "region": "north-america",
+  "nativePkpass": "none",
+  "iosLiveActivity": false,
+  "watchSync": false,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "publix-club-card-apple-wallet",
+  "notes": "Club Publix has no card or barcode: members enter the 10-digit phone number on their account at the PIN pad to apply digital coupons and perks. The in-app 'Club Publix wallet' (renamed 'Perks & coupons') is Publix's own screen, not Apple Wallet.",
+  "sources": [
+    {
+      "url": "https://publix.com/faq/digital-coupons",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Publix digital coupons FAQ (seen in search; HTTP 403 on fetch): enter the 10-digit phone number tied to Club Publix at checkout."
+    },
+    {
+      "url": "https://apps.apple.com/us/app/-/id562794249",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Publix App Store listing: Club Publix deals in the app; no Apple Wallet mention and no Wallet badge."
+    }
+  ]
+}

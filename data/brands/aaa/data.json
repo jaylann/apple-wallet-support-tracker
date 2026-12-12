@@ -1,0 +1,32 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "aaa",
+  "brand": "AAA Membership",
+  "category": "loyalty",
+  "region": "north-america",
+  "nativePkpass": "partial",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "Availability depends on the regional AAA club tied to the member's home ZIP code; not every club documents the same Wallet flow.",
+    "Community reports of the Add to Apple Wallet sheet hanging on a loading screen, and of trouble re-adding a deleted card.",
+    "Associate (family) members must add their own card from their own account; the primary member cannot add it for them."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "aaa-membership-card-apple-wallet",
+  "notes": "AAA Club Alliance documents two native routes: the digital card in the AAA Mobile App (tap to add to Wallet) and an Apple Wallet button under the digital card online (scan a QR code). AAA is a federation of regional clubs, so the flow is club-dependent; rated partial for that reason.",
+  "sources": [
+    {
+      "url": "https://cluballiance.aaa.com/the-extra-mile/series/why-aaa/how-to-use-your-digital-aaa-membership",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "AAA Club Alliance: two ways to add the AAA membership card to the phone's wallet, via the AAA Mobile App or an Apple Wallet button under the digital card online."
+    },
+    {
+      "url": "https://discussions.apple.com/thread/254816780",
+      "accessedAt": "2026-12-12",
+      "type": "community",
+      "note": "Apple Community: member asks how to recover a deleted AAA Membership Card from Apple Wallet, confirming the card exists as a Wallet pass."
+    }
+  ]
+}

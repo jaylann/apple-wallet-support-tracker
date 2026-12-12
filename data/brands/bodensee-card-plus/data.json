@@ -1,0 +1,31 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "bodensee-card-plus",
+  "brand": "Bodensee Card PLUS",
+  "category": "transit",
+  "region": "dach",
+  "nativePkpass": "partial",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "The Wallet ticket comes only with the 'Digital – print@home/Wallet' delivery option; postal delivery and tourist-office sales give a physical card.",
+    "The shop says 'wallet' generically and does not name Apple Wallet explicitly."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "bodensee-card-plus-apple-wallet",
+  "notes": "Lake Constance attractions pass (with ferry days) rather than a pure transit ticket. The official shop's digital delivery emails a mobile ticket 'that you can save to your wallet' plus a PDF. Classified partial because the Wallet ticket depends on the delivery option and the wallet type is not explicitly documented.",
+  "sources": [
+    {
+      "url": "https://shop.bodensee.eu/en/Bodensee-Card-PLUS-7-Days-Adults/BCP100004.26",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Official shop: 'Digital – print@home/Wallet' delivery emails a mobile ticket that you can save to your wallet plus an A4 PDF; postal delivery is the alternative."
+    },
+    {
+      "url": "https://www.bodensee.eu/en/bcp/infos/questions-and-answers",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Bodensee Card PLUS FAQ: 3- or 7-day card for 160+ attractions incl. ferry days; bought online or at tourist offices; card is emailed after voucher redemption."
+    }
+  ]
+}

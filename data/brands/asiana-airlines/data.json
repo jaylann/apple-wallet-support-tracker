@@ -1,0 +1,27 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "asiana-airlines",
+  "brand": "Asiana Airlines",
+  "category": "airline",
+  "region": "asia-pacific",
+  "nativePkpass": "full",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "asiana-airlines-boarding-pass-apple-wallet",
+  "notes": "Asiana's Magic Boarding Pass pages tell iPhone users to check in via the mobile web or app and add the boarding pass to Apple Wallet. The Asiana app listing itself only mentions viewing the boarding pass, with no Wallet badge and no Live Activity.",
+  "sources": [
+    {
+      "url": "https://flyasiana.com/C/US/EN/travel/mbp/main",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Asiana Magic Boarding Pass page (seen via search snippet; site timed out on fetch): after mobile web/app check-in, add the boarding pass to the iPhone Wallet app."
+    },
+    {
+      "url": "https://apps.apple.com/kr/app/asiana-airlines/id373932237?l=en",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Asiana Airlines App Store listing: seat assignment, check-in and view boarding pass; no Wallet badge, no Live Activity in description or notes."
+    }
+  ]
+}

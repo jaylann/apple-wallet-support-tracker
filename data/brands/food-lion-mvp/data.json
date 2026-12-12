@@ -1,0 +1,25 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "food-lion-mvp",
+  "brand": "Food Lion MVP",
+  "category": "loyalty",
+  "region": "north-america",
+  "nativePkpass": "partial",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "Requires signing in to the Food Lion app; Food Lion publishes no step-by-step instructions for the save-to-wallet button.",
+    "The in-app 'My Wallet'/MVP Wallet screen is Food Lion's own rewards view and does not add anything to Apple Wallet."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "food-lion-mvp-card-apple-wallet",
+  "notes": "Food Lion's App Store listing says members can sign in to access the MVP Card and save it to the phone's wallet, and the listing carries the Wallet capability badge. Rated partial (not full) because the only evidence is the listing text; there is no help article describing the flow.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/us/app/food-lion/id1191337971",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Food Lion App Store listing: 'Sign in to access your MVP Card and save it to your phone's wallet'; Supports section lists Wallet."
+    }
+  ]
+}

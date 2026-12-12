@@ -1,0 +1,31 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "washington-state-ferries",
+  "brand": "Washington State Ferries",
+  "category": "transit",
+  "region": "north-america",
+  "nativePkpass": "none",
+  "iosLiveActivity": false,
+  "watchSync": false,
+  "knownIssues": [
+    "Digital ORCA card (Google Wallet only) works for tap-to-pay at terminals, excluding handhelds and the bicycle lane; no Apple Wallet equivalent.",
+    "Tap to pay with Apple Pay is only planned with the new ticketing system (first rollout late 2027 or early 2028)."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "washington-state-ferries-ticket-apple-wallet",
+  "notes": "WSF sells barcode tickets via Wave2Go and terminals with no Apple Wallet pass. Apple Pay tap-to-pay is planned for the new ticketing system (late 2027/early 2028). ORCA in Wallet exists only for Google Wallet, consistent with the seattle-orca row (none).",
+  "sources": [
+    {
+      "url": "https://wsdot.wa.gov/travel/washington-state-ferries/tickets/ticket-information",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "WSF ticket info: single/multi-ride and ReValue tickets via Wave2Go, kiosk or in person; Digital ORCA on Google Wallet for tap-to-pay; no Apple Wallet option."
+    },
+    {
+      "url": "https://wsdot.wa.gov/construction-planning/search-projects/ticketing-and-reservations-modernization",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "WSDOT ticketing modernization: tap to pay with Google Wallet and Apple Pay planned; first rollout of the new system late 2027 or early 2028."
+    }
+  ]
+}

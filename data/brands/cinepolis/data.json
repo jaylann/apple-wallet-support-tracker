@@ -1,0 +1,27 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "cinepolis",
+  "brand": "Cinépolis",
+  "category": "cinema",
+  "region": "north-america",
+  "nativePkpass": "partial",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "cinepolis-cinemex-ticket-apple-wallet",
+  "notes": "The Cinépolis app lists Wallet under supported features, and Cinépolis' Cineticket purchase terms (El Salvador, Feb 2026) say the confirmation can be sent as a Passbook file. The app description and release notes describe no Wallet button, so availability likely depends on country and purchase channel.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/us/app/cin%C3%A9polis/id352134875",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Cinépolis App Store listing: Wallet badge under Supports; description and release notes do not describe a Wallet button."
+    },
+    {
+      "url": "https://cinepolis.com.sv/wp-content/uploads/2026/02/Terminos-condiciones-ESV-boletos-y-comida.pdf",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Cinépolis El Salvador Cineticket terms (Feb 2026): purchase confirmation sent as PDF and/or Passbook (iOS/Android QR pass) at no cost."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "vueling",
+  "brand": "Vueling",
+  "category": "airline",
+  "region": "europe",
+  "nativePkpass": "full",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "Some App Store reviews report the app failing to download the boarding pass after check-in."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "iberia-vueling-tap-boarding-pass-apple-wallet",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/gb/app/id445818820",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Vueling App Store listing (v15.30.0): download the boarding pass to your device, offline; Wallet listed as supported."
+    },
+    {
+      "url": "https://www.airhelp.co.uk/airlines/vueling/online-check-in/",
+      "accessedAt": "2026-12-12",
+      "type": "community",
+      "note": "AirHelp guide: Vueling boarding pass can be stored in the Vueling app or the phone's Wallet; must show a QR/barcode."
+    }
+  ]
+}

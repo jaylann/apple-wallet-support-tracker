@@ -1,0 +1,37 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "marks-spencer-sparks",
+  "brand": "M&S Sparks",
+  "category": "loyalty",
+  "region": "uk-ireland",
+  "nativePkpass": "partial",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "M&S help pages describe the digital Sparks card and Sparks rewards wallet but do not document an Add to Apple Wallet step.",
+    "The in-app 'Sparks wallet' holds rewards and is not Apple Wallet; offers and rewards stay in the M&S app or website."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "marks-spencer-sparks-apple-wallet",
+  "notes": "The M&S app lists Wallet under its App Store 'Supports' section and provides a digital Sparks card, and a 2026 TopCashback guide says the Sparks card can be added to Apple Wallet. M&S itself does not document the step, so the row is partial pending an official confirmation.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/gb/app/id538410698",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "M&S App Store (GB): 'your digital Sparks loyalty card'; Wallet listed under Supports. No Sparks-specific Wallet step in description."
+    },
+    {
+      "url": "https://www.marksandspencer.com/c/help/sparks/member",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "M&S Sparks help: covers digital Sparks card and digital Sparks rewards wallet; no mention of Apple Wallet."
+    },
+    {
+      "url": "https://www.topcashback.co.uk/guides/sparks-card/",
+      "accessedAt": "2026-12-12",
+      "type": "community",
+      "note": "TopCashback 2026 Sparks guide (seen in search results): Sparks app wallet can be added to Apple or Google Wallet. Supporting only."
+    }
+  ]
+}

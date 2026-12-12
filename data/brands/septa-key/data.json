@@ -1,0 +1,37 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "septa-key",
+  "brand": "SEPTA Key (Philadelphia)",
+  "category": "transit",
+  "region": "north-america",
+  "nativePkpass": "none",
+  "iosLiveActivity": false,
+  "watchSync": false,
+  "knownIssues": [
+    "Reduced Fare, Senior and SEPTA Access riders still need the physical SEPTA Key photo ID card; contactless bank cards do not apply.",
+    "Card clash: a SEPTA Key card near the iPhone can interfere with Express Mode taps."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "septa-key-apple-wallet",
+  "notes": "No SEPTA Key card in Apple Wallet. SEPTA accepts open-loop contactless bank cards and mobile wallets (Apple Pay Express Mode since 2024) on bus, trolley, Metro and Regional Rail, which does not count as a pkpass or provisioned transit card.",
+  "sources": [
+    {
+      "url": "https://inquirer.com/transportation/septa-apple-express-mode-payment-iphone-apple-watch-20240724.html",
+      "accessedAt": "2026-12-12",
+      "type": "press",
+      "note": "Philadelphia Inquirer (Jul 2024): SEPTA added Apple Express Mode for bank cards on bus, trolley and subway readers; Key Cards only mentioned as a card-clash risk."
+    },
+    {
+      "url": "https://www.cbsnews.com/philadelphia/news/septa-philadelphia-tap-to-pay-apple-pay-google-samsung-credit-debit-cards-contactless/",
+      "accessedAt": "2026-12-12",
+      "type": "press",
+      "note": "CBS Philadelphia (Sept 2023): SEPTA tap-to-pay with credit/debit cards via Apple Pay on buses, trolleys and subway lines; SEPTA Key remains a physical card."
+    },
+    {
+      "url": "https://www.septa.org/news/septa-expands-contactless-payment-technology-to-regional-rail/",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "SEPTA news: contactless payment technology expanded to Regional Rail (open-loop bank cards and mobile wallets)."
+    }
+  ]
+}

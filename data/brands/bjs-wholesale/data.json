@@ -1,0 +1,33 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "bjs-wholesale",
+  "brand": "BJ's Wholesale Club",
+  "category": "loyalty",
+  "region": "north-america",
+  "nativePkpass": "none",
+  "iosLiveActivity": false,
+  "watchSync": false,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "bjs-membership-card-apple-wallet",
+  "notes": "The BJ's membership card lives in the BJ's app (scan membership card, coupons, ExpressPay). Apple Wallet support at BJ's covers payment cards: BJ's co-brand credit cards joined Apple Pay in 2015 and BJ's One Mastercard tap processes membership and payment at the pump. No native Wallet membership pass is documented.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/us/app/-/id1287596508",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "BJ's App Store listing: scan your membership card in the app; no Apple Wallet mention and no Wallet badge."
+    },
+    {
+      "url": "https://www.macrumors.com/2015/12/15/apple-pay-bjs-rewards-card-66-new-issuers",
+      "accessedAt": "2026-12-12",
+      "type": "press",
+      "note": "MacRumors (2015): Apple Pay support for BJ's co-brand credit cards, i.e. a payment card in Wallet, not the membership card."
+    },
+    {
+      "url": "https://discussions.apple.com/thread/250344101",
+      "accessedAt": "2026-12-12",
+      "type": "community",
+      "note": "Apple Community (2019): user relays a BJ's rep saying Apple Wallet accepts the BJ's credit card but not the membership card."
+    }
+  ]
+}

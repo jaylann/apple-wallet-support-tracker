@@ -1,0 +1,24 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "go-city",
+  "brand": "Go City",
+  "category": "event",
+  "region": "global",
+  "nativePkpass": "none",
+  "iosLiveActivity": false,
+  "watchSync": false,
+  "knownIssues": [
+    "The confirmation email alone is not accepted at attractions."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "go-city-paris-pass-apple-wallet",
+  "notes": "Go City passes are presented in the Go City app or as the pass PDF on a phone or printed. Its FAQs don't mention Apple Wallet; no native pkpass path found.",
+  "sources": [
+    {
+      "url": "https://gocity.com/paris/en-us/faqs",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Go City Paris FAQ: enter with the pass in the Go City app, or the PDF on your phone or printed; confirmation email not accepted; no Wallet mention."
+    }
+  ]
+}

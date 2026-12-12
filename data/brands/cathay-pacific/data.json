@@ -1,0 +1,43 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "cathay-pacific",
+  "brand": "Cathay Pacific",
+  "category": "airline",
+  "region": "asia-pacific",
+  "nativePkpass": "partial",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "Mobile boarding passes are accepted only at some airports (Cathay FAQ).",
+    "Passengers with onward connections through airports other than Hong Kong cannot receive their own mobile boarding pass."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "cathay-pacific-boarding-pass-apple-wallet",
+  "notes": "Cathay Pacific lets travellers retrieve the boarding pass for Apple or Google Wallet after check-in, and its app declares Wallet support; Wallet passes date back to the 2012 Passbook launch. Rated partial because Cathay's own FAQ limits mobile boarding passes to accepting airports and excludes passengers connecting through airports other than Hong Kong. No Live Activity found.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/hk/app/cathay-pacific/id305038764?l=en",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Cathay Pacific App Store listing: get your boarding pass in the app; Wallet listed under Supports; no Live Activity in description or notes."
+    },
+    {
+      "url": "https://www.cathaypacific.com/cx/en_MV/flying-with-us/digital-experience.html",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Cathay digital experience page (seen via search snippet; site timed out on fetch): manage booking and retrieve your boarding pass for your Apple or Google wallet."
+    },
+    {
+      "url": "https://cathaypacific.com/cx/en_SA/faqs/check-in/boarding-pass/mobile-boarding-pass/who-can-use-mobile-boarding-pass.html",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Cathay FAQ (seen via search snippet): mobile boarding pass eligibility; not for onward connections via non-Hong Kong airports; only some airports accept it."
+    },
+    {
+      "url": "https://www.breakingtravelnews.com/news/article/cathay-pacific-rolls-out-passbook-boarding-pass/",
+      "accessedAt": "2026-12-12",
+      "type": "press",
+      "note": "Breaking Travel News: Cathay Pacific rolled out Passbook boarding passes via an Add to Passbook badge in the SMS/email link (historical)."
+    }
+  ]
+}

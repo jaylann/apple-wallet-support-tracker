@@ -1,0 +1,38 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "seatgeek",
+  "brand": "SeatGeek",
+  "category": "event",
+  "region": "north-america",
+  "nativePkpass": "partial",
+  "iosLiveActivity": true,
+  "watchSync": true,
+  "knownIssues": [
+    "Add to Apple Wallet only appears on eligible tickets; the venue, team or ticketing platform decides.",
+    "Wallet add can fail when the Apple ID email differs from the ticket account email.",
+    "Once added to Wallet, tickets may no longer display in the SeatGeek account; transfers need the pass removed first."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "seatgeek-ticket-apple-wallet",
+  "notes": "SeatGeek's help center documents an Add to Apple Wallet button on the ticket page for eligible tickets only. SeatGeek also ships its own event-day Live Activities on iOS 18+ (seat location, directions), which is why iosLiveActivity is true; this is an app Live Activity, not an iOS 26 enhanced Wallet ticket.",
+  "sources": [
+    {
+      "url": "https://support.seatgeek.com/hc/en-us/articles/39583745885075-How-do-I-add-and-use-tickets-in-Google-Wallet-or-Apple-Wallet",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "SeatGeek help: Add to Apple Wallet button sits beside the barcodes for eligible tickets; not every ticket can be added (venue/platform decides)."
+    },
+    {
+      "url": "https://support.seatgeek.com/hc/en-us/articles/49668461643795",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "SeatGeek help: SeatGeek Live Activities give event-day ticket and venue info on the iPhone Lock Screen; requires iOS 18 or later."
+    },
+    {
+      "url": "https://apps.apple.com/us/app/seatgeek-tickets-to-events/id582790430",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "SeatGeek App Store listing shows the Wallet support badge."
+    }
+  ]
+}

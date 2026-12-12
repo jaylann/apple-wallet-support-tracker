@@ -1,0 +1,21 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "yelmo-cines",
+  "brand": "Yelmo Cines",
+  "category": "cinema",
+  "region": "europe",
+  "nativePkpass": "none",
+  "iosLiveActivity": false,
+  "watchSync": false,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "cinesa-yelmo-kinepolis-ticket-apple-wallet",
+  "notes": "The Cine Yelmo app listing shows a Wallet badge, but its description and release notes never mention adding tickets to Wallet, and no official Yelmo page documents a Wallet pass. Treated as none until verified on a real ticket.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/app/id1498225311",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Cine Yelmo App Store listing (v4.4.1, Feb 2025): Wallet badge under Supports; no Wallet mention in description or release notes."
+    }
+  ]
+}

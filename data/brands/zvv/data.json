@@ -1,0 +1,21 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "zvv",
+  "brand": "ZVV (Zurich)",
+  "category": "transit",
+  "region": "dach",
+  "nativePkpass": "none",
+  "iosLiveActivity": false,
+  "watchSync": false,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "zvv-ticket-apple-wallet",
+  "notes": "ZVV app tickets and SwissPass Mobile are shown inside the ZVV app at inspection; Apple Pay is only a payment method. No Apple Wallet export is documented, consistent with the swisspass row (none).",
+  "sources": [
+    {
+      "url": "https://www.zvv.ch/en/travelcards-and-tickets/sales-and-support/zvv-app.html",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "ZVV app page: show the ZVV app/SwissPass Mobile to inspectors; Apple Pay and Google Pay are payment options; no Apple Wallet ticket mentioned."
+    }
+  ]
+}

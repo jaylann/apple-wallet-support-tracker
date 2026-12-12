@@ -1,0 +1,21 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "asda-rewards",
+  "brand": "Asda Rewards",
+  "category": "loyalty",
+  "region": "uk-ireland",
+  "nativePkpass": "full",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "asda-rewards-card-apple-wallet",
+  "notes": "The Asda Rewards app saves the Rewards card to Apple Wallet as a barcode pass. Cashpot, Missions, coupons and vouchers stay in the app; the Wallet pass only presents the card for scanning.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/gb/app/asda-rewards/id1578902078",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Asda Rewards App Store (GB) listing: 'Scan quickly at checkout straight from the app, or save your card to your Apple Wallet.'"
+    }
+  ]
+}

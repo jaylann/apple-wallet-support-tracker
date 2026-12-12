@@ -1,0 +1,31 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "qantas",
+  "brand": "Qantas",
+  "category": "airline",
+  "region": "asia-pacific",
+  "nativePkpass": "partial",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "Check-in and in-app boarding passes are not available for all flights and all airports (Qantas App Store listing).",
+    "iOS 26 enhanced Wallet boarding pass with Live Flight Tracking announced in June 2025 but not confirmed live as of May 2026."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "qantas-virgin-australia-boarding-pass-apple-wallet",
+  "notes": "The Qantas app lets travellers keep the digital boarding pass in the app or add it to Apple Wallet, and on iOS 26 can add it to Wallet automatically (v4.37.0). Qantas itself states in-app boarding passes are not available for all flights and airports, hence partial. Qantas was named for Apple's iOS 26 enhanced pass, but neither the app nor press confirmed a shipped Live Activity as of Dec 2026.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/au/app/qantas-airways/id640437525",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Qantas App Store listing: keep the boarding pass in the app or add to Apple Wallet; iOS 26 auto-add to Wallet (v4.37.0); not all flights/airports; no Live Activity named."
+    },
+    {
+      "url": "https://bgr.com/2158115/us-airlines-that-support-boarding-passes-revamped-apple-wallet/",
+      "accessedAt": "2026-12-12",
+      "type": "press",
+      "note": "BGR (May 2, 2026): Qantas listed as expected to follow, not yet live, for Apple Wallet's revamped iOS 26 boarding passes."
+    }
+  ]
+}

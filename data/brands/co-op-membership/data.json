@@ -1,0 +1,24 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "co-op-membership",
+  "brand": "Co-op Membership (UK)",
+  "category": "loyalty",
+  "region": "uk-ireland",
+  "nativePkpass": "full",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "Weekly member offers are chosen in the Co-op app or website; the Wallet pass only presents the membership card.",
+    "App versions 1.59.0/1.59.1 (2025) fixed a bug where the in-app Wallet screen appeared zoomed in for some users."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "coop-membership-card-apple-wallet",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/gb/app/id1473611046",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Co-op Membership App Store (GB) listing by Co-operative Group Limited: 'Add your Membership card to Apple wallet for easy offline access.'"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "turkish-airlines",
+  "brand": "Turkish Airlines",
+  "category": "airline",
+  "region": "europe",
+  "nativePkpass": "full",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "App Store review: the app sometimes won't let users download the mobile boarding pass."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "turkish-airlines-boarding-pass-apple-wallet",
+  "notes": "Turkish Airlines suggests saving the mobile boarding pass to Apple Wallet; the app lists Wallet support. No Live Activity found in the app listing or release notes, and Turkish is not in Apple's iOS 26 enhanced boarding pass list.",
+  "sources": [
+    {
+      "url": "https://www.turkishairlines.com/en-int/flights/mobile-boarding-pass/",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Turkish Airlines mobile boarding pass page: save the pass to a digital wallet such as Apple Wallet; works on Apple Watch."
+    },
+    {
+      "url": "https://apps.apple.com/us/app/id1283414961",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Turkish Airlines App Store listing (v1.52.1.22): Wallet supported; no Live Activity in description or release notes."
+    }
+  ]
+}

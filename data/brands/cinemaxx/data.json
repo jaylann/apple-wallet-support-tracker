@@ -1,0 +1,30 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "cinemaxx",
+  "brand": "CinemaxX",
+  "category": "cinema",
+  "region": "dach",
+  "nativePkpass": "partial",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "Add to Apple Wallet link in the emailed ticket can fail to do anything; users fall back to the app QR code or a printout"
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "cinemaxx-cinestar-uci-apple-wallet",
+  "notes": "The CinemaxX app (App Store id535112578) lists Wallet under supported features and its 2018 release notes added saving reserved and purchased tickets to Wallet. CinemaxX does not document the flow on its own site, and user reports show the email Wallet link failing, so the path is real but unreliable.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/de/app/cinemaxx/id535112578",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "CinemaxX App Store listing: Wallet badge under supported features; version 3.4.3 (27.03.2018) notes 'Reservierte & gekaufte Tickets der Wallet hinzufügen'."
+    },
+    {
+      "url": "https://www.macuser.de/threads/kinoticket-zu-wallet.882173/",
+      "accessedAt": "2026-12-12",
+      "type": "community",
+      "note": "MacUser.de thread (July 2021): the 'Hinzufügen zu Apple Wallet' link in an emailed CinemaxX ticket did nothing; tickets were shown from the CinemaxX app instead."
+    }
+  ]
+}

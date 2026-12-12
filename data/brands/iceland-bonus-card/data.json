@@ -1,0 +1,21 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "iceland-bonus-card",
+  "brand": "Iceland Bonus Card",
+  "category": "loyalty",
+  "region": "uk-ireland",
+  "nativePkpass": "full",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "iceland-bonus-card-apple-wallet",
+  "notes": "Iceland Foods' Bonus Card app added Apple Wallet and Google Wallet support in version 1.9 ('Ability to add Bonus Club to Apple Wallet'). Balance, top-ups and savings stay in the app.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/gb/app/id1545925055",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Iceland Bonus Card App Store (GB) by Iceland Foods Ltd: version 1.9 notes 'Ability to add Bonus Club to Apple Wallet and Google Wallet'."
+    }
+  ]
+}

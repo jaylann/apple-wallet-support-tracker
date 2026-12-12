@@ -1,0 +1,27 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "rewe-bonus",
+  "brand": "REWE Bonus",
+  "category": "loyalty",
+  "region": "dach",
+  "nativePkpass": "none",
+  "iosLiveActivity": false,
+  "watchSync": false,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "rewe-bonus-edeka-aldi-apple-wallet",
+  "notes": "REWE left PAYBACK at the end of 2024 and runs its own REWE Bonus programme inside the REWE app; members scan the app at the till. The App Store listing shows no Wallet support and no Apple Wallet export is documented.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/de/app/id714121079",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "REWE App Store listing (DE): REWE Bonus is the rewards programme in the app; scan the REWE app at the till; no Wallet badge."
+    },
+    {
+      "url": "https://www.iphone-ticker.de/payback-edeka-statt-rewe-und-neue-bezahlfunktionen-246527/",
+      "accessedAt": "2026-12-12",
+      "type": "press",
+      "note": "iphone-ticker (Dec 2024): from 1 January 2025 EDEKA takes REWE's place at PAYBACK."
+    }
+  ]
+}

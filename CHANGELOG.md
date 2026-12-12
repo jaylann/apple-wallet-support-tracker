@@ -4,6 +4,10 @@ All notable changes to this dataset are documented here. The format is based on 
 
 ## [Unreleased]
 
+### Added
+
+- 163 new brands (dataset now 242), one row per company covered by a NeatPass Learn article, each verified with at least one non-NeatPass source: 49 airlines (e.g. Air France, KLM, Iberia, Air Canada, Southwest, Qantas, Singapore Airlines), 51 loyalty programmes (e.g. Tesco Clubcard, Miles & More, Migros Cumulus, Target Circle, PC Optimum), 26 transit and cruise operators (e.g. Clipper, SmarTrip, LA Metro TAP, Renfe, Trainline, Royal Caribbean), 14 event sellers and attractions (e.g. SeatGeek, AXS, Europa-Park, Sagrada Família), 9 cinemas, 8 sports clubs and gyms, and 6 credentials (BMW, Mercedes-Benz, Hyundai and Kia digital car keys; DAV and ÖAV membership cards). AirAsia, Edelweiss and Helvetic Airways were left out because no source confirmed or ruled out a Wallet pass.
+
 ### Changed
 
 - Monthly sweep 2026-12: verified all 79 brands; refreshed citations for all 79 brands (lastChecked bumped to 2026-12-01); no fact changes — all statuses confirmed unchanged.

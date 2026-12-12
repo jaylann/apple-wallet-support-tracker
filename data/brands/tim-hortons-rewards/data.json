@@ -1,0 +1,30 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "tim-hortons-rewards",
+  "brand": "Tim Hortons Rewards",
+  "category": "loyalty",
+  "region": "north-america",
+  "nativePkpass": "none",
+  "iosLiveActivity": false,
+  "watchSync": false,
+  "knownIssues": [
+    "The in-app Tims Rewards QR code is scanned from the app's 'Scan' tab; screenshots are not an official alternative."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "tim-hortons-rewards-card-apple-wallet",
+  "notes": "Tim Hortons Canada's help centre (Jan 2025) says Tims Rewards cannot currently be added to Apple Wallet or Google Wallet. A 2019 app update had briefly offered 'Add to Apple Wallet', but that path is no longer supported.",
+  "sources": [
+    {
+      "url": "https://help.timhortons.ca/hc/en-ca/articles/33046244484123-Can-I-add-my-Tims-Rewards-card-to-my-digital-wallet-on-my-phone",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Tim Hortons help (seen in search results, Jan 2025): Tims Rewards card cannot be added to Apple Wallet or Google Wallet at this time."
+    },
+    {
+      "url": "https://www.iphoneincanada.ca/app-store/tim-hortons-ios-tim-rewards-apple-wallet/",
+      "accessedAt": "2026-12-12",
+      "type": "press",
+      "note": "iPhoneinCanada (c. 2019): Tim Hortons app update once added Tims Rewards to Apple Wallet; superseded by the current help-centre answer."
+    }
+  ]
+}

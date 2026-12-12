@@ -1,0 +1,27 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "kaufland-card",
+  "brand": "Kaufland Card",
+  "category": "loyalty",
+  "region": "dach",
+  "nativePkpass": "none",
+  "iosLiveActivity": false,
+  "watchSync": false,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "kaufland-card-apple-wallet",
+  "notes": "Kaufland Card became Kaufland Card XTRA on 12 February 2026 and is digital-first: new physical cards are no longer issued and the card is scanned from the Kaufland app at checkout. The German App Store listing shows no Wallet support and no official Wallet export is documented.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/de/app/id1087780386",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Kaufland App Store listing (DE): scan Kaufland Card XTRA at the till; no Wallet badge or Wallet mention."
+    },
+    {
+      "url": "https://www.iphone-ticker.de/kaufland-xtra-neues-vorteilsprogramm-setzt-voll-auf-die-app-271990/",
+      "accessedAt": "2026-12-12",
+      "type": "press",
+      "note": "iphone-ticker (Jan 2026): Kaufland XTRA needs a smartphone and app account; no new physical cards."
+    }
+  ]
+}

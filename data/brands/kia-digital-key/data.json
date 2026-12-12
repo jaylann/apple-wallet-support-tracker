@@ -1,0 +1,33 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "kia-digital-key",
+  "brand": "Kia Digital Key",
+  "category": "credentials",
+  "region": "global",
+  "nativePkpass": "partial",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "autoschluessel-bmw-mercedes-hyundai-kia-apple-wallet",
+  "notes": "Wallet car key via Kia Digital Key 2 (Apple Car Keys), not a .pkpass. Kia lists Apple Wallet support for specific models per market (e.g. EV9, EV6 PE, Sorento in India); US lists include 2023+ Telluride/Niro/Seltos and 2024-2025+ EV6, EV9, Sorento, Carnival, K5. Model- and market-limited; check the Kia app for the specific car.",
+  "sources": [
+    {
+      "url": "https://kia.com/in/Kia-connect/kia-digital-key.html",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Kia India: Kia Digital Key 2.0 'Available for Apple Wallet, Samsung Wallet, and Google Wallet' on EV9, EV6 PE and Sorento."
+    },
+    {
+      "url": "https://www.macrumors.com/2025/07/06/iphone-car-key-vehicles-list/",
+      "accessedAt": "2026-12-12",
+      "type": "press",
+      "note": "MacRumors vehicle list: Kia 2023+ Telluride/Niro/Seltos, 2024+ EV3/EV6/EV9/Sorento, 2025+ Carnival and K5 support iPhone car keys."
+    },
+    {
+      "url": "https://support.apple.com/en-us/118271",
+      "accessedAt": "2026-12-12",
+      "type": "support",
+      "note": "Apple Support: car keys in Wallet on iPhone and Apple Watch (Series 5+); the automaker confirms which cars are compatible."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "aer-lingus",
+  "brand": "Aer Lingus",
+  "category": "airline",
+  "region": "uk-ireland",
+  "nativePkpass": "full",
+  "iosLiveActivity": false,
+  "watchSync": true,
+  "knownIssues": [
+    "Aer Lingus does not accept mobile boarding passes at a few airports (its check-in pages name e.g. Faro and Donegal); a printed pass is needed there."
+  ],
+  "lastChecked": "2026-12-12",
+  "articleSlug": "aer-lingus-virgin-atlantic-boarding-pass-apple-wallet",
+  "notes": "Boarding pass is added to Apple Wallet from the Aer Lingus app after check-in. Not part of Apple's iOS 26 enhanced boarding pass rollout; the app sends live flight updates as push notifications, not a Live Activity.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/ie/app/aer-lingus/id965854546",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Aer Lingus App Store listing (v26.7.0): check in and store the boarding pass in the app or in Apple Wallet; pass available offline."
+    },
+    {
+      "url": "https://www.heise.de/en/news/Apple-Wallet-These-Airlines-Are-Joining-Apple-s-Improved-Boarding-Passes-10779757.html",
+      "accessedAt": "2026-12-12",
+      "type": "press",
+      "note": "heise (Oct 2025): Apple's first-round iOS 26 enhanced boarding pass airlines; Aer Lingus is not among them."
+    }
+  ]
+}

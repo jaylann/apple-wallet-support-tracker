@@ -1,0 +1,27 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "cinestar",
+  "brand": "Cinestar",
+  "category": "cinema",
+  "region": "dach",
+  "nativePkpass": "none",
+  "iosLiveActivity": false,
+  "watchSync": false,
+  "lastChecked": "2026-12-12",
+  "articleSlug": "cinemaxx-cinestar-uci-apple-wallet",
+  "notes": "CineStar's App Store description says you buy on mobile, get a QR code and have it scanned at the entrance; neither the description nor the release notes mention Wallet, and the cinema FAQ only covers PDF tickets shown on a phone. The listing does carry a Wallet badge, so some PassKit use may exist (possibly the CineStar Card); re-check on a real ticket before upgrading.",
+  "sources": [
+    {
+      "url": "https://apps.apple.com/de/app/cinestar/id852408473",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "CineStar App Store listing: tickets are a QR code in the app scanned at the entrance; no Wallet mention in description or release notes (Wallet badge shown)."
+    },
+    {
+      "url": "https://www.cinestar.de/kino-augsburg/faq",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "CineStar cinema FAQ: tickets download as PDF during checkout and are shown on a phone or tablet with ID; no Wallet mention."
+    }
+  ]
+}
