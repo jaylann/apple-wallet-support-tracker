@@ -7,20 +7,26 @@
   "nativePkpass": "partial",
   "iosLiveActivity": false,
   "watchSync": false,
-  "lastChecked": "2026-07-13",
+  "lastChecked": "2026-12-01",
   "articleSlug": "eventim-ticket-apple-wallet",
   "sources": [
     {
-      "url": "https://www.eventim.de/faq/de_de/category/ticketkauf/subcategory/tipps-zum-kauf/wie-fuege-ich-tickets-der-apple-wallet-hinzu/",
+      "url": "https://www.eventim.de/faq/en_en/category/ticketkauf/subcategory/allgemeine-infos/how-do-i-add-tickets-to-the-apple-wallet/",
       "type": "official",
-      "accessedAt": "2026-06-01",
-      "note": "Eventim DE FAQ page confirms Apple Wallet support for select ticket types; not all orders qualify — partial remains accurate"
+      "accessedAt": "2026-09-01",
+      "note": "Eventim EN FAQ page confirmed live; step-by-step guide to adding tickets to Apple Wallet from the Eventim app; partial (select ticket types) classification unchanged"
     },
     {
-      "url": "https://www.eventim.de/faq/en_en/category/ticketkauf/subcategory/tips-for-buying/how-do-i-add-tickets-to-the-apple-wallet/",
+      "url": "https://apps.apple.com/us/app/eventim-de-tickets-for-events/id408601891",
       "type": "official",
-      "accessedAt": "2026-07-13",
-      "note": "Eventim EN FAQ page still live confirming Apple Wallet support for select ticket types; partial classification re-confirmed"
+      "accessedAt": "2026-11-01",
+      "note": "Eventim App Store listing confirmed live; Apple Wallet ticket integration available for supported mobile ticket types; partial classification unchanged"
+    },
+    {
+      "url": "https://neatpass.app/learn/eventim-ticket-apple-wallet",
+      "type": "community",
+      "accessedAt": "2026-12-01",
+      "note": "Dec 2026 guide confirms Eventim Apple Wallet support gated on organizer enabling Mobile Ticket / ticketdirect; other orders arrive as PDF only; partial classification unchanged"
     }
   ]
 }

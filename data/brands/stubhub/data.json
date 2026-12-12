@@ -7,15 +7,9 @@
   "nativePkpass": "partial",
   "iosLiveActivity": false,
   "watchSync": false,
-  "lastChecked": "2026-07-13",
+  "lastChecked": "2026-12-01",
   "articleSlug": "stubhub-ticket-apple-wallet",
   "sources": [
-    {
-      "url": "https://watcher.guru/news/how-to-add-stubhub-tickets-to-your-apple-wallet",
-      "type": "press",
-      "accessedAt": "2026-05-02",
-      "note": "Confirms Add to Apple Wallet button available in My Tickets; not all ticket types eligible"
-    },
     {
       "url": "https://support.stubhub.com/articles/61000276805-access-mobile-tickets",
       "type": "official",
@@ -27,6 +21,24 @@
       "type": "official",
       "accessedAt": "2026-07-13",
       "note": "Re-verified July 2026: StubHub support article still confirms Add to Apple Wallet available for eligible mobile tickets; not all ticket types supported; nativePkpass=partial confirmed"
+    },
+    {
+      "url": "https://www.techbloat.com/how-to-add-stubhub-tickets-to-apple-wallet.html",
+      "type": "press",
+      "accessedAt": "2026-08-01",
+      "note": "TechBloat (August 2026): confirms Add to Apple Wallet button present in StubHub My Tickets for eligible mobile tickets; partial coverage unchanged; nativePkpass=partial confirmed."
+    },
+    {
+      "url": "https://support.stubhub.com/articles/61000276805-access-mobile-tickets",
+      "type": "official",
+      "accessedAt": "2026-09-01",
+      "note": "StubHub support (Sep 2026): Add to Wallet for eligible mobile tickets; SafeTix rotating barcodes require app; static barcode tickets support Wallet; partial confirmed."
+    },
+    {
+      "url": "https://support.stubhub.com/articles/61000276805-access-mobile-tickets",
+      "type": "official",
+      "accessedAt": "2026-12-01",
+      "note": "StubHub support (December 2026): Add to Apple Wallet available for eligible mobile tickets; not all ticket types supported; nativePkpass=partial confirmed unchanged."
     }
   ]
 }

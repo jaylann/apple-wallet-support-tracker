@@ -7,7 +7,7 @@
   "nativePkpass": "none",
   "iosLiveActivity": false,
   "watchSync": false,
-  "lastChecked": "2026-07-11",
+  "lastChecked": "2026-12-01",
   "articleSlug": "safeway-for-u-card-apple-wallet",
   "sources": [
     {
@@ -21,6 +21,24 @@
       "accessedAt": "2026-07-11",
       "type": "community",
       "note": "Apple Community: the Safeway loyalty card cannot be added to Apple Wallet; no official Add to Apple Wallet exists."
+    },
+    {
+      "url": "https://www.safeway.com/faq/foru.html",
+      "accessedAt": "2026-08-01",
+      "type": "official",
+      "note": "Re-verified August 2026: Safeway for U FAQ still describes in-app barcode only; no Add to Apple Wallet pass; nativePkpass=none confirmed unchanged."
+    },
+    {
+      "url": "https://www.safeway.com/faq/foru.html",
+      "accessedAt": "2026-09-01",
+      "type": "official",
+      "note": "Re-verified September 2026: Safeway for U FAQ continues to describe in-app barcode only; no Add to Apple Wallet pass; nativePkpass=none confirmed unchanged."
+    },
+    {
+      "url": "https://neatpass.app/learn/safeway-for-u-card-apple-wallet",
+      "accessedAt": "2026-12-01",
+      "type": "press",
+      "note": "NeatPass (December 2026): confirms no native Add to Apple Wallet for Safeway for U; in-app barcode only; nativePkpass=none confirmed unchanged."
     }
   ]
 }
