@@ -4,17 +4,22 @@
   "brand": "Virgin Atlantic",
   "category": "airline",
   "region": "uk-ireland",
-  "nativePkpass": "partial",
+  "nativePkpass": "full",
   "iosLiveActivity": false,
   "watchSync": true,
   "knownIssues": [
-    "Old Virgin Atlantic app (with documented Add to Apple Wallet) was replaced by a new app in March 2026; the new app's official copy no longer mentions Apple Wallet.",
-    "Older app reviews reported Add to Apple Wallet failing with an error."
+    "Users of the withdrawn old app must install the new Virgin Atlantic app to add boarding passes to Wallet."
   ],
   "lastChecked": "2026-12-12",
   "articleSlug": "aer-lingus-virgin-atlantic-boarding-pass-apple-wallet",
-  "notes": "Rated partial on thin evidence: the new app (launched 2 Mar 2026) keeps the boarding pass in the app, and its store screenshots reportedly show an Add to Apple Wallet option, but no official Virgin Atlantic page confirms Wallet support today. Re-check with a real booking.",
+  "notes": "The Virgin Atlantic app relaunched on 2 Mar 2026 (id6755313143); its boarding pass screen shows Add to Apple Wallet. The old app (id347564786) is withdrawn. Journey updates come as push notifications, not a Live Activity.",
   "sources": [
+    {
+      "url": "https://apps.apple.com/gb/app/virgin-atlantic/id6755313143",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Virgin Atlantic listing: screenshot 'Boarding pass, ready' shows the Add to Apple Wallet badge under the QR code."
+    },
     {
       "url": "https://www.virginatlantic.com/experience/the-new-virgin-atlantic-app",
       "accessedAt": "2026-12-12",

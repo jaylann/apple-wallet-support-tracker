@@ -9,8 +9,20 @@
   "watchSync": false,
   "lastChecked": "2026-12-12",
   "articleSlug": "mcfit-mitgliedskarte-apple-wallet",
-  "notes": "The McFIT Mitglieder App (RSG Group) handles membership management; its App Store listing shows no Wallet support and no digital card. A September 2026 guide says check-in uses the physical membership card picked up at the studio, separate from the app login.",
+  "notes": "No Wallet pass and no digital card in the McFIT App: regular McFit studios check members in with the physical membership card, which also locks the locker. Only KLUB McFIT (Berlin) uses an in-app card and emailed day-ticket QR codes.",
   "sources": [
+    {
+      "url": "https://hilfe.mcfit.com/hc/de/articles/29766635439249",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "McFit help: \"Falls du in unseren regulären McFIT Studios trainieren möchtest, benötigst du eine physische Karte.\""
+    },
+    {
+      "url": "https://hilfe.mcfit.com/hc/de/articles/4745231829137",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "McFit help: the membership card checks you in, locks the locker and holds Verzehrguthaben."
+    },
     {
       "url": "https://apps.apple.com/de/app/mcfit-app/id6479526965",
       "accessedAt": "2026-12-12",

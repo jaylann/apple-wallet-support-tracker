@@ -22,24 +22,6 @@
       "type": "press",
       "accessedAt": "2026-08-01",
       "note": "Fishing Licence USA: no universal pkpass standard; issuing authority must generate the pass; state portals issue PDFs only"
-    },
-    {
-      "url": "https://neatpass.app/learn/fishing-license-apple-wallet",
-      "type": "press",
-      "accessedAt": "2026-09-01",
-      "note": "NeatPass 2026 guide: no state officially supports Wallet passes for fishing licenses; third-party workarounds only"
-    },
-    {
-      "url": "https://neatpass.app/learn/hunting-license-apple-wallet",
-      "type": "press",
-      "accessedAt": "2026-11-01",
-      "note": "NeatPass Nov 2026: no state officially issues native pkpass for hunting/fishing licenses; state-specific apps (LA Wallet, MyWDFW) exist but no cross-state standard"
-    },
-    {
-      "url": "https://neatpass.app/learn/fishing-license-apple-wallet",
-      "type": "press",
-      "accessedAt": "2026-12-01",
-      "note": "NeatPass Dec 2026: no universal native pkpass standard for hunting/fishing licenses; state portals continue to issue PDFs only; state-specific apps remain isolated solutions"
     }
   ]
 }

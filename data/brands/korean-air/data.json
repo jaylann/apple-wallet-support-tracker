@@ -4,13 +4,28 @@
   "brand": "Korean Air",
   "category": "airline",
   "region": "asia-pacific",
-  "nativePkpass": "partial",
-  "iosLiveActivity": false,
+  "nativePkpass": "full",
+  "iosLiveActivity": true,
   "watchSync": true,
+  "knownIssues": [
+    "No electronic boarding pass is issued if the SKYPASS number is missing from the booking or a paper pass was printed at the counter."
+  ],
   "lastChecked": "2026-12-12",
   "articleSlug": "korean-air-boarding-pass-apple-wallet",
-  "notes": "The Korean Air My app declares Wallet support, and Korean Air replied to an App Store review (Jan 2022) that adding boarding passes to Apple Wallet is already supported. No current Korean Air help page documenting the Wallet button was found, and mobile passes depend on airport support, so rated partial. No Live Activity found; the app uses push notifications for flight info.",
+  "notes": "The Korean Air My app adds the online boarding pass to Apple Wallet ('Apple 지갑에 추가'), and saved passes get Apple's iOS 26 live status on the Lock Screen and Dynamic Island. Online boarding passes are limited to airports on Korean Air's online check-in list.",
   "sources": [
+    {
+      "url": "https://www.koreanair.com/contents/whatsnew/applepay",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Korean Air: iOS 26 boarding passes in Apple Wallet via 'Apple 지갑에 추가' in Korean Air My, linked to iOS 26 live status."
+    },
+    {
+      "url": "https://apps.apple.com/ca/app/korean-air-my/id1512918989",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Developer reply (Jan 2024): no e-pass when the SKYPASS number was not in the booking and a paper pass was issued."
+    },
     {
       "url": "https://apps.apple.com/hk/app/korean-air-my/id1512918989?l=en",
       "accessedAt": "2026-12-12",

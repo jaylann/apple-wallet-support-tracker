@@ -32,3 +32,4 @@ _none recorded_
 ## History
 
 - **2026-12-12** (new-brand, claude) — New brand from NeatPass Learn coverage. Mein Schiff documents no Wallet path for the Schiffspass beyond an App Store Wallet badge, so the row is none pending a real-ticket check.
+- **2026-12-12** (correction, claude) — Corrected nativePkpass none → full: TUI Cruises' own release notes (8.0.7, 8.1.0) announce adding the digital Schiffspass to Apple Wallet; the earlier rating rested on the current version history, which no longer shows those notes. Source: [TUI Cruises release notes 8.0.7 (Jun 2025): "Der d…](https://web.archive.org/web/20250622154324/https://apps.apple.com/de/app/mein-schiff-kreuzfahrten/id354691241).

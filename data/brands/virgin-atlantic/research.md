@@ -37,3 +37,4 @@
 ## History
 
 - **2026-12-12** (new-brand, claude) — New brand from NeatPass Learn coverage. Old Wallet-capable app was replaced in March 2026; Wallet support in the new app is not officially documented, so rated partial.
+- **2026-12-12** (correction, claude) — Upgraded nativePkpass partial → full: Virgin's own App Store screenshots for the new app show Add to Apple Wallet; recent reviews confirm passes go to Wallet. Source: [Virgin Atlantic listing: screenshot 'Boarding pass…](https://apps.apple.com/gb/app/virgin-atlantic/id6755313143).

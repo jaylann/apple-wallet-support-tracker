@@ -54,6 +54,8 @@ When citing a source for a row's facts, prefer (in order):
 3. **Major outlet** — TechCrunch, MacRumors, 9to5Mac, The Verge, Reuters.
 4. **Community** — forum threads, Reddit, social posts. Only as supporting evidence, never as the sole citation.
 
+Never cite neatpass.app: NeatPass consumes this dataset, so its pages would let an article claim confirm itself. `npm run validate` fails on any neatpass.app source. An App Store "Wallet" capability badge alone does not prove a native pass.
+
 ## Required labels on PRs
 
 CI blocks merges that don't carry exactly one `type:*` label and at least one `area:*` label. The labeler workflow auto-applies `area:*` from changed paths. Add `type:*` yourself.

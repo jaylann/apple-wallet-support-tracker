@@ -7,26 +7,30 @@
   "nativePkpass": "full",
   "iosLiveActivity": true,
   "watchSync": true,
-  "lastChecked": "2026-12-01",
+  "knownIssues": [
+    "Apple's iOS 26 refreshed Wallet boarding pass: Delta added it in Nov 2025 and removed it again; no return reported as of Dec 2026."
+  ],
+  "lastChecked": "2026-12-12",
   "articleSlug": "delta-boarding-pass-live-activity-not-working",
+  "notes": "Fly Delta adds boarding passes to Apple Wallet and has its own Live Activity with flight updates on the Lock Screen and Dynamic Island (since Fly Delta 7.0, May 2025). That is separate from Apple's iOS 26 refreshed Wallet pass, which Delta switched off after a short rollout.",
   "sources": [
     {
-      "url": "https://neatpass.app/learn/ios-26-boarding-pass-live-activity-airlines",
-      "accessedAt": "2026-09-01",
-      "type": "press",
-      "note": "Re-verified Sep 2026: NeatPass iOS 26 boarding pass airline tracker confirms Delta support is present but can still fail to appear; consistent with prior revert note."
+      "url": "https://news.delta.com/fly-smarter-summer-fly-delta-app-version-70",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Delta newsroom: from May 14 (Fly Delta 7.0), real-time flight updates on the lock screen and Dynamic Island via Live Activities."
     },
     {
-      "url": "https://thepointsparty.com/articles/delta-ios-26-boarding-passes-apple-wallet",
-      "accessedAt": "2026-11-01",
+      "url": "https://www.macrumors.com/2026/04/13/american-airlines-ios-26-boarding-passes/",
+      "accessedAt": "2026-12-12",
       "type": "press",
-      "note": "Nov 2026 sweep: Delta iOS 26 Live Activity confirmed re-launched and working (server-side rollout); initial Nov 2025 revert resolved; knownIssues entry removed."
+      "note": "MacRumors (13 Apr 2026): \"Delta briefly added support, but removed it shortly after\" for iOS 26 enhanced boarding passes."
     },
     {
-      "url": "https://neatpass.app/learn/delta-boarding-pass-live-activity-not-working",
-      "accessedAt": "2026-12-01",
+      "url": "https://www.macrumors.com/2025/11/04/delta-now-offers-ios-26-upgraded-boarding-passes/",
+      "accessedAt": "2026-12-12",
       "type": "press",
-      "note": "Dec 2026 sweep: NeatPass Delta troubleshooting guide confirms nativePkpass:full, iosLiveActivity:true, and watchSync:true all current; no new regressions reported."
+      "note": "MacRumors (4 Nov 2025): Delta began offering iOS 26 upgraded boarding passes in Apple Wallet."
     }
   ]
 }
