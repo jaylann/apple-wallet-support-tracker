@@ -7,7 +7,7 @@
   "nativePkpass": "none",
   "iosLiveActivity": false,
   "watchSync": false,
-  "lastChecked": "2026-11-01",
+  "lastChecked": "2026-12-01",
   "articleSlug": "seattle-orca-card-apple-wallet",
   "sources": [
     {
@@ -36,9 +36,9 @@
     },
     {
       "url": "https://neatpass.app/learn/seattle-orca-card-apple-wallet",
-      "accessedAt": "2026-11-01",
+      "accessedAt": "2026-12-01",
       "type": "press",
-      "note": "NeatPass (November 2026): ORCA card still unavailable in Apple Wallet; Google Wallet only for digital ORCA card; open-loop Apple Pay accepted at ORCA readers; nativePkpass=none confirmed unchanged."
+      "note": "NeatPass (December 2026): ORCA card still unavailable in Apple Wallet; Google Wallet only for digital ORCA card; open-loop Apple Pay accepted at ORCA readers; nativePkpass=none confirmed unchanged."
     }
   ]
 }

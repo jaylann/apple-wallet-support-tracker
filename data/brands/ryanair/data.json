@@ -10,7 +10,7 @@
   "knownIssues": [
     "Wallet button often hidden behind in-app boarding pass viewer"
   ],
-  "lastChecked": "2026-11-01",
+  "lastChecked": "2026-12-01",
   "articleSlug": "ryanair-boarding-pass-apple-wallet",
   "sources": [
     {
@@ -30,6 +30,12 @@
       "accessedAt": "2026-11-01",
       "type": "official",
       "note": "Nov 2026 re-check: Ryanair mobile boarding pass help still live; Apple Wallet export confirmed; Ryanair not among iOS 26 Live Activity boarding pass adopters; partial status unchanged"
+    },
+    {
+      "url": "https://hauptstadtkoffer.de/en/news/post/ryanair-app-2026-digital-boarding-pass-mandatory-%E2%80%93-what-you-need-to-know-now",
+      "accessedAt": "2026-12-01",
+      "type": "press",
+      "note": "Dec 2026 re-check: Ryanair went 100% digital in Nov 2025; Apple Wallet boarding pass export confirmed from myRyanair app; Ryanair not among iOS 26 Live Activity airlines; partial status unchanged"
     }
   ]
 }

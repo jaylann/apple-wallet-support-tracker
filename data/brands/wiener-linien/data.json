@@ -7,7 +7,7 @@
   "nativePkpass": "none",
   "iosLiveActivity": false,
   "watchSync": false,
-  "lastChecked": "2026-11-01",
+  "lastChecked": "2026-12-01",
   "articleSlug": "wiener-linien-ticket-apple-wallet",
   "sources": [
     {
@@ -33,6 +33,12 @@
       "accessedAt": "2026-11-01",
       "type": "press",
       "note": "Futurezone Oct 2026: Wiener Linien confirms they want to offer Wallet integration in the future but no timeline set; nativePkpass still none."
+    },
+    {
+      "url": "https://www.wienerlinien.at/tapandride",
+      "accessedAt": "2026-12-01",
+      "type": "official",
+      "note": "Wiener Linien Tap+Ride page re-verified Dec 2026: open-loop contactless payment pilot; WienMobil tickets remain in-app; no native Apple Wallet pass."
     }
   ]
 }

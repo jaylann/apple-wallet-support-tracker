@@ -7,15 +7,10 @@
   "nativePkpass": "partial",
   "iosLiveActivity": false,
   "watchSync": true,
-  "lastChecked": "2026-11-01",
+  "lastChecked": "2026-12-01",
   "articleSlug": "deutsche-bahn-apple-wallet",
   "notes": "DB Navigator can export some tickets to Wallet, but Deutschlandticket and many regional fares stay locked in the app.",
   "sources": [
-    {
-      "url": "https://communities.apple.com/de/thread/254856514",
-      "accessedAt": "2026-05-02",
-      "type": "community"
-    },
     {
       "url": "https://de.neatpass.app/learn/deutsche-bahn-apple-wallet",
       "accessedAt": "2026-08-01",
@@ -32,6 +27,12 @@
       "accessedAt": "2026-11-01",
       "type": "press",
       "note": "Nov 2026 sweep: DB Navigator Wallet export confirmed for domestic Flex/Sparpreis/Super Sparpreis long-distance tickets; Deutschlandticket and BahnCard still excluded; nativePkpass:partial unchanged."
+    },
+    {
+      "url": "https://neatpass.app/learn/deutsche-bahn-apple-wallet",
+      "accessedAt": "2026-12-01",
+      "type": "press",
+      "note": "Dec 2026 sweep: DB Navigator Wallet export active for domestic ICE/IC tickets via three-dot menu; Deutschlandticket and BahnCard excluded; nativePkpass:partial unchanged."
     }
   ]
 }

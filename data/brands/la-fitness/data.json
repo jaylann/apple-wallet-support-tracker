@@ -7,7 +7,7 @@
   "nativePkpass": "none",
   "iosLiveActivity": false,
   "watchSync": false,
-  "lastChecked": "2026-11-01",
+  "lastChecked": "2026-12-01",
   "articleSlug": "la-fitness-membership-apple-wallet",
   "sources": [
     {
@@ -33,6 +33,12 @@
       "accessedAt": "2026-11-01",
       "type": "official",
       "note": "LA Fitness App Store listing Nov 2026: no 'Add to Apple Wallet' feature listed; membership card accessible in-app only"
+    },
+    {
+      "url": "https://apps.apple.com/ca/app/la-fitness-mobile/id376098999",
+      "accessedAt": "2026-12-01",
+      "type": "official",
+      "note": "LA Fitness App Store listing Dec 2026: no Add to Apple Wallet feature; membership card in-app only; check-in requires LA Fitness app"
     }
   ]
 }

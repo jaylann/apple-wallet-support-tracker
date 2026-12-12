@@ -10,7 +10,7 @@
   "knownIssues": [
     "Klarna shut down the standalone Stocard app; loyalty cards are now in-app only with no Apple Wallet export and no Apple Watch support"
   ],
-  "lastChecked": "2026-11-01",
+  "lastChecked": "2026-12-01",
   "articleSlug": "klarna-loyalty-cards-apple-wallet",
   "sources": [
     {
@@ -36,6 +36,12 @@
       "type": "press",
       "accessedAt": "2026-11-01",
       "note": "NeatPass Nov 2026: Klarna still keeps loyalty cards in-app only with no Apple Wallet export; users seeking Stocard alternatives must use third-party tools"
+    },
+    {
+      "url": "https://neatpass.app/learn/stocard-alternative",
+      "type": "press",
+      "accessedAt": "2026-12-01",
+      "note": "NeatPass Dec 2026: Stocard shutdown remains in effect; Klarna loyalty cards still in-app only with no Apple Wallet export; Stocard final update replaced app with goodbye screen in Jul 2025"
     }
   ]
 }

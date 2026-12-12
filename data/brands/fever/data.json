@@ -7,16 +7,10 @@
   "nativePkpass": "partial",
   "iosLiveActivity": false,
   "watchSync": false,
-  "lastChecked": "2026-11-01",
+  "lastChecked": "2026-12-01",
   "articleSlug": "fever-tickets-apple-wallet",
   "notes": "Fever acquired DICE in June 2025. Apple Wallet support is available via the Fever app for some events (sports, concerts) but not consistently across all event types.",
   "sources": [
-    {
-      "url": "https://support.feverup.com/hc/en-us/articles/6012557084436-Where-can-I-find-my-tickets",
-      "type": "official",
-      "accessedAt": "2026-06-01",
-      "note": "Fever support page confirms Apple Wallet integration available for ticket access; event/venue dependent availability"
-    },
     {
       "url": "https://support.feverup.com/hc/en-us/articles/38499271754388-How-do-I-purchase-a-ticket",
       "type": "official",
@@ -34,6 +28,12 @@
       "type": "official",
       "accessedAt": "2026-11-01",
       "note": "Fever App Store listing confirmed live; Apple Wallet ticket integration available for supported events; partial classification unchanged"
+    },
+    {
+      "url": "https://apps.apple.com/py/app/fever-events-tickets/id497702817",
+      "type": "official",
+      "accessedAt": "2026-12-01",
+      "note": "Fever App Store listing re-confirmed Dec 2026; app is entirely paperless with Apple Wallet download option available; partial classification unchanged"
     }
   ]
 }

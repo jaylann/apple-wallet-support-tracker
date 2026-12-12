@@ -7,7 +7,7 @@
   "nativePkpass": "full",
   "iosLiveActivity": false,
   "watchSync": true,
-  "lastChecked": "2026-11-01",
+  "lastChecked": "2026-12-01",
   "articleSlug": "starbucks-card-apple-wallet",
   "sources": [
     {
@@ -36,9 +36,9 @@
     },
     {
       "url": "https://discussions.apple.com/thread/255377754",
-      "accessedAt": "2026-11-01",
+      "accessedAt": "2026-12-01",
       "type": "community",
-      "note": "Apple Community (November 2026): Starbucks Card still addable to Apple Wallet from app; balance syncing confirmed; nativePkpass=full and watchSync=true confirmed unchanged."
+      "note": "Apple Community (December 2026): Starbucks Card still addable to Apple Wallet from app; balance syncing confirmed; nativePkpass=full and watchSync=true confirmed unchanged."
     }
   ]
 }

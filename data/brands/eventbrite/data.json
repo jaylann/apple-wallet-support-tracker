@@ -7,15 +7,9 @@
   "nativePkpass": "full",
   "iosLiveActivity": false,
   "watchSync": true,
-  "lastChecked": "2026-11-01",
+  "lastChecked": "2026-12-01",
   "articleSlug": "eventbrite-ticket-apple-wallet",
   "sources": [
-    {
-      "url": "https://networkbuildz.com/add-eventbrite-tickets-to-apple-wallet/",
-      "type": "community",
-      "accessedAt": "2026-08-01",
-      "note": "2026 guide confirms Add to Apple Wallet path still works via Eventbrite app or mobile web; organizer-dependent availability noted"
-    },
     {
       "url": "https://www.eventbrite.com/blog/eventbrite-app-tickets/",
       "type": "official",
@@ -27,6 +21,12 @@
       "type": "community",
       "accessedAt": "2026-11-01",
       "note": "2026 guide confirms Eventbrite native Add to Apple Wallet available via app and mobile web; button presence is organizer-dependent; nativePkpass=full unchanged"
+    },
+    {
+      "url": "https://networkbuildz.com/add-eventbrite-tickets-to-apple-wallet/",
+      "type": "community",
+      "accessedAt": "2026-12-01",
+      "note": "Dec 2026 search confirms Add to Apple Wallet path still works via Eventbrite app or mobile web; organizer-dependent availability unchanged; nativePkpass=full confirmed"
     }
   ]
 }

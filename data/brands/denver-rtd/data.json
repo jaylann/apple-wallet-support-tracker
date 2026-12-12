@@ -7,15 +7,9 @@
   "nativePkpass": "none",
   "iosLiveActivity": false,
   "watchSync": false,
-  "lastChecked": "2026-11-01",
+  "lastChecked": "2026-12-01",
   "articleSlug": "denver-rtd-ticket-apple-wallet",
   "sources": [
-    {
-      "url": "https://www.rtd-denver.com/fares-passes/tap-n-ride",
-      "accessedAt": "2026-08-01",
-      "type": "official",
-      "note": "RTD Tap-n-Ride is open-loop contactless (tap a bank card or Apple Pay at validators); no native RTD card in Apple Wallet."
-    },
     {
       "url": "https://www.masabi.com/2025/11/25/denver-regional-transportation-district-launches-open-payments-with-masabi/",
       "accessedAt": "2026-07-11",
@@ -33,6 +27,12 @@
       "accessedAt": "2026-11-01",
       "type": "official",
       "note": "Nov 2026 sweep: RTD Tap-n-Ride remains open-loop contactless; over 35,000 transactions/month in Sep 2026; no native RTD card in Apple Wallet."
+    },
+    {
+      "url": "https://www.rtd-denver.com/fares-passes/tap-n-ride",
+      "accessedAt": "2026-12-01",
+      "type": "official",
+      "note": "Dec 2026 sweep: RTD Tap-n-Ride continues as open-loop contactless (Apple Pay, bank cards); no native RTD transit card in Apple Wallet."
     }
   ]
 }

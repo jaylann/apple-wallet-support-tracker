@@ -7,7 +7,7 @@
   "nativePkpass": "full",
   "iosLiveActivity": false,
   "watchSync": true,
-  "lastChecked": "2026-11-01",
+  "lastChecked": "2026-12-01",
   "articleSlug": "westjet-boarding-pass-apple-wallet",
   "sources": [
     {
@@ -27,6 +27,12 @@
       "accessedAt": "2026-09-01",
       "type": "support",
       "note": "Apple Support CA: guide for using boarding passes in Apple Wallet; WestJet included among supported airlines."
+    },
+    {
+      "url": "https://neatpass.app/learn/westjet-boarding-pass-apple-wallet",
+      "accessedAt": "2026-12-01",
+      "type": "press",
+      "note": "NeatPass Dec 2026: WestJet issues native Wallet boarding passes via app check-in; no iOS 26 Live Activity enhancement — iosLiveActivity remains false."
     }
   ]
 }

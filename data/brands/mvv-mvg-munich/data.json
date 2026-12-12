@@ -7,7 +7,7 @@
   "nativePkpass": "full",
   "iosLiveActivity": false,
   "watchSync": false,
-  "lastChecked": "2026-11-01",
+  "lastChecked": "2026-12-01",
   "articleSlug": "mvv-mvg-ticket-apple-wallet",
   "notes": "As of September 2026, MVG launched a new ticketshop where selected MVV day tickets and single tickets can be purchased online and added directly to Apple Wallet or Google Wallet — no app or registration required. Subscription tickets (D-Ticket, 365-Euro-Ticket, MVV Abo) remain available via the MVGO app with manual monthly re-add required.",
   "sources": [
@@ -28,6 +28,12 @@
       "accessedAt": "2026-09-01",
       "type": "official",
       "note": "MVG Ticketshop: selected MVV tickets purchasable and saved directly to Apple Wallet or Google Wallet; includes Tageskarte Zone M and Airport-City-Day-Ticket at launch"
+    },
+    {
+      "url": "https://www.mvg.de/presse/pressemeldungen/2026-09-02-online-ticketshop.html",
+      "accessedAt": "2026-12-01",
+      "type": "official",
+      "note": "Dec 2026 re-check: MVG ticketshop still live; day tickets and Airport-City-Day-Tickets purchasable online and added directly to Apple Wallet without app or registration; full status confirmed"
     }
   ]
 }

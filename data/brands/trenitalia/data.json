@@ -7,7 +7,7 @@
   "nativePkpass": "partial",
   "iosLiveActivity": false,
   "watchSync": false,
-  "lastChecked": "2026-11-01",
+  "lastChecked": "2026-12-01",
   "articleSlug": "trenitalia-ticket-apple-wallet",
   "sources": [
     {
@@ -31,8 +31,8 @@
     {
       "url": "https://www.trenitalia.com/en/information/faq-app-trenitalia-6-0.html",
       "type": "official",
-      "accessedAt": "2026-11-01",
-      "note": "Official FAQ re-verified Nov 2026: Add to Wallet in My Journeys for long-distance tickets still confirmed; Regional Digital Ticket exclusion unchanged."
+      "accessedAt": "2026-12-01",
+      "note": "Official FAQ re-verified Dec 2026: Add to Wallet in My Journeys for long-distance tickets confirmed; Regional Digital Ticket still cannot be added to Apple Wallet."
     }
   ]
 }

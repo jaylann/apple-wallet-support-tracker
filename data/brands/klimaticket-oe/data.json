@@ -7,7 +7,7 @@
   "nativePkpass": "none",
   "iosLiveActivity": false,
   "watchSync": false,
-  "lastChecked": "2026-11-01",
+  "lastChecked": "2026-12-01",
   "articleSlug": "klimaticket-oe-apple-wallet",
   "sources": [
     {
@@ -33,6 +33,12 @@
       "type": "press",
       "accessedAt": "2026-11-01",
       "note": "NeatPass Nov 2026: KlimaTicket Ö explicitly not in Apple Wallet for security/anti-misuse reasons; official digital access via ÖBB, WESTbahn, and Wiener Linien apps only"
+    },
+    {
+      "url": "https://www.klimaticket.at/en/home/",
+      "type": "official",
+      "accessedAt": "2026-12-01",
+      "note": "Klimaticket Dec 2026: no Apple Wallet integration; accessible via ÖBB and regional apps; decision against wallet storage for security reasons unchanged."
     }
   ]
 }

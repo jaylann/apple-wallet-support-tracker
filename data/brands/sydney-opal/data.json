@@ -7,15 +7,9 @@
   "nativePkpass": "none",
   "iosLiveActivity": false,
   "watchSync": false,
-  "lastChecked": "2026-11-01",
+  "lastChecked": "2026-12-01",
   "articleSlug": "sydney-opal-card-apple-wallet",
   "sources": [
-    {
-      "url": "https://transportnsw.info/tickets-fares/contactless-payments",
-      "accessedAt": "2026-07-11",
-      "type": "official",
-      "note": "Transport for NSW contactless payments page: riders pay with Apple Pay (incl. Express Mode) on Opal readers — open-loop contactless, not a provisioned Opal card in Wallet."
-    },
     {
       "url": "https://en.wikipedia.org/wiki/Opal_Next_Gen",
       "accessedAt": "2026-08-01",
@@ -33,6 +27,12 @@
       "accessedAt": "2026-11-01",
       "type": "press",
       "note": "SydneyInfo 2026 transport guide: no native Opal card in Apple Wallet; Apple Pay contactless remains the iPhone option on Opal readers."
+    },
+    {
+      "url": "https://www.sydneytourism.org/opal-card-guide-for-tourists/",
+      "accessedAt": "2026-12-01",
+      "type": "press",
+      "note": "Sydney Tourism 2026 guide: no native Opal card in Apple Wallet; Apple Pay Express Mode on 25,000 Opal readers remains the iPhone-based option."
     }
   ]
 }
