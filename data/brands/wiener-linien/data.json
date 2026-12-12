@@ -7,12 +7,12 @@
   "nativePkpass": "none",
   "iosLiveActivity": false,
   "watchSync": false,
-  "lastChecked": "2026-07-11",
+  "lastChecked": "2026-12-01",
   "articleSlug": "wiener-linien-ticket-apple-wallet",
   "sources": [
     {
       "url": "https://www.wienerlinien.at/tapandride",
-      "accessedAt": "2026-07-11",
+      "accessedAt": "2026-09-01",
       "type": "official",
       "note": "Wiener Linien Tap+Ride pilot uses open-loop cards/Apple Express Mode; WienMobil keeps tickets in-app, no native Apple Wallet pass."
     },
@@ -21,6 +21,24 @@
       "accessedAt": "2026-07-11",
       "type": "press",
       "note": "City of Vienna press release: the Tap+Ride pilot is open-loop payment at selected stations, not a native Wallet ticket."
+    },
+    {
+      "url": "https://apps.apple.com/at/app/wienmobil/id1107918142",
+      "accessedAt": "2026-09-01",
+      "type": "official",
+      "note": "WienMobil App Store listing (AT): tickets stored in-app; no Apple Wallet pass export option listed."
+    },
+    {
+      "url": "https://futurezone.at/digital-life/oebb-wiener-linien-tickets-jahreskarte-apple-google-wallet-smartphone/403199641",
+      "accessedAt": "2026-11-01",
+      "type": "press",
+      "note": "Futurezone Oct 2026: Wiener Linien confirms they want to offer Wallet integration in the future but no timeline set; nativePkpass still none."
+    },
+    {
+      "url": "https://www.wienerlinien.at/tapandride",
+      "accessedAt": "2026-12-01",
+      "type": "official",
+      "note": "Wiener Linien Tap+Ride page re-verified Dec 2026: open-loop contactless payment pilot; WienMobil tickets remain in-app; no native Apple Wallet pass."
     }
   ]
 }

@@ -7,7 +7,7 @@
   "nativePkpass": "none",
   "iosLiveActivity": false,
   "watchSync": false,
-  "lastChecked": "2026-07-11",
+  "lastChecked": "2026-12-01",
   "articleSlug": "planet-fitness-membership-apple-wallet",
   "sources": [
     {
@@ -21,6 +21,18 @@
       "accessedAt": "2026-07-11",
       "type": "community",
       "note": "Apple Community: Planet Fitness shows only an in-app QR/barcode; a third-party workaround is needed to reach Wallet."
+    },
+    {
+      "url": "https://www.planetfitness.com/mobileapp",
+      "accessedAt": "2026-11-01",
+      "type": "official",
+      "note": "Nov 2026 re-check: Planet Fitness app page shows no Apple Wallet membership pass; check-in still uses in-app barcode only; none status confirmed"
+    },
+    {
+      "url": "https://www.planetfitness.com/mobileapp",
+      "accessedAt": "2026-12-01",
+      "type": "official",
+      "note": "Dec 2026 re-check: Planet Fitness app still uses in-app QR/barcode for check-in only; no official Apple Wallet membership pass announced; none status unchanged"
     }
   ]
 }
