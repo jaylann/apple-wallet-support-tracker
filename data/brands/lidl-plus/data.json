@@ -7,14 +7,38 @@
   "nativePkpass": "none",
   "iosLiveActivity": false,
   "watchSync": false,
-  "lastChecked": "2026-05-02",
+  "lastChecked": "2026-12-01",
   "articleSlug": "lidl-plus-apple-wallet",
   "sources": [
     {
-      "url": "https://apps.apple.com/rs/app/lidl-plus/id1238611143",
+      "url": "https://apps.apple.com/us/app/lidl-plus/id1238611143",
       "type": "official",
-      "accessedAt": "2026-05-02",
-      "note": "Lidl Plus App Store listing — user reviews request Apple Wallet support; not currently offered"
+      "accessedAt": "2026-09-01",
+      "note": "Lidl Plus App Store listing (US) — no Apple Wallet integration mentioned; loyalty card remains in-app only"
+    },
+    {
+      "url": "https://www.lidl.com/c/lidl-plus-faqs/s10097623",
+      "type": "official",
+      "accessedAt": "2026-09-01",
+      "note": "Lidl US Lidl Plus FAQs — no mention of Apple Wallet export; feature not offered"
+    },
+    {
+      "url": "https://discussions.apple.com/thread/256023797",
+      "type": "community",
+      "accessedAt": "2026-07-13",
+      "note": "Apple Community: user unable to add Lidl card to Apple Wallet — confirms no native export option"
+    },
+    {
+      "url": "https://neatpass.app/learn/lidl-plus-apple-wallet",
+      "type": "press",
+      "accessedAt": "2026-11-01",
+      "note": "NeatPass Nov 2026: Lidl Plus still has no official Apple Wallet export; loyalty card in-app only; multiple YouTube tutorials describe third-party workarounds exclusively"
+    },
+    {
+      "url": "https://neatpass.app/learn/lidl-plus-apple-wallet",
+      "type": "press",
+      "accessedAt": "2026-12-01",
+      "note": "NeatPass Dec 2026: Lidl Plus still has no official Add to Apple Wallet button; loyalty card lives in Lidl Plus app only; coupons require in-app activation before checkout"
     }
   ]
 }

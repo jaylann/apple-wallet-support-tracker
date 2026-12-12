@@ -7,20 +7,38 @@
   "nativePkpass": "none",
   "iosLiveActivity": false,
   "watchSync": false,
-  "lastChecked": "2026-05-02",
+  "lastChecked": "2026-12-01",
   "articleSlug": "insurance-card-apple-wallet",
   "sources": [
     {
       "url": "https://www.thezebra.com/resources/car-insurance/how-to-add-insurance-cards-to-apple-wallet/",
       "type": "press",
-      "accessedAt": "2026-05-02",
+      "accessedAt": "2026-07-13",
       "note": "The Zebra: some insurers (GEICO, State Farm, Progressive, Allstate) offer Wallet integration; no universal native pkpass standard"
     },
     {
-      "url": "https://discussions.apple.com/thread/255099566",
-      "type": "community",
-      "accessedAt": "2026-05-02",
-      "note": "Apple Community: most health insurers lack Apple Wallet support; auto insurers more likely to support it"
+      "url": "https://www.geico.com/web-and-mobile/mobile-apps/digital-ID-cards/",
+      "type": "official",
+      "accessedAt": "2026-07-13",
+      "note": "GEICO official: digital ID cards available via GEICO app for Apple Wallet; insurer-specific, not a universal standard"
+    },
+    {
+      "url": "https://neatpass.app/learn/insurance-card-apple-wallet",
+      "type": "press",
+      "accessedAt": "2026-09-01",
+      "note": "NeatPass 2026 guide: GEICO, State Farm, Progressive, Allstate, USAA support insurer-specific Wallet cards; most health insurers remain unsupported; no universal standard"
+    },
+    {
+      "url": "https://www.passcreator.com/en/blog/digital-proof-of-insurance-wallet",
+      "type": "press",
+      "accessedAt": "2026-11-01",
+      "note": "PassCreator blog Nov 2026: insurers can issue pkpass for Wallet individually but no universal standard; most smaller carriers and health insurers have not adopted it"
+    },
+    {
+      "url": "https://www.passcreator.com/en/blog/digital-proof-of-insurance-wallet",
+      "type": "press",
+      "accessedAt": "2026-12-01",
+      "note": "PassCreator Dec 2026: some major insurers (GEICO, UnitedHealthcare, Aetna, Cigna, BCBS affiliates) support insurer-specific Wallet cards; no universal standard introduced"
     }
   ]
 }

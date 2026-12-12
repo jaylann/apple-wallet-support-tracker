@@ -1,0 +1,20 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "dunkin-rewards",
+  "brand": "Dunkin' Rewards",
+  "category": "loyalty",
+  "region": "north-america",
+  "nativePkpass": "none",
+  "iosLiveActivity": false,
+  "watchSync": false,
+  "lastChecked": "2026-12-01",
+  "articleSlug": "dunkin-rewards-apple-wallet",
+  "sources": [
+    {
+      "url": "https://www.dunkindonuts.com/en/dunkinrewards",
+      "accessedAt": "2026-12-01",
+      "type": "official",
+      "note": "Dunkin' Rewards in-app only; no Apple Wallet pass for Rewards ID. (Dunkin' Card stored-value pass supports Wallet but is a separate payment product.)"
+    }
+  ]
+}

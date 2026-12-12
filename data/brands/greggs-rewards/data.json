@@ -1,0 +1,32 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "greggs-rewards",
+  "brand": "Greggs Rewards",
+  "category": "loyalty",
+  "region": "uk-ireland",
+  "nativePkpass": "none",
+  "iosLiveActivity": false,
+  "watchSync": false,
+  "lastChecked": "2026-12-01",
+  "articleSlug": "greggs-rewards-apple-wallet",
+  "sources": [
+    {
+      "url": "https://www.greggs.com/app",
+      "accessedAt": "2026-07-11",
+      "type": "official",
+      "note": "Official Greggs app page — the loyalty QR lives in the app under Scan, with no Add to Apple Wallet button."
+    },
+    {
+      "url": "https://www.myvouchercodes.co.uk/resources/food-and-drink/everything-you-need-to-know-about-the-greggs-rewards-app",
+      "accessedAt": "2026-08-01",
+      "type": "press",
+      "note": "2026 review: Greggs offers no native Apple Wallet pass; loyalty QR lives in the Greggs app Scan screen only; no Add to Apple Wallet button"
+    },
+    {
+      "url": "https://www.thefinancialwilderness.com/is-greggs-rewards-worth-it-our-review/",
+      "accessedAt": "2026-12-01",
+      "type": "press",
+      "note": "Greggs App Review 2026 confirmed still live Dec 2026; loyalty QR code in-app only under Scan screen; no native Apple Wallet pass; nativePkpass=none unchanged"
+    }
+  ]
+}

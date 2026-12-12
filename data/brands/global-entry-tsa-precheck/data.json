@@ -1,0 +1,38 @@
+{
+  "$schemaVersion": "2.0.0",
+  "slug": "global-entry-tsa-precheck",
+  "brand": "Global Entry / TSA PreCheck",
+  "category": "credentials",
+  "region": "north-america",
+  "nativePkpass": "none",
+  "iosLiveActivity": false,
+  "watchSync": false,
+  "lastChecked": "2026-12-01",
+  "articleSlug": "global-entry-tsa-precheck-apple-wallet",
+  "sources": [
+    {
+      "url": "https://www.cbp.gov/travel/trusted-traveler-programs/trusted-traveler-mobile-app",
+      "accessedAt": "2026-11-01",
+      "type": "official",
+      "note": "CBP launched new unified Trusted Traveler mobile app on Sept 15 2026 replacing Global Entry and Trusted Traveler apps; standalone app only, no Apple Wallet integration; nativePkpass=none unchanged"
+    },
+    {
+      "url": "https://thepointsguy.com/news/global-entry-card-do-you-need-yours/",
+      "accessedAt": "2026-07-11",
+      "type": "press",
+      "note": "The physical Global Entry card is required at some land lanes; it is CBP-issued plastic, not a Wallet credential."
+    },
+    {
+      "url": "https://www.citizendailypost.com/faq/can-you-add-your-tsa-precheck-to-apple-wallet",
+      "accessedAt": "2026-08-01",
+      "type": "community",
+      "note": "2026: TSA PreCheck cannot be added to Apple Wallet as a standalone card; KTN displays on the boarding pass Wallet pass only"
+    },
+    {
+      "url": "https://neatpass.app/learn/global-entry-tsa-precheck-apple-wallet",
+      "accessedAt": "2026-12-01",
+      "type": "community",
+      "note": "Dec 2026: neither Global Entry nor TSA PreCheck exists as standalone Apple Wallet pass; PreCheck may embed in state mDL; no dedicated pass; nativePkpass=none confirmed"
+    }
+  ]
+}
