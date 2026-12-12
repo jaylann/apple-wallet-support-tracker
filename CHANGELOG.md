@@ -4,6 +4,15 @@ All notable changes to this dataset are documented here. The format is based on 
 
 ## [Unreleased]
 
+### Fixed
+
+- Corrected six rows against primary sources: Flybuys `nativePkpass` partial → full (Add to Apple Wallet under My Card); Korean Air partial → full and `iosLiveActivity` → true (Korean Air documents Add to Apple Wallet and iOS 26 live status); Virgin Atlantic partial → full (new app shows Add to Apple Wallet); Mein Schiff none → full (TUI Cruises release notes 8.0.7: Schiffspass to Apple Wallet); RMV none → partial (only the Deutschlandsemesterticket goes to Wallet; RMVgo tickets stay app-only); McFit re-sourced to McFit's help centre (physical card required, still none). Delta re-sourced: `iosLiveActivity` stays true for Fly Delta's own Live Activity (app 7.0), and the claim that Apple's iOS 26 refreshed pass was re-launched is replaced by a known issue (Delta removed it; no return reported).
+- Removed every neatpass.app citation (27 rows). NeatPass consumes this dataset, so its pages were letting article claims confirm themselves; Deutsche Bahn and BVG, which cited only NeatPass, now cite independent sources.
+
+### Changed
+
+- `npm run validate` now fails on any neatpass.app source. The sweep and issue-fix prompts and `CLAUDE.md` say so, and that an App Store "Wallet" badge alone does not prove a native pass.
+
 ## [2.3.0] — 2026-12-12
 
 ### Added

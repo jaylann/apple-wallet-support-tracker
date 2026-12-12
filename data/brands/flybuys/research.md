@@ -33,3 +33,4 @@ The Australian Flybuys app listing says members can 'add your Flybuys to your di
 ## History
 
 - **2026-12-12** (new-brand, claude) — New brand from NeatPass Learn coverage. The Flybuys app offers to add the card to a 'digital wallet' and declares Wallet support, but Flybuys doesn't document an Apple Wallet flow.
+- **2026-12-12** (correction, claude) — Upgraded nativePkpass partial → full: the app's own listing and independent coverage confirm an Add to Apple Wallet button under My Card. Source: [Flybuys listing (v26.12.1, Dec 2026): "add your Fl…](https://apps.apple.com/au/app/flybuys/id377842707).

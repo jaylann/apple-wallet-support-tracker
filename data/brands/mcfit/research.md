@@ -31,3 +31,4 @@ _none recorded_
 ## History
 
 - **2026-12-12** (new-brand, claude) — New brand from NeatPass Learn coverage. McFit offers no Apple Wallet membership pass.
+- **2026-12-12** (correction, claude) — Re-verified nativePkpass=none against McFit's help centre: regular studios require the physical card; the McFIT App has no digital card. Source: [McFit help: "Falls du in unseren regulären McFIT S…](https://hilfe.mcfit.com/hc/de/articles/29766635439249).

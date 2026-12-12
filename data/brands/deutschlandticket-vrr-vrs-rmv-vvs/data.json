@@ -7,10 +7,28 @@
   "nativePkpass": "partial",
   "iosLiveActivity": false,
   "watchSync": false,
-  "lastChecked": "2026-12-01",
+  "lastChecked": "2026-12-12",
   "articleSlug": "deutschlandticket-vrr-vrs-rmv-vvs-apple-wallet",
-  "notes": "VRS Ticketshop delivers a PKPASS file by email alongside the PDF for all tickets including Deutschlandticket. VRR, RMV, and VVS Wallet export status was not confirmed in this sweep.",
+  "notes": "VRS Ticketshop emails a PKPASS alongside the PDF, Deutschlandticket included. RMV keeps tickets in RMVgo with no Wallet export (only the student Deutschlandsemesterticket goes to Wallet). VVS says saving tickets to Wallet is not possible yet and will come once the technical requirements are met. In the VRR area the Rheinbahn App adds tickets to Wallet (abos re-downloaded monthly; not eezy.nrw); the VRR App itself shows no Wallet option.",
   "sources": [
+    {
+      "url": "https://apps.apple.com/de/app/rheinbahn-app-eezy-nrw/id1583017950",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "Rheinbahn App 1.20 (Jul 2025): Wallet icon on the ticket, for all tickets except eezy.nrw; abo tickets re-downloaded each month."
+    },
+    {
+      "url": "https://www.vvs.de/en/service/apps-services/vvs-mobil",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "VVS (Mar 2026): \"Can I save my ticket in my wallet? Unfortunately, this is not possible at the moment.\""
+    },
+    {
+      "url": "https://www.rmv.de/c/de/service/infos/faq-haeufig-gestellte-fragen/faq-deutschland-ticket",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "RMV Deutschland-Ticket FAQ: ticket as HandyTicket in RMVgo or eTicket on a chip card; no Wallet option."
+    },
     {
       "url": "https://www.vrs-ticketshop.de/en/Ticket-in-Wallet-App-speichern/",
       "accessedAt": "2026-12-01",

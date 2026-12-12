@@ -34,3 +34,4 @@
 ## History
 
 - **2026-12-12** (new-brand, claude) — New brand from NeatPass Learn coverage. RMV keeps HandyTickets, including its Deutschlandticket, in the RMVgo app and documents no Apple Wallet export.
+- **2026-12-12** (correction, claude) — Changed nativePkpass none → partial: RMV confirms the Deutschlandsemesterticket can go into Wallet; all RMVgo tickets, incl. the regular Deutschlandticket, stay app-only. Source: [RMV: "ja, das Deutschlandsemesterticket kann in ei…](https://www.rmv.de/c/de/tickets/sortiment/tickets-im-ueberblick/deutschlandsemesterticket).

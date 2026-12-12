@@ -421,7 +421,7 @@
       "brand": "Delta Air Lines",
       "category": "airline",
       "region": "north-america",
-      "lastChecked": "2026-12-01"
+      "lastChecked": "2026-12-12"
     },
     {
       "slug": "denver-rtd",
@@ -435,7 +435,7 @@
       "brand": "Deutsche Bahn",
       "category": "transit",
       "region": "dach",
-      "lastChecked": "2026-12-01"
+      "lastChecked": "2026-12-12"
     },
     {
       "slug": "deutschlandcard",
@@ -449,7 +449,7 @@
       "brand": "Deutschlandticket BVG",
       "category": "transit",
       "region": "dach",
-      "lastChecked": "2026-12-01"
+      "lastChecked": "2026-12-12"
     },
     {
       "slug": "deutschlandticket-general",
@@ -477,7 +477,7 @@
       "brand": "Deutschlandticket VRR/VRS/RMV/VVS",
       "category": "transit",
       "region": "dach",
-      "lastChecked": "2026-12-01"
+      "lastChecked": "2026-12-12"
     },
     {
       "slug": "dice",

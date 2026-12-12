@@ -4,22 +4,28 @@
   "brand": "RMV",
   "category": "transit",
   "region": "dach",
-  "nativePkpass": "none",
+  "nativePkpass": "partial",
   "iosLiveActivity": false,
-  "watchSync": false,
+  "watchSync": true,
   "knownIssues": [
     "HandyTickets live only in the RMVgo app; RMV documents no Wallet export.",
     "Deutschlandticket is sold as an RMVgo HandyTicket or a chip-card eTicket; RMV's FAQ documents no Wallet export for it either."
   ],
   "lastChecked": "2026-12-12",
   "articleSlug": "rmv-handyticket-apple-wallet",
-  "notes": "RMV HandyTickets (single, day, Deutschlandticket) are stored and shown in the RMVgo app, offline-capable; official pages document no Apple Wallet export. Deutschlandticket variants are also tracked in the deutschlandticket-vrr-vrs-rmv-vvs row.",
+  "notes": "RMVgo tickets, including the regular Deutschlandticket, have no Apple Wallet export and can only be used in RMVgo. The student Deutschlandsemesterticket, issued through the university's access link (RIDE), can be added to Apple Wallet.",
   "sources": [
+    {
+      "url": "https://www.rmv.de/c/de/tickets/sortiment/tickets-im-ueberblick/deutschlandsemesterticket",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "RMV: \"ja, das Deutschlandsemesterticket kann in ein Wallet übertragen werden\"."
+    },
     {
       "url": "https://www.rmv.de/c/de/service/infos/faq-haeufig-gestellte-fragen/faq-app-rmvgo",
       "accessedAt": "2026-12-12",
       "type": "official",
-      "note": "RMVgo FAQ: tickets are stored in RMVgo and can be shown without mobile reception; no Wallet export mentioned."
+      "note": "RMVgo FAQ: \"Ein Ticket, das Sie in RMVgo gekauft haben, kann nur in dieser App genutzt werden.\""
     },
     {
       "url": "https://www.rmv.de/c/de/tickets/kauf/app-rmvgo",

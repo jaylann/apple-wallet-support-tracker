@@ -21,12 +21,6 @@
       "type": "official",
       "accessedAt": "2026-11-01",
       "note": "Eventim App Store listing confirmed live; Apple Wallet ticket integration available for supported mobile ticket types; partial classification unchanged"
-    },
-    {
-      "url": "https://neatpass.app/learn/eventim-ticket-apple-wallet",
-      "type": "community",
-      "accessedAt": "2026-12-01",
-      "note": "Dec 2026 guide confirms Eventim Apple Wallet support gated on organizer enabling Mobile Ticket / ticketdirect; other orders arrive as PDF only; partial classification unchanged"
     }
   ]
 }

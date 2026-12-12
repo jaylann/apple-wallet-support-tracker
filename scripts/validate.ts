@@ -9,6 +9,7 @@
  *   - Brand names are unique (case-insensitive)
  *   - All sources[].url respond 2xx (parallel HEAD with timeout)
  *   - lastModified >= max(brand lastChecked)
+ *   - No source cites neatpass.app (the dataset feeds NeatPass, so citing it is circular)
  *
  * URL reachability is reported as warnings by default — many brand sites sit
  * behind WAFs (Akamai, Cloudflare, Imperva) that block bot traffic regardless
@@ -152,6 +153,24 @@ function checkBrandUniqueness(loaded: LoadedBrand[]): string[] {
         } else {
             byBrand.set(key, slug);
         }
+    }
+    return errors;
+}
+
+/**
+ * neatpass.app consumes this dataset, so a NeatPass page can never be evidence for a row:
+ * citing it lets an unverified article claim confirm itself. Always an error.
+ */
+function checkSelfCitations(loaded: LoadedBrand[]): string[] {
+    const errors: string[] = [];
+    for (const { slug, data } of loaded) {
+        data.sources.forEach((src, i) => {
+            if (/(^|\/\/|\.)neatpass\.app\//.test(src.url)) {
+                errors.push(
+                    `sources: ${slug}/data.json sources[${i}] cites neatpass.app (${src.url}); cite the brand or an independent source instead`,
+                );
+            }
+        });
     }
     return errors;
 }
@@ -311,6 +330,7 @@ async function main(): Promise<void> {
     }
 
     result.errors.push(...checkBrandUniqueness(loaded));
+    result.errors.push(...checkSelfCitations(loaded));
     const indexCheck = checkIndex(loaded);
     result.errors.push(...indexCheck.errors);
 

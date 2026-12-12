@@ -7,27 +7,21 @@
   "nativePkpass": "partial",
   "iosLiveActivity": false,
   "watchSync": false,
-  "lastChecked": "2026-12-01",
+  "lastChecked": "2026-12-12",
   "articleSlug": "deutschlandticket-bvg-apple-wallet",
   "notes": "Wallet export available via the separate BVG Tickets app (Ticketspeicher section, three-dot menu). Must be repeated manually each month; the main BVG Fahrinfo app does not support Wallet export.",
   "sources": [
     {
-      "url": "https://neatpass.app/learn/bvg-ticket-apple-wallet",
-      "accessedAt": "2026-09-01",
-      "type": "press",
-      "note": "Re-verified Sep 2026: BVG Tickets app Wallet export path still active; monthly manual re-add required as barcode changes each month."
+      "url": "https://apps.apple.com/de/app/bvg-ticket-app/id1232772818",
+      "accessedAt": "2026-12-12",
+      "type": "official",
+      "note": "BVG Tickets listing: \"Lade dein Ticket ins Apple Wallet\"; version 2.0.35 notes \"Verbesserungen für Apple Wallet\"."
     },
     {
-      "url": "https://neatpass.app/learn/bvg-ticket-apple-wallet",
-      "accessedAt": "2026-11-01",
+      "url": "https://www.teltarif.de/so-gehts/deutschlandticket-apple-wallet.html",
+      "accessedAt": "2026-12-12",
       "type": "press",
-      "note": "Nov 2026 sweep: BVG Tickets app Wallet export via Ticketspeicher three-dot menu still active; monthly manual re-add required; ticket €63/month since Jan 2026."
-    },
-    {
-      "url": "https://neatpass.app/learn/bvg-ticket-apple-wallet",
-      "accessedAt": "2026-12-01",
-      "type": "press",
-      "note": "Dec 2026 sweep: BVG Tickets app Wallet export via Ticketspeicher three-dot menu active; monthly manual re-add required; nativePkpass:partial unchanged."
+      "note": "teltarif: open the Deutschlandticket in the BVG Tickets app, tap the three-dot menu and add it to Apple Wallet."
     }
   ]
 }

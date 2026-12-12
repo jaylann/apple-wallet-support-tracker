@@ -4,22 +4,24 @@
   "brand": "Flybuys",
   "category": "loyalty",
   "region": "asia-pacific",
-  "nativePkpass": "partial",
+  "nativePkpass": "full",
   "iosLiveActivity": false,
   "watchSync": true,
-  "knownIssues": [
-    "Flybuys does not name Apple Wallet or publish Wallet steps; the App Store listing only says 'digital wallet'.",
-    "Flybuys Dollars redemption needs the physical card and PIN (per NeatPass article; not independently verified)."
-  ],
   "lastChecked": "2026-12-12",
   "articleSlug": "flybuys-card-apple-wallet",
-  "notes": "The Australian Flybuys app listing says members can 'add your Flybuys to your digital wallet' and lists Wallet under Supports; a Point Hacks guide places the option under My Card. Partial because Flybuys' own help does not name Apple Wallet.",
+  "notes": "The Flybuys app adds the Flybuys card to Apple Wallet from My Card (Add to Apple Wallet). Paying with Flybuys Dollars in store still needs the physical card.",
   "sources": [
     {
       "url": "https://apps.apple.com/au/app/flybuys/id377842707",
       "accessedAt": "2026-12-12",
       "type": "official",
-      "note": "Flybuys App Store (AU) by Loyalty Pacific: 'scan your digital card at the checkout or add your Flybuys to your digital wallet.' Wallet under Supports."
+      "note": "Flybuys listing (v26.12.1, Dec 2026): \"add your Flybuys to your digital wallet\"."
+    },
+    {
+      "url": "https://tapdownunder.au/2021/06/flybuys-adds-official-apple-wallet-support/",
+      "accessedAt": "2026-12-12",
+      "type": "press",
+      "note": "Tap Down Under (Jun 2021): Flybuys app gained an official Add to Apple Wallet button under My Card."
     },
     {
       "url": "https://www.pointhacks.com.au/flybuys/app/",

@@ -32,7 +32,7 @@ The issue identifies an existing brand, a wrong field, and a source URL.
 
 1. **Locate the brand.** Search `data/index.json` for the brand name (or the closest match). If no match, escalate.
 2. **Verify the source.** Fetch the URL provided in the issue's `source_url` field. Confirm it actually loads and supports the claim. If the URL doesn't load (4xx/5xx) or doesn't support the claim, escalate.
-3. **Cross-check community sources.** If the reporter cited only a community source (forum, Reddit, Twitter), find at least one higher-priority source backing the same claim. If you can't, escalate.
+3. **Cross-check community sources.** If the reporter cited only a community source (forum, Reddit, Twitter), find at least one higher-priority source backing the same claim. If you can't, escalate. A neatpass.app page is never a source (NeatPass consumes this dataset; `npm run validate` rejects it); treat it like an uncited claim.
 4. **Update `data/brands/<slug>/data.json`.**
    - Update only the field mentioned in the issue.
    - Bump `lastChecked` to today.

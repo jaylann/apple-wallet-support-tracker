@@ -31,3 +31,4 @@ _none recorded_
 ## History
 
 - **2026-12-12** (new-brand, claude) — New brand from NeatPass Learn coverage. Korean Air's app declares Wallet support and the airline confirmed Wallet boarding passes in an App Store reply; no current help doc, so rated partial.
+- **2026-12-12** (correction, claude) — Upgraded nativePkpass partial → full and iosLiveActivity false → true: Korean Air's own page documents Add to Apple Wallet and iOS 26 live status for saved passes. Source: [Korean Air: iOS 26 boarding passes in Apple Wallet…](https://www.koreanair.com/contents/whatsnew/applepay).

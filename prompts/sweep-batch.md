@@ -19,6 +19,8 @@ Process **only the slugs in your batch**. Do not touch other brands. Do not modi
    2. **support** — `support.apple.com`, `developer.apple.com/wallet`
    3. **press** — TechCrunch, MacRumors, 9to5Mac, The Verge, Reuters
    4. **community** — forums, Reddit, social. Supporting evidence only — never sole.
+   - **Never cite neatpass.app** (or de./es./fr.neatpass.app). NeatPass consumes this dataset, so its Learn pages are not evidence; `npm run validate` fails on them. If a NeatPass article disagrees with the brand's own source, the brand's source wins.
+   - An App Store "Wallet" capability badge alone does not prove a native pass; use the listing description, release notes, developer replies or the brand's help pages.
 4. If verified:
    - Edit `data.json`: bump `lastChecked` to today's date, append `sources[]` entry, update changed fields, cap `sources[]` at 5.
    - Append a one-line entry to `research.md` under `## History`:
